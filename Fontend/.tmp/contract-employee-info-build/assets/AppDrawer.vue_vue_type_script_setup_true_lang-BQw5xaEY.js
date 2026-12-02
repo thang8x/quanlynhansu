@@ -1,0 +1,1 @@
+import{s as r}from"./index-CJ2xH-zt.js";import{d as s,x as e,h as o,an as t,ao as n,s as p,o as c,V as i}from"./index-gW7pi2Sa.js";const u=s({__name:"AppDrawer",setup(m){return(a,_)=>(c(),e(o(r),t(n(a.$attrs)),{default:p(()=>[i(a.$slots,"default")]),_:3},16))}});export{u as _};

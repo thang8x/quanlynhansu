@@ -1,0 +1,1 @@
+export const decisionDirectoryService={decisionTypes:async()=>[{code:'09001',name:'Điều chuyển công tác'},{code:'09002',name:'Bổ nhiệm chức vụ'}], departments:async()=>[{code:'01',name:'Nhân sự'},{code:'02',name:'Kế toán'}],positions:async(code)=>[{code:'0001',name:code==='02'?'Kế toán viên':'Chuyên viên'}],employees:async()=>[]};

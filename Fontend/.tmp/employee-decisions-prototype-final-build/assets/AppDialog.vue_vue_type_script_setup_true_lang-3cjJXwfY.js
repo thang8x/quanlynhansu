@@ -1,0 +1,1 @@
+import{d as s,o as e,x as r,h as o,Q as t,aF as n,aL as p,s as c,X as i}from"./index-BtdzYONc.js";const d=s({__name:"AppDialog",setup(l){return(a,_)=>(e(),r(o(t),n(p(a.$attrs)),{default:c(()=>[i(a.$slots,"default")]),_:3},16))}});export{d as _};

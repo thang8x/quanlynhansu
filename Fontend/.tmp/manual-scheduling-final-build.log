@@ -1,0 +1,137 @@
+vite v6.4.3 building for production...
+transforming...
+✓ 1714 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/auth/refresh-token.service.ts is dynamically imported by D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/graphql/apollo.ts but also statically imported by D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/auth/auth.service.ts, dynamic import will not move module into another chunk.
+
+computing gzip size...
+.tmp/manual-scheduling-final-build/index.html                                                                 0.41 kB │ gzip:   0.30 kB
+.tmp/manual-scheduling-final-build/assets/primeicons-C6QP2o4f.woff2                                          35.15 kB
+.tmp/manual-scheduling-final-build/assets/primeicons-MpK4pl85.ttf                                            84.98 kB
+.tmp/manual-scheduling-final-build/assets/primeicons-WjwUDZjB.woff                                           85.06 kB
+.tmp/manual-scheduling-final-build/assets/primeicons-DMOk5skT.eot                                            85.16 kB
+.tmp/manual-scheduling-final-build/assets/primeicons-Dr5RGzOO.svg                                           342.53 kB │ gzip: 105.26 kB
+.tmp/manual-scheduling-final-build/assets/AppDatePicker-BOTjbWCm.css                                          0.20 kB │ gzip:   0.15 kB
+.tmp/manual-scheduling-final-build/assets/usePeriodPermissions-BmcKIlQV.css                                   0.35 kB │ gzip:   0.21 kB
+.tmp/manual-scheduling-final-build/assets/EmployeeCreateView-Cf--lhPE.css                                     0.70 kB │ gzip:   0.33 kB
+.tmp/manual-scheduling-final-build/assets/EmployeeDetailView-CI6s8WSC.css                                     0.70 kB │ gzip:   0.33 kB
+.tmp/manual-scheduling-final-build/assets/AppKpiCard-DAbWDILo.css                                             0.72 kB │ gzip:   0.36 kB
+.tmp/manual-scheduling-final-build/assets/AppShell-DHY4n3eT.css                                               0.93 kB │ gzip:   0.39 kB
+.tmp/manual-scheduling-final-build/assets/ContractCreateView-MctMavpr.css                                     1.12 kB │ gzip:   0.47 kB
+.tmp/manual-scheduling-final-build/assets/DashboardView-CQ15o4nr.css                                          1.29 kB │ gzip:   0.44 kB
+.tmp/manual-scheduling-final-build/assets/PeopleHubView-vRfHPIeA.css                                          1.46 kB │ gzip:   0.59 kB
+.tmp/manual-scheduling-final-build/assets/ContractListView-BrA92fSn.css                                       1.55 kB │ gzip:   0.52 kB
+.tmp/manual-scheduling-final-build/assets/ContractForm-BLuTGKg1.css                                           2.24 kB │ gzip:   0.70 kB
+.tmp/manual-scheduling-final-build/assets/PeriodDetailPage-Rn3dA9bR.css                                       3.80 kB │ gzip:   0.96 kB
+.tmp/manual-scheduling-final-build/assets/RecruitmentFormView-BoFjdvuh.css                                    3.80 kB │ gzip:   1.02 kB
+.tmp/manual-scheduling-final-build/assets/StatutoryHome-CWe6C-Dl.css                                          5.16 kB │ gzip:   1.47 kB
+.tmp/manual-scheduling-final-build/assets/RecruitmentView-DVGuhNva.css                                        5.53 kB │ gzip:   1.44 kB
+.tmp/manual-scheduling-final-build/assets/AnnualLeavePage-CQWvHbcS.css                                        6.43 kB │ gzip:   1.87 kB
+.tmp/manual-scheduling-final-build/assets/PeriodListPage-9YLVRU4N.css                                         7.60 kB │ gzip:   1.19 kB
+.tmp/manual-scheduling-final-build/assets/AttendanceSyncPage-BmUR8j1J.css                                     9.10 kB │ gzip:   1.89 kB
+.tmp/manual-scheduling-final-build/assets/EmployeeProfileForm-BAcidlWj.css                                    9.70 kB │ gzip:   2.07 kB
+.tmp/manual-scheduling-final-build/assets/AttendanceDashboardView-BYEPVxgZ.css                               10.07 kB │ gzip:   2.32 kB
+.tmp/manual-scheduling-final-build/assets/AttendanceWorkspaceView-CVm9T22J.css                               12.16 kB │ gzip:   3.04 kB
+.tmp/manual-scheduling-final-build/assets/LeaveListView-v8DSZNRz.css                                         13.75 kB │ gzip:   3.49 kB
+.tmp/manual-scheduling-final-build/assets/reports-C_W_O7O6.css                                               14.71 kB │ gzip:   3.73 kB
+.tmp/manual-scheduling-final-build/assets/AttendanceReconciliationWorkspace-DdLAvG-V.css                     22.62 kB │ gzip:   4.98 kB
+.tmp/manual-scheduling-final-build/assets/ScheduleListView-ChdQSeTL.css                                      46.99 kB │ gzip:   8.58 kB
+.tmp/manual-scheduling-final-build/assets/index-BJlJW_bw.css                                                381.64 kB │ gzip:  41.76 kB
+.tmp/manual-scheduling-final-build/assets/stitch-logo-uolxO6Yj.js                                             0.04 kB │ gzip:   0.06 kB
+.tmp/manual-scheduling-final-build/assets/_plugin-vue_export-helper-DlAUqK2U.js                               0.09 kB │ gzip:   0.10 kB
+.tmp/manual-scheduling-final-build/assets/period.types-DOp6rDbi.js                                            0.10 kB │ gzip:   0.10 kB
+.tmp/manual-scheduling-final-build/assets/currency-Bi9uwIDW.js                                                0.14 kB │ gzip:   0.14 kB
+.tmp/manual-scheduling-final-build/assets/AppDialog.vue_vue_type_script_setup_true_lang-CrDsWRDE.js           0.25 kB │ gzip:   0.21 kB
+.tmp/manual-scheduling-final-build/assets/AppDrawer.vue_vue_type_script_setup_true_lang-oG3Ny1e0.js           0.28 kB │ gzip:   0.22 kB
+.tmp/manual-scheduling-final-build/assets/useConfirm-j4pOkShl.js                                              0.31 kB │ gzip:   0.23 kB
+.tmp/manual-scheduling-final-build/assets/AppStatusBadge.vue_vue_type_script_setup_true_lang-CHRKQPfw.js      0.33 kB │ gzip:   0.25 kB
+.tmp/manual-scheduling-final-build/assets/useToast-BN4CTyCQ.js                                                0.34 kB │ gzip:   0.25 kB
+.tmp/manual-scheduling-final-build/assets/export-BblXOGSb.js                                                  0.38 kB │ gzip:   0.30 kB
+.tmp/manual-scheduling-final-build/assets/schedule-date-C26Sytjz.js                                           0.39 kB │ gzip:   0.27 kB
+.tmp/manual-scheduling-final-build/assets/ForbiddenView-Dd_NUm9e.js                                           0.47 kB │ gzip:   0.33 kB
+.tmp/manual-scheduling-final-build/assets/useRecordDetail-DuEEIpru.js                                         0.48 kB │ gzip:   0.31 kB
+.tmp/manual-scheduling-final-build/assets/AppErrorState.vue_vue_type_script_setup_true_lang-DC2KHNoc.js       0.52 kB │ gzip:   0.36 kB
+.tmp/manual-scheduling-final-build/assets/AppEmptyState.vue_vue_type_script_setup_true_lang-nQCKcBL4.js       0.53 kB │ gzip:   0.36 kB
+.tmp/manual-scheduling-final-build/assets/AppKpiCard-Cr42tM4a.js                                              0.64 kB │ gzip:   0.43 kB
+.tmp/manual-scheduling-final-build/assets/attendance-Biv9Pfus.js                                              0.66 kB │ gzip:   0.32 kB
+.tmp/manual-scheduling-final-build/assets/PayrollListView-DS2bgLsh.js                                         0.76 kB │ gzip:   0.34 kB
+.tmp/manual-scheduling-final-build/assets/usePeriodPermissions-C8ueLJiV.js                                    0.76 kB │ gzip:   0.45 kB
+.tmp/manual-scheduling-final-build/assets/LeaveDetailView-DOgBWSnC.js                                         0.81 kB │ gzip:   0.41 kB
+.tmp/manual-scheduling-final-build/assets/ReportDetailView-50Q5conj.js                                        0.82 kB │ gzip:   0.41 kB
+.tmp/manual-scheduling-final-build/assets/PayrollDetailView-DocjJvgT.js                                       0.82 kB │ gzip:   0.41 kB
+.tmp/manual-scheduling-final-build/assets/OvertimeDetailView-B3kvfJcB.js                                      0.82 kB │ gzip:   0.41 kB
+.tmp/manual-scheduling-final-build/assets/PositionDetailView-Dz4h3yFd.js                                      0.82 kB │ gzip:   0.41 kB
+.tmp/manual-scheduling-final-build/assets/AttendanceDetailView-Cp2er_Qx.js                                    0.82 kB │ gzip:   0.41 kB
+.tmp/manual-scheduling-final-build/assets/DepartmentDetailView-CagjhNt8.js                                    0.83 kB │ gzip:   0.41 kB
+.tmp/manual-scheduling-final-build/assets/NightShiftDetailView-DnMLXl9f.js                                    0.83 kB │ gzip:   0.42 kB
+.tmp/manual-scheduling-final-build/assets/ContractTypeDetailView-Cj5l81L0.js                                  0.83 kB │ gzip:   0.42 kB
+.tmp/manual-scheduling-final-build/assets/ServiceChargeDetailView-DGkauvFe.js                                 0.83 kB │ gzip:   0.42 kB
+.tmp/manual-scheduling-final-build/assets/AllowanceTypeDetailView-Bu7ER5Au.js                                 0.83 kB │ gzip:   0.42 kB
+.tmp/manual-scheduling-final-build/assets/useRecords-C4gor75p.js                                              0.85 kB │ gzip:   0.50 kB
+.tmp/manual-scheduling-final-build/assets/ServiceChargeListView-DAp0Yy5N.js                                   0.88 kB │ gzip:   0.43 kB
+.tmp/manual-scheduling-final-build/assets/ReportListView-D5av35ha.js                                          0.97 kB │ gzip:   0.45 kB
+.tmp/manual-scheduling-final-build/assets/OvertimeListView-MeK3n5vG.js                                        0.97 kB │ gzip:   0.45 kB
+.tmp/manual-scheduling-final-build/assets/PositionListView-CAgQYLGV.js                                        0.97 kB │ gzip:   0.45 kB
+.tmp/manual-scheduling-final-build/assets/DepartmentListView-DvUm4_to.js                                      0.98 kB │ gzip:   0.45 kB
+.tmp/manual-scheduling-final-build/assets/NightShiftListView-BFywwr-m.js                                      0.98 kB │ gzip:   0.45 kB
+.tmp/manual-scheduling-final-build/assets/ContractTypeListView-BlrF26rV.js                                    0.98 kB │ gzip:   0.45 kB
+.tmp/manual-scheduling-final-build/assets/AllowanceTypeListView-BKKs4qVF.js                                   0.98 kB │ gzip:   0.45 kB
+.tmp/manual-scheduling-final-build/assets/employee.service-BUh5R_CY.js                                        1.49 kB │ gzip:   0.80 kB
+.tmp/manual-scheduling-final-build/assets/recruitment-BHh3SOyQ.js                                             1.59 kB │ gzip:   0.90 kB
+.tmp/manual-scheduling-final-build/assets/index-D4AX7WJm.js                                                   1.73 kB │ gzip:   1.03 kB
+.tmp/manual-scheduling-final-build/assets/schedule-shift.service-iP2Hxu6-.js                                  2.50 kB │ gzip:   1.17 kB
+.tmp/manual-scheduling-final-build/assets/employee.documents-B2oCnuR4.js                                      2.94 kB │ gzip:   0.75 kB
+.tmp/manual-scheduling-final-build/assets/AppDataTable.vue_vue_type_script_setup_true_lang-Cg8rgm7i.js        2.97 kB │ gzip:   1.48 kB
+.tmp/manual-scheduling-final-build/assets/EmployeeDetailView-Vl1jO_hj.js                                      3.09 kB │ gzip:   1.61 kB
+.tmp/manual-scheduling-final-build/assets/ContractExpiryView-BJ2btAUQ.js                                      3.11 kB │ gzip:   1.50 kB
+.tmp/manual-scheduling-final-build/assets/period.service-f9xD9N46.js                                          3.13 kB │ gzip:   1.40 kB
+.tmp/manual-scheduling-final-build/assets/AppLoading.vue_vue_type_script_setup_true_lang-BGA0-0YL.js          3.23 kB │ gzip:   1.31 kB
+.tmp/manual-scheduling-final-build/assets/PeopleHubView-B2hkGpz1.js                                           3.24 kB │ gzip:   1.52 kB
+.tmp/manual-scheduling-final-build/assets/index-BbklO8J7.js                                                   3.32 kB │ gzip:   1.23 kB
+.tmp/manual-scheduling-final-build/assets/employee-Bu5VkJwz.js                                                3.37 kB │ gzip:   1.33 kB
+.tmp/manual-scheduling-final-build/assets/LoginView-jJV2UPAA.js                                               3.65 kB │ gzip:   1.59 kB
+.tmp/manual-scheduling-final-build/assets/employee-history-CjE1ILvO.js                                        3.71 kB │ gzip:   1.64 kB
+.tmp/manual-scheduling-final-build/assets/EmployeeCreateView-DVU03Fus.js                                      4.40 kB │ gzip:   2.23 kB
+.tmp/manual-scheduling-final-build/assets/EmployeeListView-D0Vg24fR.js                                        5.01 kB │ gzip:   2.24 kB
+.tmp/manual-scheduling-final-build/assets/index-sNJkjOaQ.js                                                   5.16 kB │ gzip:   1.68 kB
+.tmp/manual-scheduling-final-build/assets/StatutoryHome-zIXO4HWj.js                                           5.24 kB │ gzip:   1.91 kB
+.tmp/manual-scheduling-final-build/assets/AppForm.vue_vue_type_script_setup_true_lang-CctMEcep.js             6.59 kB │ gzip:   2.91 kB
+.tmp/manual-scheduling-final-build/assets/record.service-CbFdqg_m.js                                          6.62 kB │ gzip:   3.24 kB
+.tmp/manual-scheduling-final-build/assets/recruitment.service-DmCRDkAN.js                                     7.19 kB │ gzip:   2.69 kB
+.tmp/manual-scheduling-final-build/assets/AppShell-B1b2Ttjd.js                                                7.26 kB │ gzip:   2.81 kB
+.tmp/manual-scheduling-final-build/assets/useContractPermission-BgFlOhQl.js                                   7.51 kB │ gzip:   2.70 kB
+.tmp/manual-scheduling-final-build/assets/PayrollListView.vue_vue_type_script_setup_true_lang-B98dBU1h.js     7.86 kB │ gzip:   3.28 kB
+.tmp/manual-scheduling-final-build/assets/index-CkibUOga.js                                                   7.91 kB │ gzip:   2.23 kB
+.tmp/manual-scheduling-final-build/assets/PeriodDetailPage-C09Je-Sf.js                                        9.42 kB │ gzip:   3.62 kB
+.tmp/manual-scheduling-final-build/assets/PeriodListPage-CAJMT3I8.js                                         10.00 kB │ gzip:   4.12 kB
+.tmp/manual-scheduling-final-build/assets/ContractCreateView-BuTChdBz.js                                     10.12 kB │ gzip:   4.10 kB
+.tmp/manual-scheduling-final-build/assets/ModuleDetailView.vue_vue_type_script_setup_true_lang-CZFy1pXI.js   10.84 kB │ gzip:   4.07 kB
+.tmp/manual-scheduling-final-build/assets/DashboardView-Fyx1Rw_L.js                                          11.39 kB │ gzip:   4.74 kB
+.tmp/manual-scheduling-final-build/assets/ContractListView-vuF7-fFu.js                                       11.39 kB │ gzip:   4.39 kB
+.tmp/manual-scheduling-final-build/assets/index-Dw7ZXoy5.js                                                  12.72 kB │ gzip:   3.50 kB
+.tmp/manual-scheduling-final-build/assets/RecruitmentFormView-oQJj5u5v.js                                    12.93 kB │ gzip:   4.12 kB
+.tmp/manual-scheduling-final-build/assets/reports-DlZa8RLh.js                                                12.93 kB │ gzip:   5.58 kB
+.tmp/manual-scheduling-final-build/assets/ContractForm-Dke_VUyK.js                                           13.53 kB │ gzip:   4.70 kB
+.tmp/manual-scheduling-final-build/assets/AttendanceDashboardView-CH9wpiAT.js                                17.06 kB │ gzip:   6.16 kB
+.tmp/manual-scheduling-final-build/assets/AttendanceSyncPage-DPxSJARa.js                                     21.19 kB │ gzip:   7.95 kB
+.tmp/manual-scheduling-final-build/assets/RecruitmentView-Clt_Ipmn.js                                        25.57 kB │ gzip:   8.46 kB
+.tmp/manual-scheduling-final-build/assets/EmployeeProfileForm-B_TxmYBw.js                                    25.62 kB │ gzip:   8.84 kB
+.tmp/manual-scheduling-final-build/assets/index-DRTIxdTt.js                                                  36.26 kB │ gzip:   9.01 kB
+.tmp/manual-scheduling-final-build/assets/AnnualLeavePage-CZx9t4i_.js                                        41.09 kB │ gzip:  12.82 kB
+.tmp/manual-scheduling-final-build/assets/LeaveListView-BObNC5De.js                                          41.83 kB │ gzip:  13.79 kB
+.tmp/manual-scheduling-final-build/assets/ModuleListView.vue_vue_type_script_setup_true_lang-Co3zq10a.js     57.61 kB │ gzip:  14.17 kB
+.tmp/manual-scheduling-final-build/assets/index-D59gOEv3.js                                                  75.24 kB │ gzip:  18.45 kB
+.tmp/manual-scheduling-final-build/assets/AttendanceWorkspaceView-Bsd2U98-.js                                87.75 kB │ gzip:  27.58 kB
+.tmp/manual-scheduling-final-build/assets/AppDatePicker-Ddj5A--L.js                                         104.91 kB │ gzip:  22.60 kB
+.tmp/manual-scheduling-final-build/assets/AttendanceReconciliationWorkspace-BKS60tfc.js                     111.05 kB │ gzip:  32.32 kB
+.tmp/manual-scheduling-final-build/assets/ScheduleListView-BQqlnkXi.js                                      199.35 kB │ gzip:  54.70 kB
+.tmp/manual-scheduling-final-build/assets/quill-BKoT5U3A.js                                                 204.03 kB │ gzip:  61.08 kB
+.tmp/manual-scheduling-final-build/assets/index-D2J56dn6.js                                                 272.80 kB │ gzip:  55.82 kB
+.tmp/manual-scheduling-final-build/assets/index-U4DVlIr9.js                                                 779.05 kB │ gzip: 216.40 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 27.61s

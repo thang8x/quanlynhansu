@@ -1,0 +1,238 @@
+schema {
+  query: RootQueries
+  mutation: RootMutations
+}
+
+type RootQueries {
+  ping: String!
+  taoSoHopDongLaoDong(maLoaiHopDong: String!, ngayKyHopDong: Date!): String!
+    @authorize(policy: "HOPDONG_CREATE")
+    @cost(weight: "10")
+  danhSachHopDong(input: DanhSachHopDongInput!): HopDongPage!
+    @authorize(policy: "HOPDONG_VIEW")
+    @cost(weight: "10")
+  "Danh sách nhân viên có hợp đồng, phân trang tại CSDL; số lượng và hợp đồng hiện tại xét trên toàn bộ lịch sử."
+  danhSachNhanVienHopDong(input: DanhSachHopDongInput!): NhanVienHopDongPage!
+    @authorize(policy: "HOPDONG_VIEW")
+    @cost(weight: "10")
+  hopDongTheoNhanVien(
+    maNhanVien: String!
+    pageIndex: Int! = 1
+    pageSize: Int! = 10
+  ): HopDongPage! @authorize(policy: "HOPDONG_VIEW") @cost(weight: "10")
+  "Thống kê trực tiếp từ HopDongLaoDong: nhân viên, hợp đồng, đang hiệu lực và hết hạn trong 30 ngày."
+  thongKeHopDong: HopDongStatistics!
+    @authorize(policy: "HOPDONG_VIEW")
+    @cost(weight: "10")
+  lichSuHopDongLaoDong(maNhanVien: String!): [HopDongDto!]!
+    @authorize(policy: "HOPDONG_VIEW")
+    @cost(weight: "10")
+  thongTinHopDong(id: String!): HopDongDetailDto!
+    @authorize(policy: "HOPDONG_VIEW")
+    @cost(weight: "10")
+  kiemTraThoiHanHopDong: HopDongExpiryResult!
+    @authorize(policy: "HOPDONG_VIEW")
+    @cost(weight: "10")
+}
+
+type RootMutations {
+  ping: String!
+}
+
+type HopDongDetailDto {
+  phuCaps: [HopDongPhuCapDto!]!
+  id: String!
+  maNhanVien: String!
+  tenNhanVien: String!
+  soHopDongLaoDong: String!
+  maLoaiHopDong: String!
+  tenLoaiHopDong: String
+  maBoPhan: String
+  tenBoPhan: String
+  maChucVu: String
+  tenChucVu: String
+  ngayKyHopDong: Date!
+  ngayBatDau: Date!
+  ngayKetThuc: Date
+  luongCoBan: Decimal!
+  mucDongBHXH: Decimal
+  luongPhuCap: Decimal
+  tongThuNhap: Decimal!
+  luongThuViec: Decimal!
+  ngayDuyetHopDong: DateTime
+  nguoiKyDuyet: String
+  trangThaiHopDong: String!
+  tenTrangThaiHopDong: String!
+  ghiChu: String
+  createdAt: DateTime!
+  createdBy: String
+  updatedAt: DateTime
+  updatedBy: String
+  soNgayConLai: Int
+}
+
+type HopDongDistribution {
+  ma: String!
+  ten: String!
+  soLuong: Int!
+  dangHieuLuc: Int!
+  choKy: Int!
+}
+
+type HopDongDto {
+  id: String!
+  maNhanVien: String!
+  tenNhanVien: String!
+  soHopDongLaoDong: String!
+  maLoaiHopDong: String!
+  tenLoaiHopDong: String
+  maBoPhan: String
+  tenBoPhan: String
+  maChucVu: String
+  tenChucVu: String
+  ngayKyHopDong: Date!
+  ngayBatDau: Date!
+  ngayKetThuc: Date
+  luongCoBan: Decimal!
+  mucDongBHXH: Decimal
+  luongPhuCap: Decimal
+  phuCaps: [HopDongPhuCapDto!]
+  tongThuNhap: Decimal!
+  luongThuViec: Decimal!
+  ngayDuyetHopDong: DateTime
+  nguoiKyDuyet: String
+  trangThaiHopDong: String!
+  tenTrangThaiHopDong: String!
+  ghiChu: String
+  createdAt: DateTime!
+  createdBy: String
+  updatedAt: DateTime
+  updatedBy: String
+  soNgayConLai: Int
+}
+
+type HopDongExpiryResult {
+  totalRecords: Int!
+  items: [HopDongDto!]!
+}
+
+type HopDongPage {
+  pageIndex: Int!
+  pageSize: Int!
+  totalRecords: Int!
+  totalPages: Int!
+  items: [HopDongDto!]!
+}
+
+type HopDongPhuCapDto {
+  maHopDong: String!
+  maPhuCap: String!
+  tenPhuCap: String
+  soTien: Decimal!
+  tyLe: Decimal
+  mucTinh: Int
+  ghiChu: String
+  isActive: Boolean!
+}
+
+type HopDongStatistics {
+  choKy: Int!
+  nhanVienNhieuHopDongHieuLuc: Int!
+  theoLoaiHopDong: [HopDongDistribution!]!
+  theoBoPhan: [HopDongDistribution!]!
+  tongNhanVien: Int!
+  tongHopDong: Int!
+  dangHieuLuc: Int!
+  sapHetHan: Int!
+  ngayThongKe: Date!
+}
+
+type NhanVienHopDongDto {
+  maNhanVien: String!
+  tenNhanVien: String!
+  maBoPhan: String
+  tenBoPhan: String
+  maChucVu: String
+  tenChucVu: String
+  soLuongHopDong: Int!
+  soHopDongHieuLuc: Int!
+  coNhieuHopDongHieuLuc: Boolean!
+  hopDongHienTaiId: String
+  soHopDongHienTai: String
+  tenLoaiHopDongHienTai: String
+  ngayBatDau: Date
+  ngayKetThuc: Date
+  trangThaiHopDong: String
+}
+
+type NhanVienHopDongPage {
+  pageIndex: Int!
+  pageSize: Int!
+  totalRecords: Int!
+  totalPages: Int!
+  items: [NhanVienHopDongDto!]!
+}
+
+input DanhSachHopDongInput {
+  chiSapHetHan: Boolean! = false
+  keyword: String
+  maNhanVien: String
+  maLoaiHopDong: String
+  maBoPhan: String
+  maChucVu: String
+  trangThaiHopDong: String
+  tuNgay: Date
+  denNgay: Date
+  ngayBatDauTu: Date
+  ngayBatDauDen: Date
+  ngayKetThucTu: Date
+  ngayKetThucDen: Date
+  pageIndex: Int!
+  pageSize: Int!
+  sortField: String
+  sortDirection: String
+}
+
+"Defines when a policy shall be executed."
+enum ApplyPolicy {
+  "Before the resolver was executed."
+  BEFORE_RESOLVER
+  "After the resolver was executed."
+  AFTER_RESOLVER
+  "The policy is applied in the validation step before the execution."
+  VALIDATION
+}
+
+"The `Date` scalar type represents a date in UTC."
+scalar Date
+  @specifiedBy(url: "https://scalars.graphql.org/chillicream/date.html")
+
+"The `DateTime` scalar type represents a date and time with time zone offset information."
+scalar DateTime
+  @specifiedBy(url: "https://scalars.graphql.org/chillicream/date-time.html")
+
+"The `Decimal` scalar type represents a decimal floating-point number with high precision."
+scalar Decimal
+  @specifiedBy(url: "https://scalars.graphql.org/chillicream/decimal.html")
+
+"The authorize directive."
+directive @authorize(
+  "The name of the authorization policy that determines access to the annotated resource."
+  policy: String
+  "Roles that are allowed to access the annotated resource."
+  roles: [String!]
+  "Defines when the authorize directive shall be applied. By default the authorize directive is applied before the resolver is executed."
+  apply: ApplyPolicy! = BEFORE_RESOLVER
+) repeatable on OBJECT | FIELD_DEFINITION
+
+"The purpose of the `cost` directive is to define a `weight` for GraphQL types, fields, and arguments. Static analysis can use these weights when calculating the overall cost of a query or response."
+directive @cost(
+  "The `weight` argument defines what value to add to the overall cost for every appearance, or possible appearance, of a type, field, argument, etc."
+  weight: String!
+) on
+  | SCALAR
+  | OBJECT
+  | FIELD_DEFINITION
+  | ARGUMENT_DEFINITION
+  | ENUM
+  | INPUT_FIELD_DEFINITION

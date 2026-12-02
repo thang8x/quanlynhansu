@@ -1,0 +1,24 @@
+
+ RUN  v3.2.7 D:/Projects/Hospital/HrmsFontEnd/frontend
+
+ ✓ src/services/modules/decision-directory.service.test.ts (7 tests) 1247ms
+   ✓ validates the three directory operations against the generated backend schema  1071ms
+ ✓ src/utils/error-message.test.ts (20 tests) 939ms
+   ✓ resolves system errors in shared screens while preserving HTTP error keys  693ms
+ ✓ src/modules/employee-decisions/decision-service.test.ts (15 tests) 2146ms
+   ✓ real decision API integration > supports empty drafts and reloads summaries from every server page  1849ms
+ ✓ src/modules/employee-decisions/decision-screens.test.ts (17 tests) 10493ms
+   ✓ decision phase 1 screens > renders decision-dashboard from API-backed state  3777ms
+   ✓ decision phase 1 screens > renders decision-list from API-backed state  751ms
+   ✓ decision phase 1 screens > renders decision-create from API-backed state  4637ms
+   ✓ decision phase 1 screens > renders decision-detail from API-backed state  426ms
+   ✓ decision phase 1 screens > renders decision-approvals from API-backed state  457ms
+ ✓ src/modules/employee-decisions/decision-domain.test.ts (10 tests) 46ms
+ ✓ src/modules/employee-decisions/decision-directory.test.ts (8 tests) 33ms
+ ✓ src/modules/employee-decisions/decision-types.test.ts (9 tests) 29ms
+
+ Test Files  7 passed (7)
+      Tests  86 passed (86)
+   Start at  09:09:50
+   Duration  23.90s (transform 10.00s, setup 0ms, collect 18.70s, tests 14.93s, environment 3ms, prepare 5.75s)
+

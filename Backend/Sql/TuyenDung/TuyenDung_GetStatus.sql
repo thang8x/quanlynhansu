@@ -1,0 +1,3 @@
+SELECT TrangThai
+FROM TiepNhanNhanSu WITH (UPDLOCK, HOLDLOCK)
+WHERE Id = @Id;

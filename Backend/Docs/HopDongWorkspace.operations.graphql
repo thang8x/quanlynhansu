@@ -1,0 +1,61 @@
+# Endpoint: POST /graphql. Authorization: Bearer <access token>.
+# Required permission: HOPDONG_VIEW.
+query ThongKeHopDong {
+  thongKeHopDong {
+    tongNhanVien
+    tongHopDong
+    dangHieuLuc
+    sapHetHan
+    ngayThongKe
+  }
+}
+
+# Variables: {"input":{"pageIndex":1,"pageSize":10}}
+# Optional filters: keyword, maNhanVien, maLoaiHopDong, maBoPhan,
+# maChucVu, trangThaiHopDong, tuNgay, denNgay,
+# ngayBatDauTu, ngayBatDauDen, ngayKetThucTu, ngayKetThucDen.
+# Date filters use YYYY-MM-DD. tuNgay/denNgay filter the signing date.
+query DanhSachNhanVienHopDong($input: DanhSachHopDongInput!) {
+  danhSachNhanVienHopDong(input: $input) {
+    pageIndex
+    pageSize
+    totalRecords
+    totalPages
+    items {
+      maNhanVien
+      tenNhanVien
+      maBoPhan
+      tenBoPhan
+      maChucVu
+      tenChucVu
+      soLuongHopDong
+      soHopDongHieuLuc
+      coNhieuHopDongHieuLuc
+      hopDongHienTaiId
+      soHopDongHienTai
+      tenLoaiHopDongHienTai
+      ngayBatDau
+      ngayKetThuc
+      trangThaiHopDong
+    }
+  }
+}
+
+
+query ThongKeDashboardHopDong {
+  thongKeHopDong {
+    tongNhanVien tongHopDong dangHieuLuc sapHetHan ngayThongKe
+    choKy nhanVienNhieuHopDongHieuLuc
+    theoLoaiHopDong { ma ten soLuong dangHieuLuc choKy }
+    theoBoPhan { ma ten soLuong dangHieuLuc choKy }
+  }
+}
+
+query HopDongCanXuLy {
+  sapHetHan: danhSachHopDong(input: { pageIndex: 1, pageSize: 5, chiSapHetHan: true, sortField: "ngayKetThuc", sortDirection: "ASC" }) {
+    totalRecords pageIndex pageSize items { id maNhanVien tenNhanVien soHopDongLaoDong ngayKetThuc soNgayConLai }
+  }
+  choKy: danhSachHopDong(input: { pageIndex: 1, pageSize: 5, trangThaiHopDong: "PENDING", sortField: "ngayKyHopDong", sortDirection: "ASC" }) {
+    totalRecords pageIndex pageSize items { id maNhanVien tenNhanVien soHopDongLaoDong ngayKyHopDong trangThaiHopDong }
+  }
+}

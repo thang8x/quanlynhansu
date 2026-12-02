@@ -1,0 +1,654 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wizard Tạo Quyết định (6 Bước) — Grand Horizon HRMS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#107C10',
+        'on-success': '#FFFFFF',
+        'success-container': '#DFF6DD',
+        'on-success-container': '#0B530B',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF4CE',
+        'on-warning-container': '#5C3600',
+        'light-primary': '#005396',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6CBD',
+        'light-on-primary-container': '#E3ECFF',
+        'light-secondary': '#486080',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C1D9FF',
+        'light-on-secondary-container': '#18314F',
+        'light-tertiary': '#834000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE7DA',
+        'light-on-tertiary-container': '#502400',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F3F4F8',
+        'light-on-background': '#191C21',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D8DAE1',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FB',
+        'light-surface-container': '#ECEDF5',
+        'light-surface-container-high': '#E6E8EF',
+        'light-surface-container-highest': '#E0E2E9',
+        'light-on-surface': '#191C21',
+        'light-surface-variant': '#DDE3F0',
+        'light-on-surface-variant': '#414751',
+        'light-outline': '#717783',
+        'light-outline-variant': '#C1C7D3',
+        'light-inverse-surface': '#2D3036',
+        'light-inverse-on-surface': '#EFF0F8',
+        'light-inverse-primary': '#A3C9FF',
+        'dark-primary': '#A3C9FF',
+        'dark-on-primary': '#00315C',
+        'dark-primary-container': '#0F6CBD',
+        'dark-on-primary-container': '#E3ECFF',
+        'dark-secondary': '#B0C8ED',
+        'dark-on-secondary': '#18314F',
+        'dark-secondary-container': '#334A6A',
+        'dark-on-secondary-container': '#EBF1FF',
+        'dark-tertiary': '#FFB786',
+        'dark-on-tertiary': '#502400',
+        'dark-tertiary-container': '#A85300',
+        'dark-on-tertiary-container': '#FFE7DA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101419',
+        'dark-on-background': '#E0E2E9',
+        'dark-surface': '#101419',
+        'dark-surface-dim': '#101419',
+        'dark-surface-bright': '#36393F',
+        'dark-surface-container-lowest': '#0B0E13',
+        'dark-surface-container-low': '#191C21',
+        'dark-surface-container': '#1D2025',
+        'dark-surface-container-high': '#272A30',
+        'dark-surface-container-highest': '#32353B',
+        'dark-on-surface': '#E0E2E9',
+        'dark-surface-variant': '#414751',
+        'dark-on-surface-variant': '#C1C7D3',
+        'dark-outline': '#8B919D',
+        'dark-outline-variant': '#414751',
+        'dark-inverse-surface': '#E0E2E9',
+        'dark-inverse-on-surface': '#2D3036',
+        'dark-inverse-primary': '#0060AB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex w-full" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Left Sidebar -->
+    <aside class="w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-14 px-4 flex items-center gap-3 border-b border-light-outline-variant">
+          <div class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">domain</span>
+          </div>
+          <div class="min-w-0">
+            <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface leading-tight">Grand Horizon</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant leading-tight">Hotel HRMS • Win11</p>
+          </div>
+        </div>
+
+        <nav class="p-3 flex flex-col gap-5" aria-label="Menu chính">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider px-3 mb-1.5">Quản lý nhân sự</p>
+            <ul class="flex flex-col gap-0.5">
+              <li><a href="../employee-history/EmployeeHistory.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">badge</span><span class="font-body text-body-md">Hồ sơ nhân viên</span></a></li>
+              <li><a href="../decision-list/DecisionList.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">contract</span><span class="font-body text-body-md">Hợp đồng lao động</span></a></li>
+            </ul>
+          </div>
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider px-3 mb-1.5">Điều chuyển &amp; quyết định</p>
+            <ul class="flex flex-col gap-0.5">
+              <li><a href="../decision-dashboard/DecisionDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">dashboard</span><span class="font-body text-body-md">Tổng quan quyết định</span></a></li>
+              <li><a href="../decision-list/DecisionList.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">list_alt</span><span class="font-body text-body-md">Danh sách quyết định</span></a></li>
+              <li><a href="../decision-create/DecisionCreate.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded-md bg-light-surface-variant text-light-primary font-semibold"><span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">note_add</span><span class="font-label text-label-lg">Tạo quyết định</span></a></li>
+              <li><a href="../approval-inbox/ApprovalInbox.html" class="flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px]">fact_check</span><span class="font-body text-body-md">Chờ phê duyệt</span></span><span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">3</span></a></li>
+              <li><a href="../decision-issue/DecisionIssue.html" class="flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px]">verified</span><span class="font-body text-body-md">Ban hành quyết định</span></span><span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">1</span></a></li>
+              <li><a href="../employee-history/EmployeeHistory.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">history</span><span class="font-body text-body-md">Lịch sử thay đổi nhân sự</span></a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="p-4 border-t border-light-outline-variant bg-light-surface-container-low">
+        <p class="font-label text-label-sm text-light-on-surface">Phiên bản HRMS v1.0</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Vue 3 • GraphQL • SQL Server</p>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="h-14 bg-light-surface-container-lowest border-b border-light-outline-variant px-6 flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[18px]">home</span>
+          <span class="font-body text-body-sm">HRMS</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+          <a href="../decision-list/DecisionList.html" class="font-body text-body-sm hover:underline">Danh sách quyết định</a>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+          <span class="font-label text-label-md text-light-on-surface">Tạo quyết định mới</span>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md">MT</div>
+          <div>
+            <p class="font-label text-label-md text-light-on-surface leading-tight">Nguyễn Minh Tú</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant leading-tight">HR Manager</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-6 flex flex-col gap-5">
+        <div class="flex items-center justify-between">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Wizard Tạo Quyết định Nhân sự</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Một quyết định có thể áp dụng cho nhiều nhân viên với nhiều nội dung điều chỉnh khác nhau.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="showToast(&#39;Đã lưu bản nháp QĐ-2026-021 vào hệ thống.&#39;)" class="px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Lưu bản nháp</button>
+          </div>
+        </div>
+
+        <!-- 6-Step Progress Stepper -->
+        <nav aria-label="Tiến trình 6 bước" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 shadow-sm">
+          <ol class="grid grid-cols-6 gap-2" id="stepperNav">
+            <li><button type="button" onclick="goStep(1)" class="step-btn w-full flex items-center gap-2.5 p-2 rounded-md text-left" data-step="1"><span class="step-num w-7 h-7 rounded-full flex items-center justify-center font-label text-label-md shrink-0">1</span><span class="min-w-0"><span class="block font-label text-label-sm">Bước 1</span><span class="block font-body text-body-sm truncate">Thông tin QĐ</span></span></button></li>
+            <li><button type="button" onclick="goStep(2)" class="step-btn w-full flex items-center gap-2.5 p-2 rounded-md text-left" data-step="2"><span class="step-num w-7 h-7 rounded-full flex items-center justify-center font-label text-label-md shrink-0">2</span><span class="min-w-0"><span class="block font-label text-label-sm">Bước 2</span><span class="block font-body text-body-sm truncate">Phạm vi áp dụng</span></span></button></li>
+            <li><button type="button" onclick="goStep(3)" class="step-btn w-full flex items-center gap-2.5 p-2 rounded-md text-left" data-step="3"><span class="step-num w-7 h-7 rounded-full flex items-center justify-center font-label text-label-md shrink-0">3</span><span class="min-w-0"><span class="block font-label text-label-sm">Bước 3</span><span class="block font-body text-body-sm truncate">Chọn nhân viên</span></span></button></li>
+            <li><button type="button" onclick="goStep(4)" class="step-btn w-full flex items-center gap-2.5 p-2 rounded-md text-left" data-step="4"><span class="step-num w-7 h-7 rounded-full flex items-center justify-center font-label text-label-md shrink-0">4</span><span class="min-w-0"><span class="block font-label text-label-sm">Bước 4</span><span class="block font-body text-body-sm truncate">Nội dung điều chỉnh</span></span></button></li>
+            <li><button type="button" onclick="goStep(5)" class="step-btn w-full flex items-center gap-2.5 p-2 rounded-md text-left" data-step="5"><span class="step-num w-7 h-7 rounded-full flex items-center justify-center font-label text-label-md shrink-0">5</span><span class="min-w-0"><span class="block font-label text-label-sm">Bước 5</span><span class="block font-body text-body-sm truncate">Xem trước QĐ</span></span></button></li>
+            <li><button type="button" onclick="goStep(6)" class="step-btn w-full flex items-center gap-2.5 p-2 rounded-md text-left" data-step="6"><span class="step-num w-7 h-7 rounded-full flex items-center justify-center font-label text-label-md shrink-0">6</span><span class="min-w-0"><span class="block font-label text-label-sm">Bước 6</span><span class="block font-body text-body-sm truncate">Gửi phê duyệt</span></span></button></li>
+          </ol>
+        </nav>
+
+        <!-- STEP 1: THÔNG TIN QUYẾT ĐỊNH -->
+        <section id="step-1" class="step-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface mb-4">Bước 1 — Thông tin chung của Quyết định</h2>
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Số quyết định <span class="text-light-on-surface-variant font-normal">(Tự sinh)</span></label>
+              <input type="text" value="QĐ-2026-021" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-low font-mono text-mono-md py-2 px-3">
+            </div>
+            <div>
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Loại quyết định (Cho phép chọn nhiều nội dung)</label>
+              <select class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+                <option selected>Quyết định tổng hợp (Điều chuyển + Bổ nhiệm + Lương/Phụ cấp)</option>
+                <option>Điều chuyển công tác</option>
+                <option>Bổ nhiệm chức vụ</option>
+                <option>Miễn nhiệm chức vụ</option>
+                <option>Điều chỉnh lương</option>
+                <option>Điều chỉnh phụ cấp</option>
+                <option>Điều chỉnh chế độ nhân sự</option>
+              </select>
+            </div>
+            <div class="col-span-2">
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Tên quyết định *</label>
+              <input type="text" value="Quyết định điều chuyển, bổ nhiệm &amp; điều chỉnh chế độ nhân sự Khối Tiền sảnh Q4/2026" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+            </div>
+            <div>
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Ngày quyết định (DD/MM/YYYY)</label>
+              <input type="text" value="28/11/2026" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-md py-2 px-3">
+            </div>
+            <div>
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Ngày hiệu lực (DD/MM/YYYY) *</label>
+              <input type="text" value="01/12/2026" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-md py-2 px-3">
+            </div>
+            <div class="col-span-2">
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Lý do quyết định</label>
+              <input type="text" value="Tái cơ cấu nhân sự đón mùa cao điểm du lịch cuối năm và ghi nhận kết quả đánh giá KPI 2026." class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+            </div>
+            <div class="col-span-2">
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Nội dung quyết định</label>
+              <textarea rows="3" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md py-2 px-3">Căn cứ Quy chế lương thưởng Khách sạn Grand Horizon; Xét đề nghị của Trưởng bộ phận Lễ tân và Phòng Nhân sự; Quyết định điều chuyển, bổ nhiệm chức vụ và điều chỉnh mức lương cơ bản, phụ cấp chức vụ cho các nhân sự có tên trong danh sách đính kèm.</textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- STEP 2: PHẠM VI ÁP DỤNG -->
+        <section id="step-2" class="step-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface mb-4">Bước 2 — Phạm vi áp dụng</h2>
+          <div class="grid grid-cols-2 gap-4 mb-5">
+            <label class="border border-light-outline-variant rounded-md p-4 cursor-pointer hover:border-light-primary flex items-start gap-3">
+              <input type="radio" name="scope" class="mt-1 text-light-primary focus:ring-light-primary">
+              <div>
+                <p class="font-title text-title-md text-light-on-surface">A. Toàn khách sạn</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Áp dụng cho toàn bộ nhân viên phù hợp điều kiện lọc trên toàn hệ thống khách sạn.</p>
+              </div>
+            </label>
+            <label class="border-2 border-light-primary bg-light-surface-container-low rounded-md p-4 cursor-pointer flex items-start gap-3">
+              <input type="radio" name="scope" checked class="mt-1 text-light-primary focus:ring-light-primary">
+              <div>
+                <p class="font-title text-title-md text-light-primary">B. Theo bộ phận (Có thể kết hợp nhiều phạm vi)</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Chọn một hoặc nhiều bộ phận, chức vụ và điều kiện hợp đồng cụ thể.</p>
+              </div>
+            </label>
+          </div>
+          <div class="grid grid-cols-4 gap-4">
+            <div>
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Bộ phận (Multi-select)</label>
+              <select class="w-full rounded-md border-light-outline-variant font-body text-body-md py-2 px-3">
+                <option selected>Lễ tân, Nhà hàng, Buồng phòng</option>
+                <option>Toàn bộ bộ phận</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Chức vụ (DanhMucChucVu)</label>
+              <select class="w-full rounded-md border-light-outline-variant font-body text-body-md py-2 px-3">
+                <option selected>Nhân viên, Tổ trưởng, Giám sát</option>
+                <option>Tất cả chức vụ</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Tình trạng nhân viên</label>
+              <select class="w-full rounded-md border-light-outline-variant font-body text-body-md py-2 px-3">
+                <option selected>Đang làm việc</option>
+                <option>Thử việc</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-label text-label-md text-light-on-surface mb-1">Loại hợp đồng</label>
+              <select class="w-full rounded-md border-light-outline-variant font-body text-body-md py-2 px-3">
+                <option selected>HĐ Không xác định &amp; Xác định TH</option>
+                <option>Tất cả loại HĐ</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- STEP 3: LỰA CHỌN NHÂN VIÊN -->
+        <section id="step-3" class="step-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface">Bước 3 — Lựa chọn Nhân viên áp dụng</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Đã chọn: <strong class="text-light-primary font-mono">3 nhân viên</strong></p>
+            </div>
+            <div class="flex items-center gap-2">
+              <input type="text" placeholder="Tìm mã NV hoặc họ tên..." class="rounded-md border-light-outline-variant font-body text-body-md py-1.5 px-3">
+              <button type="button" onclick="showToast(&#39;Đã chọn theo bộ phận Lễ tân &amp; Nhà hàng.&#39;)" class="px-3 py-1.5 rounded-md border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low">Chọn theo bộ phận</button>
+            </div>
+          </div>
+          <div data-component-id="table-selectable" data-component-type="table" data-component-variant="selectable" class="border border-light-outline-variant rounded-md overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th class="px-3 py-2.5 w-10"><input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary"></th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Mã NV</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Họ và tên</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Bộ phận hiện tại</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Chức vụ hiện tại</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Loại HĐ</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant text-right">Lương hiện tại</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant text-right">PC chức vụ</th>
+                  <th class="px-3 py-2.5 font-label text-label-md text-light-on-surface-variant">Trạng thái</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr class="bg-light-surface-container-low">
+                  <td class="px-3 py-2.5"><input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary"></td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-light-primary">070001</td>
+                  <td class="px-3 py-2.5 font-body text-body-md text-light-on-surface font-medium">Nguyễn Văn An</td>
+                  <td class="px-3 py-2.5 font-body text-body-md">Lễ tân</td>
+                  <td class="px-3 py-2.5 font-body text-body-md">Nhân viên</td>
+                  <td class="px-3 py-2.5 font-body text-body-sm text-light-on-surface-variant">Không xác định TH</td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-right tabular-nums">10.500.000 ₫</td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-right tabular-nums">0 ₫</td>
+                  <td class="px-3 py-2.5"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Đang làm việc</span></td>
+                </tr>
+                <tr class="bg-light-surface-container-low">
+                  <td class="px-3 py-2.5"><input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary"></td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-light-primary">070003</td>
+                  <td class="px-3 py-2.5 font-body text-body-md text-light-on-surface font-medium">Lê Văn Cường</td>
+                  <td class="px-3 py-2.5 font-body text-body-md">Nhà hàng</td>
+                  <td class="px-3 py-2.5 font-body text-body-md">Giám sát</td>
+                  <td class="px-3 py-2.5 font-body text-body-sm text-light-on-surface-variant">Không xác định TH</td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-right tabular-nums">16.500.000 ₫</td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-right tabular-nums">2.500.000 ₫</td>
+                  <td class="px-3 py-2.5"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Đang làm việc</span></td>
+                </tr>
+                <tr class="bg-light-surface-container-low">
+                  <td class="px-3 py-2.5"><input type="checkbox" checked class="rounded-sm border-light-outline text-light-primary"></td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-light-primary">070008</td>
+                  <td class="px-3 py-2.5 font-body text-body-md text-light-on-surface font-medium">Bùi Ngọc Lan</td>
+                  <td class="px-3 py-2.5 font-body text-body-md">Lễ tân</td>
+                  <td class="px-3 py-2.5 font-body text-body-md">Giám sát Lễ tân</td>
+                  <td class="px-3 py-2.5 font-body text-body-sm text-light-on-surface-variant">Không xác định TH</td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-right tabular-nums">16.000.000 ₫</td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-right tabular-nums">2.500.000 ₫</td>
+                  <td class="px-3 py-2.5"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Đang làm việc</span></td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2.5"><input type="checkbox" class="rounded-sm border-light-outline text-light-primary"></td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-light-on-surface-variant">070005</td>
+                  <td class="px-3 py-2.5 font-body text-body-md text-light-on-surface">Hoàng Minh Đức</td>
+                  <td class="px-3 py-2.5 font-body text-body-md">Buồng phòng</td>
+                  <td class="px-3 py-2.5 font-body text-body-md">Tổ trưởng</td>
+                  <td class="px-3 py-2.5 font-body text-body-sm text-light-on-surface-variant">Xác định TH 36T</td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-right tabular-nums">15.000.000 ₫</td>
+                  <td class="px-3 py-2.5 font-mono text-mono-md text-right tabular-nums">2.000.000 ₫</td>
+                  <td class="px-3 py-2.5"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Đang làm việc</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- STEP 4: THIẾT LẬP NỘI DUNG ĐIỀU CHỈNH (5 TABS A-E) -->
+        <section id="step-4" class="step-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-4 pb-4 border-b border-light-outline-variant">
+            <div class="flex items-center gap-3">
+              <label class="font-label text-label-md text-light-on-surface">Nhân viên đang thiết lập:</label>
+              <select id="activeEmpSelect" onchange="showToast(&#39;Đang hiển thị cấu hình điều chỉnh cho &#39; + this.value)" class="rounded-md border-light-outline-variant bg-light-surface-container-low font-body text-body-md py-1.5 px-3">
+                <option value="070001 — Nguyễn Văn An">070001 — Nguyễn Văn An (Lễ tân → Giám sát Lễ tân)</option>
+                <option value="070003 — Lê Văn Cường">070003 — Lê Văn Cường (Nhà hàng)</option>
+                <option value="070008 — Bùi Ngọc Lan">070008 — Bùi Ngọc Lan (Lễ tân → Kinh doanh)</option>
+              </select>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="showToast(&#39;Đã áp dụng cấu hình chung cho cả 3 nhân viên.&#39;)" class="px-3 py-1.5 rounded-md border border-light-outline-variant font-label text-label-md text-light-primary hover:bg-light-surface-container-low">Áp dụng chung cho nhóm</button>
+            </div>
+          </div>
+
+          <!-- 5 Tabs A-E -->
+          <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+            <div role="tablist" class="flex flex-wrap items-center gap-5 border-b border-light-outline-variant mb-5">
+              <button type="button" role="tab" onclick="switchTab(&#39;tabA&#39;)" id="btn-tabA" aria-selected="true" class="tab-btn pb-3 border-b-2 border-light-primary text-light-primary inline-flex items-center gap-1.5 font-label text-label-md"><span class="material-symbols-outlined text-[18px]">work</span>A. Thông tin công tác</button>
+              <button type="button" role="tab" onclick="switchTab(&#39;tabB&#39;)" id="btn-tabB" aria-selected="false" class="tab-btn pb-3 border-b-2 border-transparent text-light-on-surface-variant inline-flex items-center gap-1.5 font-label text-label-md"><span class="material-symbols-outlined text-[18px]">payments</span>B. Điều chỉnh lương</button>
+              <button type="button" role="tab" onclick="switchTab(&#39;tabC&#39;)" id="btn-tabC" aria-selected="false" class="tab-btn pb-3 border-b-2 border-transparent text-light-on-surface-variant inline-flex items-center gap-1.5 font-label text-label-md"><span class="material-symbols-outlined text-[18px]">workspace_premium</span>C. Phụ cấp chức vụ</button>
+              <button type="button" role="tab" onclick="switchTab(&#39;tabD&#39;)" id="btn-tabD" aria-selected="false" class="tab-btn pb-3 border-b-2 border-transparent text-light-on-surface-variant inline-flex items-center gap-1.5 font-label text-label-md"><span class="material-symbols-outlined text-[18px]">tune</span>D. Thành phần lương</button>
+              <button type="button" role="tab" onclick="switchTab(&#39;tabE&#39;)" id="btn-tabE" aria-selected="false" class="tab-btn pb-3 border-b-2 border-transparent text-light-on-surface-variant inline-flex items-center gap-1.5 font-label text-label-md"><span class="material-symbols-outlined text-[18px]">health_and_safety</span>E. BHXH</button>
+            </div>
+
+            <!-- TAB A -->
+            <div id="panel-tabA" class="tab-panel grid grid-cols-2 gap-4">
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Bộ phận hiện tại</label><input type="text" readonly value="Lễ tân" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-low font-body text-body-md py-2 px-3"></div>
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Bộ phận mới</label><select class="w-full rounded-md border-light-outline-variant font-body text-body-md py-2 px-3"><option selected>Lễ tân (Giữ nguyên)</option><option>Kinh doanh</option><option>Nhà hàng</option></select></div>
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Chức vụ hiện tại</label><input type="text" readonly value="Nhân viên" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-low font-body text-body-md py-2 px-3"></div>
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Chức vụ mới (từ DanhMucChucVu)</label><select class="w-full rounded-md border-light-outline-variant font-body text-body-md py-2 px-3"><option selected>Giám sát Lễ tân</option><option>Trưởng ca Lễ tân</option><option>Chuyên viên Kinh doanh</option></select></div>
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Ngày hiệu lực</label><input type="text" value="01/12/2026" class="w-full rounded-md border-light-outline-variant font-mono text-mono-md py-2 px-3"></div>
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Ghi chú công tác</label><input type="text" value="Bổ nhiệm Giám sát ca sáng Tiền sảnh" class="w-full rounded-md border-light-outline-variant font-body text-body-md py-2 px-3"></div>
+            </div>
+
+            <!-- TAB B -->
+            <div id="panel-tabB" class="tab-panel hidden grid grid-cols-3 gap-4">
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Lương cơ bản hiện tại</label><input type="text" readonly value="10.500.000 ₫" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-low font-mono text-mono-md py-2 px-3 tabular-nums"></div>
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Lương đề xuất mới (VND)</label><input type="text" value="13.500.000 ₫" class="w-full rounded-md border-light-primary font-mono text-mono-md py-2 px-3 tabular-nums"></div>
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Chênh lệch tăng/giảm</label><input type="text" readonly value="+3.000.000 ₫ (+28,57%)" class="w-full rounded-md border-light-outline-variant bg-success-container text-on-success-container font-mono text-mono-md py-2 px-3 tabular-nums"></div>
+            </div>
+
+            <!-- TAB C -->
+            <div id="panel-tabC" class="tab-panel hidden grid grid-cols-2 gap-4">
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Chức vụ hiện tại &amp; Phụ cấp hiện tại</label><input type="text" readonly value="Nhân viên — 0 ₫" class="w-full rounded-md border-light-outline-variant bg-light-surface-container-low font-mono text-mono-md py-2 px-3"></div>
+              <div><label class="block font-label text-label-sm text-light-on-surface-variant mb-1">Chức vụ mới &amp; Phụ cấp chức vụ mới</label><input type="text" value="Giám sát Lễ tân — 2.500.000 ₫" class="w-full rounded-md border-light-primary font-mono text-mono-md py-2 px-3"></div>
+              <div class="col-span-2 p-3 rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-light-primary">info</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Phụ cấp chức vụ được quản lý như một thành phần lương độc lập và tự động ánh xạ theo DanhMucChucVu hoặc điều chỉnh thủ công.</p>
+              </div>
+            </div>
+
+            <!-- TAB D -->
+            <div id="panel-tabD" class="tab-panel hidden">
+              <div class="flex justify-between items-center mb-3">
+                <p class="font-body text-body-sm text-light-on-surface-variant">Bảng thành phần lương động theo cấu hình HRMS (không hardcode).</p>
+                <button type="button" onclick="showToast(&#39;Đã mở danh mục thành phần lương cấu hình.&#39;)" class="px-3 py-1.5 rounded-md border border-light-outline-variant font-label text-label-md text-light-primary hover:bg-light-surface-container-low">+ Thêm thành phần</button>
+              </div>
+              <table class="w-full text-left border border-light-outline-variant rounded-md overflow-hidden">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th class="px-4 py-2 font-label text-label-md">Thành phần lương</th>
+                    <th class="px-4 py-2 font-label text-label-md text-center">Tính BHXH</th>
+                    <th class="px-4 py-2 font-label text-label-md text-right">Hiện tại</th>
+                    <th class="px-4 py-2 font-label text-label-md text-right">Mới</th>
+                    <th class="px-4 py-2 font-label text-label-md text-right">Chênh lệch</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="px-4 py-2.5 font-body text-body-md">Lương cơ bản</td>
+                    <td class="px-4 py-2.5 text-center"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Có</span></td>
+                    <td class="px-4 py-2.5 text-right font-mono text-mono-md tabular-nums">10.500.000 ₫</td>
+                    <td class="px-4 py-2.5 text-right font-mono text-mono-md text-light-primary tabular-nums">13.500.000 ₫</td>
+                    <td class="px-4 py-2.5 text-right font-mono text-mono-md text-success tabular-nums">+3.000.000 ₫</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 font-body text-body-md">Phụ cấp chức vụ</td>
+                    <td class="px-4 py-2.5 text-center"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Có</span></td>
+                    <td class="px-4 py-2.5 text-right font-mono text-mono-md tabular-nums">0 ₫</td>
+                    <td class="px-4 py-2.5 text-right font-mono text-mono-md text-light-primary tabular-nums">2.500.000 ₫</td>
+                    <td class="px-4 py-2.5 text-right font-mono text-mono-md text-success tabular-nums">+2.500.000 ₫</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 font-body text-body-md">Phụ cấp ngoại ngữ (Tiếng Anh)</td>
+                    <td class="px-4 py-2.5 text-center"><span class="px-2 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-sm">Không</span></td>
+                    <td class="px-4 py-2.5 text-right font-mono text-mono-md tabular-nums">1.000.000 ₫</td>
+                    <td class="px-4 py-2.5 text-right font-mono text-mono-md tabular-nums">1.000.000 ₫</td>
+                    <td class="px-4 py-2.5 text-right font-mono text-mono-md text-light-on-surface-variant tabular-nums">0 ₫</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- TAB E -->
+            <div id="panel-tabE" class="tab-panel hidden">
+              <div class="p-3 mb-4 rounded-md bg-warning-container text-on-warning-container flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px]">shield</span>
+                <p class="font-body text-body-sm">Mức lương đóng BHXH được tự động tổng hợp từ các thành phần có cấu hình tham gia BHXH (Lương cơ bản + Phụ cấp chức vụ). Không cho phép nhập tùy ý.</p>
+              </div>
+              <div class="grid grid-cols-3 gap-4">
+                <div class="p-4 rounded-md border border-light-outline-variant bg-light-surface-container-low">
+                  <p class="font-label text-label-sm text-light-on-surface-variant">Mức đóng BHXH hiện tại</p>
+                  <p class="font-display text-headline-lg text-light-on-surface font-mono tabular-nums mt-1">10.500.000 ₫</p>
+                </div>
+                <div class="p-4 rounded-md border border-light-primary bg-light-surface-container-lowest">
+                  <p class="font-label text-label-sm text-light-primary">Mức đóng BHXH mới</p>
+                  <p class="font-display text-headline-lg text-light-primary font-mono tabular-nums mt-1">16.000.000 ₫</p>
+                </div>
+                <div class="p-4 rounded-md border border-light-outline-variant bg-success-container">
+                  <p class="font-label text-label-sm text-on-success-container">Chênh lệch căn cứ đóng</p>
+                  <p class="font-display text-headline-lg text-on-success-container font-mono tabular-nums mt-1">+5.500.000 ₫</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- STEP 5: XEM TRƯỚC QUYẾT ĐỊNH -->
+        <section id="step-5" class="step-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Bước 5 — Xem trước Quyết định &amp; Tổng hợp biến động</h2>
+            <button type="button" onclick="showToast(&#39;Đang hiển thị bản xem trước văn bản hành chính PDF.&#39;)" class="px-3 py-1.5 rounded-md border border-light-outline-variant font-label text-label-md text-light-primary hover:bg-light-surface-container-low">Xem văn bản hành chính</button>
+          </div>
+          <div class="grid grid-cols-4 gap-4 mb-5">
+            <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant"><p class="font-label text-label-sm text-light-on-surface-variant">Tổng nhân viên</p><p class="font-headline text-headline-md font-mono tabular-nums mt-1">3</p></div>
+            <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant"><p class="font-label text-label-sm text-light-on-surface-variant">Điều chuyển / Bổ nhiệm</p><p class="font-headline text-headline-md font-mono tabular-nums mt-1">2</p></div>
+            <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant"><p class="font-label text-label-sm text-light-on-surface-variant">Điều chỉnh lương</p><p class="font-headline text-headline-md font-mono tabular-nums mt-1">3</p></div>
+            <div class="p-3.5 rounded-md bg-success-container border border-light-outline-variant"><p class="font-label text-label-sm text-on-success-container">Tổng tăng chi phí lương/tháng</p><p class="font-headline text-headline-md text-on-success-container font-mono tabular-nums mt-1">+9.200.000 ₫</p></div>
+          </div>
+          <table class="w-full text-left border border-light-outline-variant rounded-md overflow-hidden">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th class="px-3 py-2 font-label text-label-md">Mã NV</th>
+                <th class="px-3 py-2 font-label text-label-md">Họ tên</th>
+                <th class="px-3 py-2 font-label text-label-md">Chức vụ cũ → mới</th>
+                <th class="px-3 py-2 font-label text-label-md text-right">Lương cũ → mới</th>
+                <th class="px-3 py-2 font-label text-label-md text-right">BHXH cũ → mới</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr><td class="px-3 py-2.5 font-mono text-mono-md">070001</td><td class="px-3 py-2.5">Nguyễn Văn An</td><td class="px-3 py-2.5">Nhân viên → <strong>Giám sát Lễ tân</strong></td><td class="px-3 py-2.5 text-right font-mono text-mono-md tabular-nums">10.5M → 13.5M</td><td class="px-3 py-2.5 text-right font-mono text-mono-md tabular-nums">10.5M → 16.0M</td></tr>
+              <tr><td class="px-3 py-2.5 font-mono text-mono-md">070003</td><td class="px-3 py-2.5">Lê Văn Cường</td><td class="px-3 py-2.5">Giám sát (Giữ nguyên)</td><td class="px-3 py-2.5 text-right font-mono text-mono-md tabular-nums">16.5M → 18.2M</td><td class="px-3 py-2.5 text-right font-mono text-mono-md tabular-nums">19.0M → 20.7M</td></tr>
+              <tr><td class="px-3 py-2.5 font-mono text-mono-md">070008</td><td class="px-3 py-2.5">Bùi Ngọc Lan</td><td class="px-3 py-2.5">Lễ tân → <strong>Kinh doanh</strong></td><td class="px-3 py-2.5 text-right font-mono text-mono-md tabular-nums">16.0M → 18.0M</td><td class="px-3 py-2.5 text-right font-mono text-mono-md tabular-nums">18.5M → 20.5M</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- STEP 6: GỬI PHÊ DUYỆT -->
+        <section id="step-6" class="step-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface mb-4">Bước 6 — Luồng Phê duyệt &amp; Gửi duyệt</h2>
+          <div class="grid grid-cols-4 gap-4 mb-6">
+            <div class="p-4 rounded-md border border-light-primary bg-light-surface-container-low">
+              <p class="font-label text-label-sm text-light-primary">Bước 1 • HOD</p>
+              <p class="font-title text-title-md text-light-on-surface mt-1">Trần Quốc Bảo</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Trưởng bộ phận Lễ tân</p>
+              <span class="inline-block mt-2 px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Sẽ nhận duyệt đầu tiên</span>
+            </div>
+            <div class="p-4 rounded-md border border-light-outline-variant">
+              <p class="font-label text-label-sm text-light-on-surface-variant">Bước 2 • HR Kiểm tra</p>
+              <p class="font-title text-title-md text-light-on-surface mt-1">Nguyễn Minh Tú</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">HR Manager</p>
+              <span class="inline-block mt-2 px-2 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-sm">Chờ bước trước</span>
+            </div>
+            <div class="p-4 rounded-md border border-light-outline-variant">
+              <p class="font-label text-label-sm text-light-on-surface-variant">Bước 3 • BGĐ Phê duyệt</p>
+              <p class="font-title text-title-md text-light-on-surface mt-1">Lê Hoàng Nam</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Tổng Giám đốc (GM)</p>
+              <span class="inline-block mt-2 px-2 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-sm">Chờ bước trước</span>
+            </div>
+            <div class="p-4 rounded-md border border-light-outline-variant">
+              <p class="font-label text-label-sm text-light-on-surface-variant">Bước 4 • HR Ban hành</p>
+              <p class="font-title text-title-md text-light-on-surface mt-1">Phòng Nhân sự</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Ban hành &amp; Lưu lịch sử</p>
+              <span class="inline-block mt-2 px-2 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-sm">Sau khi BGĐ duyệt</span>
+            </div>
+          </div>
+          <div class="flex justify-end">
+            <button type="button" onclick="showToast(&#39;Đã gửi quyết định QĐ-2026-021 đến HOD Trần Quốc Bảo phê duyệt!&#39;)" class="px-5 py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container shadow-sm">Xác nhận Gửi phê duyệt</button>
+          </div>
+        </section>
+
+        <!-- Wizard Footer Controls -->
+        <div class="flex items-center justify-between pt-2">
+          <button type="button" id="prevBtn" onclick="prevStep()" class="px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Quay lại</button>
+          <button type="button" id="nextBtn" onclick="nextStep()" class="px-5 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container shadow-sm">Tiếp tục</button>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="appToast" class="hidden fixed bottom-5 right-5 z-50 bg-light-inverse-surface text-light-inverse-on-surface px-4 py-3 rounded-md shadow-lg flex items-center gap-3 max-w-sm">
+    <span class="material-symbols-outlined text-[20px] text-light-inverse-primary">check_circle</span>
+    <p id="appToastText" class="font-body text-body-md"></p>
+  </div>
+
+  <script>
+    let currentStep = 1;
+    function goStep(n) {
+      currentStep = n;
+      document.querySelectorAll('.step-panel').forEach((el, i) => {
+        el.classList.toggle('hidden', i + 1 !== n);
+      });
+      document.querySelectorAll('.step-btn').forEach(btn => {
+        const s = Number(btn.dataset.step);
+        const num = btn.querySelector('.step-num');
+        if (s === n) {
+          btn.className = 'step-btn w-full flex items-center gap-2.5 p-2 rounded-md text-left bg-light-surface-variant text-light-primary font-semibold';
+          num.className = 'step-num w-7 h-7 rounded-full flex items-center justify-center font-label text-label-md shrink-0 bg-light-primary text-light-on-primary';
+        } else if (s < n) {
+          btn.className = 'step-btn w-full flex items-center gap-2.5 p-2 rounded-md text-left text-success';
+          num.className = 'step-num w-7 h-7 rounded-full flex items-center justify-center font-label text-label-md shrink-0 bg-success-container text-on-success-container';
+        } else {
+          btn.className = 'step-btn w-full flex items-center gap-2.5 p-2 rounded-md text-left text-light-on-surface-variant hover:bg-light-surface-container-low';
+          num.className = 'step-num w-7 h-7 rounded-full flex items-center justify-center font-label text-label-md shrink-0 bg-light-surface-container-high text-light-on-surface-variant';
+        }
+      });
+      document.getElementById('prevBtn').disabled = n === 1;
+      document.getElementById('nextBtn').classList.toggle('hidden', n === 6);
+    }
+    function nextStep() { if (currentStep < 6) goStep(currentStep + 1); }
+    function prevStep() { if (currentStep > 1) goStep(currentStep - 1); }
+
+    function switchTab(id) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('panel-' + id).classList.remove('hidden');
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        const active = b.id === 'btn-' + id;
+        b.setAttribute('aria-selected', active);
+        b.className = active
+          ? 'tab-btn pb-3 border-b-2 border-light-primary text-light-primary inline-flex items-center gap-1.5 font-label text-label-md'
+          : 'tab-btn pb-3 border-b-2 border-transparent text-light-on-surface-variant inline-flex items-center gap-1.5 font-label text-label-md';
+      });
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('appToast');
+      document.getElementById('appToastText').textContent = msg;
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 3000);
+    }
+    goStep(1);
+  </script>
+
+
+</body></html>

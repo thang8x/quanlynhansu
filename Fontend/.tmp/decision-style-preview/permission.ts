@@ -1,0 +1,1 @@
+import { ref } from 'vue'; export const useEmployeeDecisionPermission=()=>({actor:ref({id:'demo-hr',name:'HR',role:'Admin'}), canCreate:ref(true), canSimulate:ref(false), simulation:ref('Admin'),department:ref('Nhân sự'),can:()=>true});

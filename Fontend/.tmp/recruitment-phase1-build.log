@@ -1,0 +1,181 @@
+vite v6.4.3 building for production...
+transforming...
+✓ 1839 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/auth/refresh-token.service.ts is dynamically imported by D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/graphql/apollo.ts but also statically imported by D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/auth/auth.service.ts, dynamic import will not move module into another chunk.
+
+computing gzip size...
+.tmp/recruitment-phase1-build/index.html                                                                 0.41 kB │ gzip:   0.30 kB
+.tmp/recruitment-phase1-build/assets/primeicons-C6QP2o4f.woff2                                          35.15 kB
+.tmp/recruitment-phase1-build/assets/primeicons-MpK4pl85.ttf                                            84.98 kB
+.tmp/recruitment-phase1-build/assets/primeicons-WjwUDZjB.woff                                           85.06 kB
+.tmp/recruitment-phase1-build/assets/primeicons-DMOk5skT.eot                                            85.16 kB
+.tmp/recruitment-phase1-build/assets/primeicons-Dr5RGzOO.svg                                           342.53 kB │ gzip: 105.26 kB
+.tmp/recruitment-phase1-build/assets/AppDatePicker-BOTjbWCm.css                                          0.20 kB │ gzip:   0.15 kB
+.tmp/recruitment-phase1-build/assets/PeriodStatusTag-BmcKIlQV.css                                        0.35 kB │ gzip:   0.21 kB
+.tmp/recruitment-phase1-build/assets/EmployeeCreateView-B-XRj2HB.css                                     0.70 kB │ gzip:   0.34 kB
+.tmp/recruitment-phase1-build/assets/EmployeeDetailView-BtFglajX.css                                     0.70 kB │ gzip:   0.34 kB
+.tmp/recruitment-phase1-build/assets/AppKpiCard-DAbWDILo.css                                             0.72 kB │ gzip:   0.36 kB
+.tmp/recruitment-phase1-build/assets/EmployeePickerDialog-BD_WIOkp.css                                   1.05 kB │ gzip:   0.39 kB
+.tmp/recruitment-phase1-build/assets/insurance-movements-CfndstL6.css                                    1.26 kB │ gzip:   0.52 kB
+.tmp/recruitment-phase1-build/assets/DashboardView-CQ15o4nr.css                                          1.29 kB │ gzip:   0.44 kB
+.tmp/recruitment-phase1-build/assets/LeaveRequestForm-B6syztbq.css                                       1.34 kB │ gzip:   0.52 kB
+.tmp/recruitment-phase1-build/assets/PeopleHubView-vRfHPIeA.css                                          1.46 kB │ gzip:   0.59 kB
+.tmp/recruitment-phase1-build/assets/InsuranceUnitWorkspace-CT3aRn4v.css                                 1.55 kB │ gzip:   0.65 kB
+.tmp/recruitment-phase1-build/assets/ContractListView-knuTmIJO.css                                       2.15 kB │ gzip:   0.69 kB
+.tmp/recruitment-phase1-build/assets/RecruitmentTimeline-rX3wLQX-.css                                    2.25 kB │ gzip:   0.73 kB
+.tmp/recruitment-phase1-build/assets/ContractCreateView-B01kAugc.css                                     2.86 kB │ gzip:   0.91 kB
+.tmp/recruitment-phase1-build/assets/ContractAllowanceTable-ChghaQO2.css                                 3.45 kB │ gzip:   0.87 kB
+.tmp/recruitment-phase1-build/assets/RecruitmentView-C6wkup44.css                                        3.76 kB │ gzip:   1.06 kB
+.tmp/recruitment-phase1-build/assets/PeriodDetailPage-Rn3dA9bR.css                                       3.80 kB │ gzip:   0.96 kB
+.tmp/recruitment-phase1-build/assets/RecruitmentFormView-BL5c3Kr5.css                                    3.94 kB │ gzip:   1.06 kB
+.tmp/recruitment-phase1-build/assets/insurance-records-iVeFtQ65.css                                      4.51 kB │ gzip:   1.39 kB
+.tmp/recruitment-phase1-build/assets/AttendanceDetailView-BlSl0n4V.css                                   4.56 kB │ gzip:   1.14 kB
+.tmp/recruitment-phase1-build/assets/StatutoryHome-CWe6C-Dl.css                                          5.16 kB │ gzip:   1.47 kB
+.tmp/recruitment-phase1-build/assets/InsuranceRateList-BsFcMSJP.css                                      5.56 kB │ gzip:   1.68 kB
+.tmp/recruitment-phase1-build/assets/ServiceChargeWorkspace-G5faVl3P.css                                 6.24 kB │ gzip:   1.64 kB
+.tmp/recruitment-phase1-build/assets/AnnualLeavePage-CQWvHbcS.css                                        6.43 kB │ gzip:   1.87 kB
+.tmp/recruitment-phase1-build/assets/useBudgetPage-CbVEM2T-.css                                          6.90 kB │ gzip:   1.92 kB
+.tmp/recruitment-phase1-build/assets/AppShell-DjclQ0IE.css                                               6.95 kB │ gzip:   1.86 kB
+.tmp/recruitment-phase1-build/assets/PayrollWorkspaceView--e0XToil.css                                   7.55 kB │ gzip:   1.96 kB
+.tmp/recruitment-phase1-build/assets/PeriodListPage-9YLVRU4N.css                                         7.60 kB │ gzip:   1.19 kB
+.tmp/recruitment-phase1-build/assets/ContractForm-Bu3Mm-aP.css                                           7.85 kB │ gzip:   1.84 kB
+.tmp/recruitment-phase1-build/assets/AttendanceDashboardView-BYEPVxgZ.css                               10.07 kB │ gzip:   2.32 kB
+.tmp/recruitment-phase1-build/assets/settings-DTK31FDR.css                                              12.03 kB │ gzip:   2.79 kB
+.tmp/recruitment-phase1-build/assets/LeaveListView-3R-SSwT8.css                                         12.41 kB │ gzip:   3.21 kB
+.tmp/recruitment-phase1-build/assets/EmployeeProfileForm-UEpEvhs2.css                                   13.97 kB │ gzip:   2.74 kB
+.tmp/recruitment-phase1-build/assets/reports-C_W_O7O6.css                                               14.71 kB │ gzip:   3.73 kB
+.tmp/recruitment-phase1-build/assets/AttendanceSyncPage-D3-JztdO.css                                    15.96 kB │ gzip:   3.18 kB
+.tmp/recruitment-phase1-build/assets/AttendanceWorkspaceView-DjkxrP9v.css                               28.08 kB │ gzip:   5.86 kB
+.tmp/recruitment-phase1-build/assets/ScheduleListView-bwa9E0X3.css                                      49.73 kB │ gzip:   9.33 kB
+.tmp/recruitment-phase1-build/assets/index-D7IYcnZP.css                                                381.98 kB │ gzip:  41.84 kB
+.tmp/recruitment-phase1-build/assets/stitch-logo-uolxO6Yj.js                                             0.04 kB │ gzip:   0.06 kB
+.tmp/recruitment-phase1-build/assets/_plugin-vue_export-helper-DlAUqK2U.js                               0.09 kB │ gzip:   0.10 kB
+.tmp/recruitment-phase1-build/assets/currency-Bi9uwIDW.js                                                0.14 kB │ gzip:   0.14 kB
+.tmp/recruitment-phase1-build/assets/date.utils-1500I1lu.js                                              0.16 kB │ gzip:   0.14 kB
+.tmp/recruitment-phase1-build/assets/AppInput.vue_vue_type_script_setup_true_lang-BrU9IdRg.js            0.27 kB │ gzip:   0.22 kB
+.tmp/recruitment-phase1-build/assets/AppDrawer.vue_vue_type_script_setup_true_lang-BrbhllGC.js           0.28 kB │ gzip:   0.22 kB
+.tmp/recruitment-phase1-build/assets/useConfirm-BcGPrQmz.js                                              0.31 kB │ gzip:   0.23 kB
+.tmp/recruitment-phase1-build/assets/AppStatusBadge.vue_vue_type_script_setup_true_lang-xUWEOL3T.js      0.33 kB │ gzip:   0.25 kB
+.tmp/recruitment-phase1-build/assets/useToast-BLFJKyOY.js                                                0.34 kB │ gzip:   0.25 kB
+.tmp/recruitment-phase1-build/assets/export-BblXOGSb.js                                                  0.38 kB │ gzip:   0.30 kB
+.tmp/recruitment-phase1-build/assets/schedule-date-C26Sytjz.js                                           0.39 kB │ gzip:   0.27 kB
+.tmp/recruitment-phase1-build/assets/useRecordDetail-a8-ufSC6.js                                         0.43 kB │ gzip:   0.28 kB
+.tmp/recruitment-phase1-build/assets/ForbiddenView-D6s8qADP.js                                           0.47 kB │ gzip:   0.33 kB
+.tmp/recruitment-phase1-build/assets/AppErrorState.vue_vue_type_script_setup_true_lang-7I0krwx3.js       0.52 kB │ gzip:   0.35 kB
+.tmp/recruitment-phase1-build/assets/AppEmptyState.vue_vue_type_script_setup_true_lang-LPVkqwtI.js       0.54 kB │ gzip:   0.36 kB
+.tmp/recruitment-phase1-build/assets/ServiceChargeListView-C1zKGYGZ.js                                   0.57 kB │ gzip:   0.34 kB
+.tmp/recruitment-phase1-build/assets/attendance-BLj2zPj1.js                                              0.57 kB │ gzip:   0.28 kB
+.tmp/recruitment-phase1-build/assets/AppKpiCard-BsGDLHPZ.js                                              0.65 kB │ gzip:   0.43 kB
+.tmp/recruitment-phase1-build/assets/LeaveDetailView-Dstgf4yl.js                                         0.78 kB │ gzip:   0.39 kB
+.tmp/recruitment-phase1-build/assets/ReportDetailView-CjeczcDt.js                                        0.78 kB │ gzip:   0.39 kB
+.tmp/recruitment-phase1-build/assets/PayrollDetailView-EBmdga7-.js                                       0.78 kB │ gzip:   0.40 kB
+.tmp/recruitment-phase1-build/assets/OvertimeDetailView-BGybDHpR.js                                      0.78 kB │ gzip:   0.40 kB
+.tmp/recruitment-phase1-build/assets/PositionDetailView-DdWIhHxI.js                                      0.78 kB │ gzip:   0.40 kB
+.tmp/recruitment-phase1-build/assets/DepartmentDetailView-D1RcPss2.js                                    0.79 kB │ gzip:   0.40 kB
+.tmp/recruitment-phase1-build/assets/NightShiftDetailView-CZb4_FDZ.js                                    0.79 kB │ gzip:   0.40 kB
+.tmp/recruitment-phase1-build/assets/ContractTypeDetailView-BwyuyC2V.js                                  0.79 kB │ gzip:   0.40 kB
+.tmp/recruitment-phase1-build/assets/ServiceChargeDetailView-BsuwZ9aB.js                                 0.79 kB │ gzip:   0.40 kB
+.tmp/recruitment-phase1-build/assets/AllowanceTypeDetailView-BZeYftWB.js                                 0.80 kB │ gzip:   0.40 kB
+.tmp/recruitment-phase1-build/assets/PeriodStatusTag-CzGODgxb.js                                         0.80 kB │ gzip:   0.50 kB
+.tmp/recruitment-phase1-build/assets/ReportListView-DgnBqv5N.js                                          0.95 kB │ gzip:   0.43 kB
+.tmp/recruitment-phase1-build/assets/OvertimeListView-Db0O_Gvp.js                                        0.96 kB │ gzip:   0.44 kB
+.tmp/recruitment-phase1-build/assets/PositionListView-DcQjRcBc.js                                        0.96 kB │ gzip:   0.44 kB
+.tmp/recruitment-phase1-build/assets/DepartmentListView-BDkyvKHA.js                                      0.96 kB │ gzip:   0.44 kB
+.tmp/recruitment-phase1-build/assets/NightShiftListView-DlZnw4am.js                                      0.96 kB │ gzip:   0.44 kB
+.tmp/recruitment-phase1-build/assets/ContractTypeListView-DWj1sahS.js                                    0.97 kB │ gzip:   0.44 kB
+.tmp/recruitment-phase1-build/assets/AllowanceTypeListView-C1LC7R6k.js                                   0.97 kB │ gzip:   0.44 kB
+.tmp/recruitment-phase1-build/assets/RecruitmentTimeline-DyxxA9JL.js                                     1.41 kB │ gzip:   0.85 kB
+.tmp/recruitment-phase1-build/assets/employee.service-C4W-Dmvm.js                                        1.44 kB │ gzip:   0.78 kB
+.tmp/recruitment-phase1-build/assets/BudgetTable.vue_vue_type_script_setup_true_lang-RVyW35N9.js         1.58 kB │ gzip:   0.87 kB
+.tmp/recruitment-phase1-build/assets/report-download-CrbKkJ1c.js                                         1.60 kB │ gzip:   0.97 kB
+.tmp/recruitment-phase1-build/assets/SettingsHome-Ydd5K_mM.js                                            1.64 kB │ gzip:   0.67 kB
+.tmp/recruitment-phase1-build/assets/BudgetMetrics.vue_vue_type_script_setup_true_lang-CoxKBQzx.js       1.69 kB │ gzip:   0.93 kB
+.tmp/recruitment-phase1-build/assets/index-od3aNg1O.js                                                   1.73 kB │ gzip:   1.03 kB
+.tmp/recruitment-phase1-build/assets/index-jPR6a2AK.js                                                   1.73 kB │ gzip:   1.03 kB
+.tmp/recruitment-phase1-build/assets/EmailSettingsLayout-CCTMUjlO.js                                     1.96 kB │ gzip:   0.69 kB
+.tmp/recruitment-phase1-build/assets/schedule-shift.service-DLFFa72V.js                                  2.50 kB │ gzip:   1.17 kB
+.tmp/recruitment-phase1-build/assets/insurance-units.service-Dr0BzkWw.js                                 2.59 kB │ gzip:   1.17 kB
+.tmp/recruitment-phase1-build/assets/insurance-records-T8x-h4Ng.js                                       2.77 kB │ gzip:   1.22 kB
+.tmp/recruitment-phase1-build/assets/recruitment-kTSZc-ld.js                                             2.91 kB │ gzip:   1.39 kB
+.tmp/recruitment-phase1-build/assets/AppDataTable.vue_vue_type_script_setup_true_lang-D45VjVWa.js        2.97 kB │ gzip:   1.48 kB
+.tmp/recruitment-phase1-build/assets/ContractExpiryView-D8ipWNVz.js                                      3.13 kB │ gzip:   1.51 kB
+.tmp/recruitment-phase1-build/assets/period.service-DdqrlVjl.js                                          3.13 kB │ gzip:   1.40 kB
+.tmp/recruitment-phase1-build/assets/employee-_w3pboIy.js                                                3.16 kB │ gzip:   1.25 kB
+.tmp/recruitment-phase1-build/assets/EmployeeDetailView-BkI79WgG.js                                      3.20 kB │ gzip:   1.64 kB
+.tmp/recruitment-phase1-build/assets/AppLoading.vue_vue_type_script_setup_true_lang-DcgQAa8d.js          3.23 kB │ gzip:   1.31 kB
+.tmp/recruitment-phase1-build/assets/PeopleHubView-D4Dc9CNU.js                                           3.24 kB │ gzip:   1.52 kB
+.tmp/recruitment-phase1-build/assets/index-CFYcLUzA.js                                                   3.32 kB │ gzip:   1.23 kB
+.tmp/recruitment-phase1-build/assets/LoginView-B_GKw5S-.js                                               3.65 kB │ gzip:   1.59 kB
+.tmp/recruitment-phase1-build/assets/budget-export-tquyLJ_9.js                                           3.79 kB │ gzip:   1.49 kB
+.tmp/recruitment-phase1-build/assets/EmployeePickerDialog-BQjHRsaN.js                                    4.04 kB │ gzip:   1.96 kB
+.tmp/recruitment-phase1-build/assets/insurance-records.service-BwlERB46.js                               4.21 kB │ gzip:   1.78 kB
+.tmp/recruitment-phase1-build/assets/BudgetList-BSFk2Zux.js                                              4.96 kB │ gzip:   2.28 kB
+.tmp/recruitment-phase1-build/assets/EmployeeListView-DMF7YKpo.js                                        5.03 kB │ gzip:   2.25 kB
+.tmp/recruitment-phase1-build/assets/index-97s4Hu3t.js                                                   5.16 kB │ gzip:   1.68 kB
+.tmp/recruitment-phase1-build/assets/StatutoryHome-BDz-reQv.js                                           5.24 kB │ gzip:   1.91 kB
+.tmp/recruitment-phase1-build/assets/EmployeeCreateView-BPhBdPrG.js                                      5.25 kB │ gzip:   2.58 kB
+.tmp/recruitment-phase1-build/assets/schedule-assignment.service-Ds0p8B3d.js                             5.27 kB │ gzip:   1.96 kB
+.tmp/recruitment-phase1-build/assets/ContractAllowanceTable-CEgkeIEg.js                                  5.46 kB │ gzip:   2.15 kB
+.tmp/recruitment-phase1-build/assets/BudgetCreate-Bi8axsij.js                                            5.83 kB │ gzip:   2.73 kB
+.tmp/recruitment-phase1-build/assets/AttendanceDetailView-rebOERVk.js                                    5.86 kB │ gzip:   2.45 kB
+.tmp/recruitment-phase1-build/assets/BudgetDashboard-C699DZ5Q.js                                         5.88 kB │ gzip:   2.59 kB
+.tmp/recruitment-phase1-build/assets/useEmailSettings-spGUKAep.js                                        5.88 kB │ gzip:   2.43 kB
+.tmp/recruitment-phase1-build/assets/BudgetReview-D1e0HP3P.js                                            6.03 kB │ gzip:   2.80 kB
+.tmp/recruitment-phase1-build/assets/AppForm.vue_vue_type_script_setup_true_lang-i-TUHXW7.js             6.60 kB │ gzip:   2.92 kB
+.tmp/recruitment-phase1-build/assets/employee-history-CX0WU4lb.js                                        6.66 kB │ gzip:   2.21 kB
+.tmp/recruitment-phase1-build/assets/insurance-movements-D2fcIUdz.js                                     6.79 kB │ gzip:   2.36 kB
+.tmp/recruitment-phase1-build/assets/recruitment.service-Dj66Uxy-.js                                     7.64 kB │ gzip:   2.87 kB
+.tmp/recruitment-phase1-build/assets/index-DK7SBobl.js                                                   7.92 kB │ gzip:   2.23 kB
+.tmp/recruitment-phase1-build/assets/BudgetReports-DHVU1r9q.js                                           8.33 kB │ gzip:   3.37 kB
+.tmp/recruitment-phase1-build/assets/PeriodDetailPage-5gZz4qKg.js                                        9.38 kB │ gzip:   3.59 kB
+.tmp/recruitment-phase1-build/assets/BudgetDetail-Xj_XCS7J.js                                            9.64 kB │ gzip:   3.88 kB
+.tmp/recruitment-phase1-build/assets/PeriodListPage-CVn8upi3.js                                          9.96 kB │ gzip:   4.11 kB
+.tmp/recruitment-phase1-build/assets/useBudgetPage-DdbT9dqR.js                                          10.23 kB │ gzip:   4.58 kB
+.tmp/recruitment-phase1-build/assets/InsuranceDeclarationPage-Ai6MK67o.js                               10.53 kB │ gzip:   3.94 kB
+.tmp/recruitment-phase1-build/assets/useContractPermission-B7h8Y4n5.js                                  10.68 kB │ gzip:   3.29 kB
+.tmp/recruitment-phase1-build/assets/ModuleDetailView.vue_vue_type_script_setup_true_lang-CAYYvfyG.js   10.84 kB │ gzip:   4.07 kB
+.tmp/recruitment-phase1-build/assets/DashboardView-aSNnj6Vj.js                                          11.35 kB │ gzip:   4.72 kB
+.tmp/recruitment-phase1-build/assets/ContractListView-CXJ-vy8Q.js                                       11.52 kB │ gzip:   4.44 kB
+.tmp/recruitment-phase1-build/assets/index-CkzMlEC5.js                                                  11.94 kB │ gzip:   3.38 kB
+.tmp/recruitment-phase1-build/assets/index-Bugj7mGj.js                                                  12.72 kB │ gzip:   3.50 kB
+.tmp/recruitment-phase1-build/assets/EmailTemplatesPanel-ItDIRSnU.js                                    12.73 kB │ gzip:   4.00 kB
+.tmp/recruitment-phase1-build/assets/EmailConfigPanel-D_98T-mw.js                                       12.89 kB │ gzip:   3.78 kB
+.tmp/recruitment-phase1-build/assets/reports-CgulA-IE.js                                                12.93 kB │ gzip:   5.58 kB
+.tmp/recruitment-phase1-build/assets/RecruitmentFormView-M7DUEe1i.js                                    14.22 kB │ gzip:   4.47 kB
+.tmp/recruitment-phase1-build/assets/LeaveRequestForm-BrS9qIHo.js                                       14.91 kB │ gzip:   5.49 kB
+.tmp/recruitment-phase1-build/assets/InsuranceMovementFormPage-BG6Ja6c7.js                              15.08 kB │ gzip:   5.39 kB
+.tmp/recruitment-phase1-build/assets/AppShell-DNy56035.js                                               15.60 kB │ gzip:   5.72 kB
+.tmp/recruitment-phase1-build/assets/InsuranceRecordList-D7Btnxdf.js                                    15.93 kB │ gzip:   5.64 kB
+.tmp/recruitment-phase1-build/assets/ContractCreateView-CtMSCsxo.js                                     16.93 kB │ gzip:   6.16 kB
+.tmp/recruitment-phase1-build/assets/AttendanceDashboardView-Br4ELIo3.js                                17.06 kB │ gzip:   6.16 kB
+.tmp/recruitment-phase1-build/assets/index-CW-WZNm4.js                                                  17.23 kB │ gzip:   4.34 kB
+.tmp/recruitment-phase1-build/assets/ServiceChargeWorkspace-pf1D0wJ6.js                                 17.25 kB │ gzip:   6.12 kB
+.tmp/recruitment-phase1-build/assets/InsuranceMovementWorkspace-DR9Ci3SY.js                             19.88 kB │ gzip:   6.11 kB
+.tmp/recruitment-phase1-build/assets/ContractForm-DRoTpgwH.js                                           20.21 kB │ gzip:   6.96 kB
+.tmp/recruitment-phase1-build/assets/InsuranceRateList-DzGgOVzO.js                                      21.51 kB │ gzip:   7.18 kB
+.tmp/recruitment-phase1-build/assets/PayrollWorkspaceView-DZjaPRoz.js                                   25.28 kB │ gzip:   8.78 kB
+.tmp/recruitment-phase1-build/assets/RecruitmentView-DrQuXfju.js                                        25.83 kB │ gzip:   8.52 kB
+.tmp/recruitment-phase1-build/assets/AttendanceSyncPage-Bzf7R1OF.js                                     26.02 kB │ gzip:   9.65 kB
+.tmp/recruitment-phase1-build/assets/LeaveListView-DRCq23_v.js                                          27.58 kB │ gzip:   9.73 kB
+.tmp/recruitment-phase1-build/assets/index--iojQftF.js                                                  30.06 kB │ gzip:   8.05 kB
+.tmp/recruitment-phase1-build/assets/EmployeeProfileForm-DamCXH16.js                                    32.07 kB │ gzip:  10.99 kB
+.tmp/recruitment-phase1-build/assets/index-tzf-xa9p.js                                                  36.27 kB │ gzip:   9.01 kB
+.tmp/recruitment-phase1-build/assets/index-DBLTsadM.js                                                  36.93 kB │ gzip:   5.97 kB
+.tmp/recruitment-phase1-build/assets/AnnualLeavePage-CsHtJ_9l.js                                        41.09 kB │ gzip:  12.82 kB
+.tmp/recruitment-phase1-build/assets/ModuleListView.vue_vue_type_script_setup_true_lang-DPu-Y9wZ.js     58.32 kB │ gzip:  14.45 kB
+.tmp/recruitment-phase1-build/assets/index-BMB6CTtl.js                                                  75.24 kB │ gzip:  18.45 kB
+.tmp/recruitment-phase1-build/assets/InsuranceUnitWorkspace-DeTlpRk_.js                                 75.62 kB │ gzip:  19.35 kB
+.tmp/recruitment-phase1-build/assets/AppDatePicker-CHvDcwTD.js                                         103.28 kB │ gzip:  22.17 kB
+.tmp/recruitment-phase1-build/assets/AttendanceWorkspaceView-BV2Yt3AN.js                               135.22 kB │ gzip:  41.10 kB
+.tmp/recruitment-phase1-build/assets/ScheduleListView-TSci0Dta.js                                      166.94 kB │ gzip:  48.96 kB
+.tmp/recruitment-phase1-build/assets/quill-BKoT5U3A.js                                                 204.03 kB │ gzip:  61.08 kB
+.tmp/recruitment-phase1-build/assets/index-DgNjAbhG.js                                                 231.20 kB │ gzip:  47.03 kB
+.tmp/recruitment-phase1-build/assets/index-Bgra0vpZ.js                                                 814.78 kB │ gzip: 227.88 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 20.25s

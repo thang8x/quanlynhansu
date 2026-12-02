@@ -1,0 +1,240 @@
+export const BO_PHAN_NOT_FOUND = "Service introuvable. Veuillez sélectionner un autre service.";
+export const DUPLICATE_BO_PHAN = "Ce service existe déjà. Veuillez vérifier son code.";
+export const CHUC_VU_NOT_FOUND = "Poste introuvable. Veuillez sélectionner un autre poste.";
+export const DUPLICATE_CHUC_VU = "Ce poste existe déjà. Veuillez vérifier son code.";
+export const DELETE_CONFLICT = "Cet enregistrement ne peut pas être supprimé car il est utilisé par d'autres données.";
+export const INTERNAL_ERROR = "Une erreur système est survenue. Veuillez réessayer plus tard.";
+export const INVALID_APPROVER = "Le responsable de validation est invalide. Veuillez en sélectionner un autre.";
+export const INVALID_CURRENT_USER = "L'utilisateur actuel est invalide. Veuillez vous reconnecter.";
+export const INVALID_INPUT = "Les données saisies sont invalides. Veuillez vérifier les informations.";
+export const INVALID_MASTER_CODE = "Code de référence invalide. Veuillez sélectionner une valeur valide.";
+export const REFERENCE_CONFLICT = "Des données liées sont manquantes ou en cours d'utilisation. Veuillez actualiser et vérifier l'enregistrement.";
+export const VALIDATION_FAILED = "Certaines informations sont invalides. Veuillez vérifier le formulaire.";
+export const DUPLICATE_PHU_CAP = "Cette indemnité existe déjà. Veuillez vérifier son code.";
+export const PHU_CAP_NOT_FOUND = "Indemnité introuvable. Veuillez sélectionner une autre indemnité.";
+export const HOPDONG_CODE_EXHAUSTED = "Aucun numéro de contrat n'est disponible. Veuillez contacter votre administrateur.";
+export const HOPDONG_CONFIGURATION_REQUIRED = "La configuration des contrats est incomplète. Veuillez contacter votre administrateur.";
+export const HOPDONG_CREATE_FAILED = "Impossible de créer le contrat. Veuillez vérifier la liste des contrats avant de réessayer.";
+export const HOPDONG_DUPLICATE = "Ce numéro de contrat existe déjà.";
+export const HOPDONG_EMPLOYEE_NOT_FOUND = "L'employé associé au contrat est introuvable. Veuillez sélectionner un autre employé.";
+export const HOPDONG_INVALID_ALLOWANCE = "Les indemnités du contrat sont invalides. Veuillez vérifier les indemnités et leurs montants.";
+export const HOPDONG_INVALID_CONTRACT_TYPE = "Type de contrat invalide. Veuillez sélectionner un autre type.";
+export const HOPDONG_INVALID_DATE = "Les dates du contrat sont invalides. Veuillez vérifier les dates de signature, de début et de fin.";
+export const HOPDONG_INVALID_SALARY = "Le salaire du contrat est invalide. Veuillez vérifier les montants du salaire et des revenus.";
+export const HOPDONG_INVALID_STATUS = "Le statut du contrat est invalide. Veuillez actualiser et vérifier le contrat.";
+export const HOPDONG_INVALID_TRANSITION = "Le contrat ne peut pas passer au statut sélectionné.";
+export const HOPDONG_NOT_FOUND = "Contrat introuvable.";
+export const HOPDONG_PHUCAP_CREATE_FAILED = "Impossible d'enregistrer les indemnités du contrat. Veuillez vérifier le contrat avant de réessayer.";
+export const HOPDONG_STATUS_UPDATE_FAILED = "Impossible de modifier le statut du contrat. Veuillez actualiser et réessayer.";
+export const DUPLICATE_MASTER_CODE = "Ce code de référence existe déjà. Veuillez utiliser un autre code.";
+export const MASTER_CODE_NOT_FOUND = "Code de référence introuvable. Veuillez sélectionner une autre valeur.";
+export const EMPLOYEE_ALREADY_CREATED = "Un employé a déjà été créé à partir de ce dossier.";
+export const EMPLOYEE_CREATE_FAILED = "Impossible de créer l'employé. Veuillez vérifier la liste des employés avant de réessayer.";
+export const EMPLOYEE_JOB_ALREADY_EXISTS = "Les informations professionnelles de cet employé existent déjà. Veuillez vérifier son dossier professionnel.";
+export const EMPLOYEE_JOB_CREATE_FAILED = "Impossible de créer les informations professionnelles de l'employé. Veuillez vérifier son dossier avant de réessayer.";
+export const EMPLOYEE_MANAGER_INVALID = "Le responsable hiérarchique est invalide. Veuillez en sélectionner un autre.";
+export const EMPLOYEE_REQUIRED_FIELDS_MISSING = "Des informations obligatoires sur l'employé sont manquantes. Veuillez remplir tous les champs obligatoires.";
+export const NHAN_VIEN_CODE_EXHAUSTED = "Aucun code employé n'est disponible. Veuillez contacter votre administrateur.";
+export const NHAN_VIEN_NOT_FOUND = "Employé introuvable. Veuillez actualiser la liste des employés.";
+export const TIEPNHAN_EMPLOYEE_CODE_REQUIRED = "Le dossier d'intégration doit contenir un code employé pour continuer.";
+export const TIEPNHAN_INVALID_STATUS = "Le statut du dossier d'intégration ne permet pas cette action. Veuillez vérifier son statut.";
+export const TIEPNHAN_NOT_FOUND = "Dossier d'intégration introuvable. Veuillez actualiser la liste.";
+export const TUYENDUNG_CONFLICT = "Le dossier de recrutement est en conflit avec des données existantes. Veuillez actualiser et vérifier le dossier.";
+export const TUYENDUNG_DELETE_NOT_ALLOWED = "Ce dossier de recrutement ne peut pas être supprimé dans son état actuel.";
+export const TUYENDUNG_INVALID_CATEGORY = "La catégorie de recrutement est invalide. Veuillez vérifier les valeurs de référence sélectionnées.";
+export const TUYENDUNG_INVALID_INPUT = "Les informations de recrutement sont invalides. Veuillez vérifier le formulaire.";
+export const TUYENDUNG_INVALID_STATUS = "Le statut du recrutement ne permet pas cette action. Veuillez actualiser et vérifier le dossier.";
+export const TUYENDUNG_INVALID_USER = "L'utilisateur est invalide pour cette action de recrutement. Veuillez vérifier votre compte.";
+export const TUYENDUNG_NOT_FOUND = "Dossier de recrutement introuvable. Veuillez actualiser la liste.";
+export const TUYENDUNG_NOT_FOUND_OR_LOCKED = "Le dossier de recrutement est introuvable ou verrouillé. Veuillez actualiser et vérifier le dossier.";
+export const TUYENDUNG_NOT_READY = "Le dossier de recrutement n'est pas prêt pour cette action. Veuillez vérifier ses informations et son statut.";
+export const ACCESS_DENIED = "Vous n?avez pas l?autorisation d?effectuer cette action.";
+export const SHIFT_WORK_NOT_FOUND = "Quart de travail introuvable. Veuillez en s?lectionner un autre.";
+export const SHIFT_DATA_INVALID = "Les donn?es du quart sont invalides. Veuillez v?rifier sa configuration.";
+export const EMPLOYEE_JOB_AMBIGUOUS = "Plusieurs dossiers professionnels correspondent. Veuillez v?rifier les informations professionnelles.";
+export const EMPLOYEE_NOT_FOUND = "Employ? introuvable. Veuillez s?lectionner un autre employ?.";
+export const HOPDONG_NUMBER_EXHAUSTED = "Aucun num?ro de contrat n?est disponible. Veuillez contacter votre administrateur.";
+export const INVALID_DATE_RANGE = "P?riode invalide. La date de fin doit ?tre ?gale ou post?rieure ? la date de d?but.";
+export const DURATION_DAYS_INVALID = "Le nombre de jours est invalide. Veuillez v?rifier la dur?e.";
+export const PERMISSION_NOT_MATCHING = "Vos autorisations ne permettent pas cette action.";
+export const LEAVE_DURATION_UNSUPPORTED = "Cette dur?e de cong? n?est pas prise en charge. Veuillez s?lectionner une autre p?riode.";
+export const LEAVE_OVERLAP = "La p?riode de cong? chevauche un cong? existant.";
+export const LEAVE_SPLITS_SHIFT = "Cette p?riode de cong? fractionne un quart de mani?re non prise en charge. Veuillez ajuster les horaires du cong?.";
+export const LEAVE_TYPE_INVALID = "Type de cong? invalide. Veuillez en s?lectionner un autre.";
+export const WORK_TYPE_INVALIDE = "Type de travail invalide. Veuillez en s?lectionner un autre.";
+export const MULTIPLE_SHIFTS_UNSUPPORTED = "Cette action ne prend pas en charge plusieurs quarts.";
+export const SCHEDULE_TEMPLATE_NOT_FOUND = "Mod?le de planning introuvable. Veuillez en s?lectionner un autre.";
+export const NO_SCHEDULE_FOUND = "Aucun planning de travail n?a ?t? trouv? pour la p?riode s?lectionn?e.";
+export const YEAR_MONTH_INVALID = "Le mois ou l?ann?e est invalide. Veuillez v?rifier votre s?lection.";
+export const DAY_IS_NOT_THE_MONDAY = "La date s?lectionn?e doit ?tre un lundi.";
+export const EMPLOYEE_EXISTS_IN_WORK_SCHEDULES = "L?employ? a d?j? un planning de travail pour la p?riode s?lectionn?e.";
+export const PHAN_CONG_CA_UPDATE_CONFLICT = "L?affectation du quart a ?t? modifi?e. Veuillez actualiser et r?essayer.";
+export const SCHEDULE_DURATION_UNSUPPORTED = "Cette dur?e de planning n?est pas prise en charge. Veuillez ajuster la plage horaire.";
+export const SWAP_CANCELLED_SHIFT = "Un quart annul? ne peut pas ?tre ?chang?.";
+export const SWAP_CONCURRENT_MODIFICATION = "Le planning a ?t? modifi? pendant l??change. Veuillez actualiser et r?essayer.";
+export const SWAP_CONFIGURATION_REQUIRED = "La configuration des ?changes de quarts est incompl?te. Veuillez contacter votre administrateur.";
+export const SWAP_HALF_SHIFT = "L??change de demi-quarts n?est pas pris en charge.";
+export const SWAP_INVALID_SCHEDULE = "Le planning s?lectionn? ne permet pas cet ?change de quarts.";
+export const SWAP_LEAVE_CONFLICT = "L??change de quarts est en conflit avec un cong? existant.";
+export const SWAP_MIN_WORK_DAYS = "L??change de quarts ne respecterait pas le nombre minimal de jours travaill?s.";
+export const SWAP_NOT_FOUND = "Demande d??change de quarts introuvable. Veuillez actualiser la liste.";
+export const SWAP_REPLACEMENT_UNSUPPORTED = "Ce remplacement n?est pas pris en charge pour les ?changes de quarts.";
+export const SWAP_SAME_ASSIGNMENT = "Veuillez s?lectionner deux affectations de quarts diff?rentes.";
+export const SWAP_SAME_DATE_SAME_SHIFT = "Les affectations s?lectionn?es concernent la m?me date et le m?me quart. Veuillez en s?lectionner une autre.";
+export const SWAP_SAME_EMPLOYEE = "Veuillez s?lectionner deux employ?s diff?rents pour l??change.";
+export const SWAP_SHIFT_OVERLAP = "L??change de quarts entra?nerait un chevauchement des horaires de travail.";
+export const SWAP_STAFFING_VIOLATION = "L??change de quarts ne respecterait pas les besoins en personnel.";
+export const SWAP_UPDATE_FAILED = "Impossible de modifier l??change de quarts. Veuillez actualiser et v?rifier le planning avant de r?essayer.";
+export const STATUS_IS_INVALID = "Le statut ne permet pas cette action. Veuillez actualiser et v?rifier l?enregistrement.";
+export const XEPCA_CONFIGURATION_REQUIRED = "La configuration du planning est incompl?te. Veuillez contacter votre administrateur.";
+export const XEPCA_ROTATION_CURRENT_WEEK = "Le planning de la semaine en cours ne peut pas ?tre cr?? actuellement. Veuillez v?rifier les r?gles de planification.";
+export const XEPCA_ROTATION_DUPLICATE_DEMAND = "Des besoins en personnel sont en double. Veuillez v?rifier la configuration du planning.";
+export const XEPCA_ROTATION_FIXED_SHIFT_WITHOUT_DEMAND = "Un quart fixe n?a aucun besoin en personnel d?fini. Veuillez le configurer.";
+export const XEPCA_ROTATION_INVALID_DEMAND = "Les besoins en personnel sont invalides. Veuillez v?rifier la configuration du planning.";
+export const XEPCA_ROTATION_INVALID_FIXED_SHIFT = "Quart fixe invalide. Veuillez v?rifier sa configuration.";
+export const XEPCA_ROTATION_INVALID_SHIFT_TIME = "Les horaires du quart sont invalides. Veuillez v?rifier les heures de d?but et de fin.";
+export const XEPCA_ROTATION_INVALID_WEEK = "Semaine de planification invalide. Veuillez s?lectionner une semaine valide.";
+export const XEPCA_ROTATION_NO_EMPLOYEES = "Aucun employ? admissible n?a ?t? trouv? pour la planification.";
+export const XEPCA_ROTATION_OVERLAPPING_FIXED_SHIFTS = "Les quarts fixes se chevauchent. Veuillez v?rifier leurs horaires.";
+export const XEPCA_ROTATION_PAST_WEEK = "Le planning d?une semaine pass?e ne peut pas ?tre cr??. Veuillez s?lectionner une autre semaine.";
+export const XEPCA_ROTATION_SAVE_FAILED = "Impossible d?enregistrer le planning tournant. Veuillez v?rifier le planning avant de r?essayer.";
+export const XEPCA_ROTATION_WEEK_HAS_SCHEDULES = "La semaine s?lectionn?e contient d?j? des plannings. Veuillez v?rifier les affectations existantes.";
+export const XEPCA_SWAP_EMPLOYEE_OFF = "Un employ? en repos ne peut pas participer ? cet ?change de quarts.";
+export const XEPCA_SWAP_SAME_DATE_AND_SHIFT = "Les affectations s?lectionn?es concernent la m?me date et le m?me quart. Veuillez en s?lectionner une autre.";
+export const XEPCA_SWAP_SAME_EMPLOYEE = "Veuillez s?lectionner deux employ?s diff?rents pour l??change.";
+export const XEPCA_SWAP_SCHEDULE_CANCELLED = "Un planning annul? ne peut pas ?tre ?chang?.";
+export const XEPCA_SWAP_SCHEDULE_CONFLICT = "L??change de quarts est en conflit avec le planning existant. Veuillez actualiser et v?rifier les affectations.";
+export const XEPCA_SWAP_SCHEDULE_NOT_FOUND = "Affectation de quart introuvable. Veuillez actualiser le planning.";
+export const XEPCA_SWAP_UPDATE_FAILED = "Impossible d?enregistrer l??change de quarts. Veuillez actualiser et v?rifier le planning avant de r?essayer.";
+export const KY_CHAM_CONG_NOT_FOUND = "Période de pointage introuvable.";
+export const KY_CHAM_CONG_DUPLICATE = "Cette période de pointage existe déjà. Vérifiez le mois et l’année.";
+export const KY_CHAM_CONG_INVALID_DATE_RANGE = "La période de dates est invalide.";
+export const KY_CHAM_CONG_INVALID_STATUS = "Statut de la période invalide.";
+export const KY_CHAM_CONG_NOT_EDITABLE = "Une période clôturée ou verrouillée ne peut pas être modifiée.";
+export const KY_CHAM_CONG_ALREADY_CLOSED = "Cette période est déjà clôturée. Veuillez actualiser.";
+export const KY_CHAM_CONG_ALREADY_LOCKED = "Cette période est verrouillée. Cette action est indisponible.";
+export const KY_CHAM_CONG_MUST_CLOSE_FIRST = "Clôturez la période avant de la verrouiller.";
+export const KY_CHAM_CONG_UPDATE_CONFLICT = "La période a été modifiée. Actualisez et vérifiez avant de confirmer.";
+export const FAIL_BOUNARY_MONTHS = "Impossible de préparer les partitions. Contactez un administrateur avant de réessayer.";
+export const HOPDONG_API_UNAVAILABLE = "Le service des contrats n’a pas été mis à jour. Veuillez contacter votre administrateur système.";
+export default {
+  BO_PHAN_NOT_FOUND,
+  DUPLICATE_BO_PHAN,
+  CHUC_VU_NOT_FOUND,
+  DUPLICATE_CHUC_VU,
+  DELETE_CONFLICT,
+  INTERNAL_ERROR,
+  INVALID_APPROVER,
+  INVALID_CURRENT_USER,
+  INVALID_INPUT,
+  INVALID_MASTER_CODE,
+  REFERENCE_CONFLICT,
+  VALIDATION_FAILED,
+  DUPLICATE_PHU_CAP,
+  PHU_CAP_NOT_FOUND,
+  HOPDONG_CODE_EXHAUSTED,
+  HOPDONG_CONFIGURATION_REQUIRED,
+  HOPDONG_CREATE_FAILED,
+  HOPDONG_DUPLICATE,
+  HOPDONG_EMPLOYEE_NOT_FOUND,
+  HOPDONG_INVALID_ALLOWANCE,
+  HOPDONG_INVALID_CONTRACT_TYPE,
+  HOPDONG_INVALID_DATE,
+  HOPDONG_INVALID_SALARY,
+  HOPDONG_INVALID_STATUS,
+  HOPDONG_INVALID_TRANSITION,
+  HOPDONG_NOT_FOUND,
+  HOPDONG_PHUCAP_CREATE_FAILED,
+  HOPDONG_STATUS_UPDATE_FAILED,
+  DUPLICATE_MASTER_CODE,
+  MASTER_CODE_NOT_FOUND,
+  EMPLOYEE_ALREADY_CREATED,
+  EMPLOYEE_CREATE_FAILED,
+  EMPLOYEE_JOB_ALREADY_EXISTS,
+  EMPLOYEE_JOB_CREATE_FAILED,
+  EMPLOYEE_MANAGER_INVALID,
+  EMPLOYEE_REQUIRED_FIELDS_MISSING,
+  NHAN_VIEN_CODE_EXHAUSTED,
+  NHAN_VIEN_NOT_FOUND,
+  TIEPNHAN_EMPLOYEE_CODE_REQUIRED,
+  TIEPNHAN_INVALID_STATUS,
+  TIEPNHAN_NOT_FOUND,
+  TUYENDUNG_CONFLICT,
+  TUYENDUNG_DELETE_NOT_ALLOWED,
+  TUYENDUNG_INVALID_CATEGORY,
+  TUYENDUNG_INVALID_INPUT,
+  TUYENDUNG_INVALID_STATUS,
+  TUYENDUNG_INVALID_USER,
+  TUYENDUNG_NOT_FOUND,
+  TUYENDUNG_NOT_FOUND_OR_LOCKED,
+  TUYENDUNG_NOT_READY,
+  ACCESS_DENIED,
+  SHIFT_WORK_NOT_FOUND,
+  SHIFT_DATA_INVALID,
+  EMPLOYEE_JOB_AMBIGUOUS,
+  EMPLOYEE_NOT_FOUND,
+  HOPDONG_NUMBER_EXHAUSTED,
+  INVALID_DATE_RANGE,
+  DURATION_DAYS_INVALID,
+  PERMISSION_NOT_MATCHING,
+  LEAVE_DURATION_UNSUPPORTED,
+  LEAVE_OVERLAP,
+  LEAVE_SPLITS_SHIFT,
+  LEAVE_TYPE_INVALID,
+  WORK_TYPE_INVALIDE,
+  MULTIPLE_SHIFTS_UNSUPPORTED,
+  SCHEDULE_TEMPLATE_NOT_FOUND,
+  NO_SCHEDULE_FOUND,
+  YEAR_MONTH_INVALID,
+  DAY_IS_NOT_THE_MONDAY,
+  EMPLOYEE_EXISTS_IN_WORK_SCHEDULES,
+  PHAN_CONG_CA_UPDATE_CONFLICT,
+  SCHEDULE_DURATION_UNSUPPORTED,
+  SWAP_CANCELLED_SHIFT,
+  SWAP_CONCURRENT_MODIFICATION,
+  SWAP_CONFIGURATION_REQUIRED,
+  SWAP_HALF_SHIFT,
+  SWAP_INVALID_SCHEDULE,
+  SWAP_LEAVE_CONFLICT,
+  SWAP_MIN_WORK_DAYS,
+  SWAP_NOT_FOUND,
+  SWAP_REPLACEMENT_UNSUPPORTED,
+  SWAP_SAME_ASSIGNMENT,
+  SWAP_SAME_DATE_SAME_SHIFT,
+  SWAP_SAME_EMPLOYEE,
+  SWAP_SHIFT_OVERLAP,
+  SWAP_STAFFING_VIOLATION,
+  SWAP_UPDATE_FAILED,
+  STATUS_IS_INVALID,
+  XEPCA_CONFIGURATION_REQUIRED,
+  XEPCA_ROTATION_CURRENT_WEEK,
+  XEPCA_ROTATION_DUPLICATE_DEMAND,
+  XEPCA_ROTATION_FIXED_SHIFT_WITHOUT_DEMAND,
+  XEPCA_ROTATION_INVALID_DEMAND,
+  XEPCA_ROTATION_INVALID_FIXED_SHIFT,
+  XEPCA_ROTATION_INVALID_SHIFT_TIME,
+  XEPCA_ROTATION_INVALID_WEEK,
+  XEPCA_ROTATION_NO_EMPLOYEES,
+  XEPCA_ROTATION_OVERLAPPING_FIXED_SHIFTS,
+  XEPCA_ROTATION_PAST_WEEK,
+  XEPCA_ROTATION_SAVE_FAILED,
+  XEPCA_ROTATION_WEEK_HAS_SCHEDULES,
+  XEPCA_SWAP_EMPLOYEE_OFF,
+  XEPCA_SWAP_SAME_DATE_AND_SHIFT,
+  XEPCA_SWAP_SAME_EMPLOYEE,
+  XEPCA_SWAP_SCHEDULE_CANCELLED,
+  XEPCA_SWAP_SCHEDULE_CONFLICT,
+  XEPCA_SWAP_SCHEDULE_NOT_FOUND,
+  XEPCA_SWAP_UPDATE_FAILED,
+  KY_CHAM_CONG_NOT_FOUND,
+  KY_CHAM_CONG_DUPLICATE,
+  KY_CHAM_CONG_INVALID_DATE_RANGE,
+  KY_CHAM_CONG_INVALID_STATUS,
+  KY_CHAM_CONG_NOT_EDITABLE,
+  KY_CHAM_CONG_ALREADY_CLOSED,
+  KY_CHAM_CONG_ALREADY_LOCKED,
+  KY_CHAM_CONG_MUST_CLOSE_FIRST,
+  KY_CHAM_CONG_UPDATE_CONFLICT,
+  FAIL_BOUNARY_MONTHS,
+  HOPDONG_API_UNAVAILABLE,
+};

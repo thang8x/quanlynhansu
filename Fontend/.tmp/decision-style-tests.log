@@ -1,0 +1,11 @@
+
+ RUN  v3.2.7 D:/Projects/Hospital/HrmsFontEnd/frontend
+
+ ✓ src/modules/employee-decisions/decision-screens.test.ts (22 tests) 1052ms
+   ✓ Stitch employee decision screens > renders 'decision-list' with labeled prototype data  349ms
+
+ Test Files  1 passed (1)
+      Tests  22 passed (22)
+   Start at  15:07:06
+   Duration  19.30s (transform 6.82s, setup 0ms, collect 9.53s, tests 1.05s, environment 0ms, prepare 3.59s)
+

@@ -1,0 +1,181 @@
+vite v6.4.3 building for production...
+transforming...
+✓ 1848 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/auth/refresh-token.service.ts is dynamically imported by D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/graphql/apollo.ts but also statically imported by D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/auth/auth.service.ts, dynamic import will not move module into another chunk.
+
+computing gzip size...
+.tmp/contract-two-tables-build/index.html                                                                 0.41 kB │ gzip:   0.30 kB
+.tmp/contract-two-tables-build/assets/primeicons-C6QP2o4f.woff2                                          35.15 kB
+.tmp/contract-two-tables-build/assets/primeicons-MpK4pl85.ttf                                            84.98 kB
+.tmp/contract-two-tables-build/assets/primeicons-WjwUDZjB.woff                                           85.06 kB
+.tmp/contract-two-tables-build/assets/primeicons-DMOk5skT.eot                                            85.16 kB
+.tmp/contract-two-tables-build/assets/primeicons-Dr5RGzOO.svg                                           342.53 kB │ gzip: 105.26 kB
+.tmp/contract-two-tables-build/assets/AppDatePicker-BOTjbWCm.css                                          0.20 kB │ gzip:   0.15 kB
+.tmp/contract-two-tables-build/assets/PeriodStatusTag-BmcKIlQV.css                                        0.35 kB │ gzip:   0.21 kB
+.tmp/contract-two-tables-build/assets/EmployeeCreateView-B-XRj2HB.css                                     0.70 kB │ gzip:   0.34 kB
+.tmp/contract-two-tables-build/assets/EmployeeDetailView-BtFglajX.css                                     0.70 kB │ gzip:   0.34 kB
+.tmp/contract-two-tables-build/assets/AppKpiCard-DAbWDILo.css                                             0.72 kB │ gzip:   0.36 kB
+.tmp/contract-two-tables-build/assets/EmployeePickerDialog-BD_WIOkp.css                                   1.05 kB │ gzip:   0.39 kB
+.tmp/contract-two-tables-build/assets/insurance-movements-CfndstL6.css                                    1.26 kB │ gzip:   0.52 kB
+.tmp/contract-two-tables-build/assets/DashboardView-CQ15o4nr.css                                          1.29 kB │ gzip:   0.44 kB
+.tmp/contract-two-tables-build/assets/LeaveRequestForm-B6syztbq.css                                       1.34 kB │ gzip:   0.52 kB
+.tmp/contract-two-tables-build/assets/PeopleHubView-vRfHPIeA.css                                          1.46 kB │ gzip:   0.59 kB
+.tmp/contract-two-tables-build/assets/InsuranceUnitWorkspace-CT3aRn4v.css                                 1.55 kB │ gzip:   0.65 kB
+.tmp/contract-two-tables-build/assets/RecruitmentTimeline-rX3wLQX-.css                                    2.25 kB │ gzip:   0.73 kB
+.tmp/contract-two-tables-build/assets/ContractCreateView-B01kAugc.css                                     2.86 kB │ gzip:   0.91 kB
+.tmp/contract-two-tables-build/assets/ContractAllowanceTable-ChghaQO2.css                                 3.45 kB │ gzip:   0.87 kB
+.tmp/contract-two-tables-build/assets/RecruitmentView-C6wkup44.css                                        3.76 kB │ gzip:   1.06 kB
+.tmp/contract-two-tables-build/assets/PeriodDetailPage-Rn3dA9bR.css                                       3.80 kB │ gzip:   0.96 kB
+.tmp/contract-two-tables-build/assets/RecruitmentFormView-BL5c3Kr5.css                                    3.94 kB │ gzip:   1.06 kB
+.tmp/contract-two-tables-build/assets/insurance-records-iVeFtQ65.css                                      4.51 kB │ gzip:   1.39 kB
+.tmp/contract-two-tables-build/assets/AttendanceDetailView-BlSl0n4V.css                                   4.56 kB │ gzip:   1.14 kB
+.tmp/contract-two-tables-build/assets/StatutoryHome-CWe6C-Dl.css                                          5.16 kB │ gzip:   1.47 kB
+.tmp/contract-two-tables-build/assets/InsuranceRateList-BsFcMSJP.css                                      5.56 kB │ gzip:   1.68 kB
+.tmp/contract-two-tables-build/assets/ServiceChargeWorkspace-G5faVl3P.css                                 6.24 kB │ gzip:   1.64 kB
+.tmp/contract-two-tables-build/assets/AnnualLeavePage-CQWvHbcS.css                                        6.43 kB │ gzip:   1.87 kB
+.tmp/contract-two-tables-build/assets/useBudgetPage-CbVEM2T-.css                                          6.90 kB │ gzip:   1.92 kB
+.tmp/contract-two-tables-build/assets/AppShell-DjclQ0IE.css                                               6.95 kB │ gzip:   1.86 kB
+.tmp/contract-two-tables-build/assets/PayrollWorkspaceView--e0XToil.css                                   7.55 kB │ gzip:   1.96 kB
+.tmp/contract-two-tables-build/assets/PeriodListPage-9YLVRU4N.css                                         7.60 kB │ gzip:   1.19 kB
+.tmp/contract-two-tables-build/assets/ContractForm-Bu3Mm-aP.css                                           7.85 kB │ gzip:   1.84 kB
+.tmp/contract-two-tables-build/assets/AttendanceDashboardView-BYEPVxgZ.css                               10.07 kB │ gzip:   2.32 kB
+.tmp/contract-two-tables-build/assets/ContractListView-Da9T3Mgs.css                                      11.38 kB │ gzip:   2.24 kB
+.tmp/contract-two-tables-build/assets/settings-DTK31FDR.css                                              12.03 kB │ gzip:   2.79 kB
+.tmp/contract-two-tables-build/assets/LeaveListView-3R-SSwT8.css                                         12.41 kB │ gzip:   3.21 kB
+.tmp/contract-two-tables-build/assets/EmployeeProfileForm-UEpEvhs2.css                                   13.97 kB │ gzip:   2.74 kB
+.tmp/contract-two-tables-build/assets/reports-C_W_O7O6.css                                               14.71 kB │ gzip:   3.73 kB
+.tmp/contract-two-tables-build/assets/AttendanceSyncPage-D3-JztdO.css                                    15.96 kB │ gzip:   3.18 kB
+.tmp/contract-two-tables-build/assets/AttendanceWorkspaceView-DjkxrP9v.css                               28.08 kB │ gzip:   5.86 kB
+.tmp/contract-two-tables-build/assets/ScheduleListView-bwa9E0X3.css                                      49.73 kB │ gzip:   9.33 kB
+.tmp/contract-two-tables-build/assets/index-D7IYcnZP.css                                                381.98 kB │ gzip:  41.84 kB
+.tmp/contract-two-tables-build/assets/stitch-logo-uolxO6Yj.js                                             0.04 kB │ gzip:   0.06 kB
+.tmp/contract-two-tables-build/assets/_plugin-vue_export-helper-DlAUqK2U.js                               0.09 kB │ gzip:   0.10 kB
+.tmp/contract-two-tables-build/assets/currency-Bi9uwIDW.js                                                0.14 kB │ gzip:   0.14 kB
+.tmp/contract-two-tables-build/assets/date.utils-1500I1lu.js                                              0.16 kB │ gzip:   0.14 kB
+.tmp/contract-two-tables-build/assets/AppInput.vue_vue_type_script_setup_true_lang-Domjqi_v.js            0.27 kB │ gzip:   0.22 kB
+.tmp/contract-two-tables-build/assets/AppDrawer.vue_vue_type_script_setup_true_lang-BHPBTTEf.js           0.28 kB │ gzip:   0.22 kB
+.tmp/contract-two-tables-build/assets/useConfirm-D_rSii10.js                                              0.31 kB │ gzip:   0.23 kB
+.tmp/contract-two-tables-build/assets/AppStatusBadge.vue_vue_type_script_setup_true_lang-BLFncRog.js      0.33 kB │ gzip:   0.26 kB
+.tmp/contract-two-tables-build/assets/useToast-7QOxyl2M.js                                                0.34 kB │ gzip:   0.25 kB
+.tmp/contract-two-tables-build/assets/export-BblXOGSb.js                                                  0.38 kB │ gzip:   0.30 kB
+.tmp/contract-two-tables-build/assets/schedule-date-C26Sytjz.js                                           0.39 kB │ gzip:   0.27 kB
+.tmp/contract-two-tables-build/assets/useRecordDetail-8_j2DnrU.js                                         0.43 kB │ gzip:   0.29 kB
+.tmp/contract-two-tables-build/assets/ForbiddenView-CqaIiAwb.js                                           0.47 kB │ gzip:   0.33 kB
+.tmp/contract-two-tables-build/assets/AppErrorState.vue_vue_type_script_setup_true_lang-BO-J7nR4.js       0.52 kB │ gzip:   0.36 kB
+.tmp/contract-two-tables-build/assets/AppEmptyState.vue_vue_type_script_setup_true_lang-BOlHw7Sm.js       0.54 kB │ gzip:   0.36 kB
+.tmp/contract-two-tables-build/assets/ServiceChargeListView-BpiH20O4.js                                   0.57 kB │ gzip:   0.34 kB
+.tmp/contract-two-tables-build/assets/attendance-BLj2zPj1.js                                              0.57 kB │ gzip:   0.28 kB
+.tmp/contract-two-tables-build/assets/AppKpiCard-HdKxQVEW.js                                              0.65 kB │ gzip:   0.43 kB
+.tmp/contract-two-tables-build/assets/LeaveDetailView-K4KRa-73.js                                         0.78 kB │ gzip:   0.39 kB
+.tmp/contract-two-tables-build/assets/ReportDetailView-COd3rer3.js                                        0.78 kB │ gzip:   0.39 kB
+.tmp/contract-two-tables-build/assets/PayrollDetailView-BYtAqis7.js                                       0.78 kB │ gzip:   0.40 kB
+.tmp/contract-two-tables-build/assets/OvertimeDetailView-BakTIpIC.js                                      0.78 kB │ gzip:   0.40 kB
+.tmp/contract-two-tables-build/assets/PositionDetailView-CHMurjHY.js                                      0.78 kB │ gzip:   0.40 kB
+.tmp/contract-two-tables-build/assets/DepartmentDetailView-BkBz0tBA.js                                    0.79 kB │ gzip:   0.40 kB
+.tmp/contract-two-tables-build/assets/NightShiftDetailView-D-Ckqg1w.js                                    0.79 kB │ gzip:   0.40 kB
+.tmp/contract-two-tables-build/assets/ContractTypeDetailView-PGFP_9c7.js                                  0.79 kB │ gzip:   0.40 kB
+.tmp/contract-two-tables-build/assets/ServiceChargeDetailView-9-r2fnm1.js                                 0.79 kB │ gzip:   0.40 kB
+.tmp/contract-two-tables-build/assets/AllowanceTypeDetailView-D4zcB8gg.js                                 0.80 kB │ gzip:   0.40 kB
+.tmp/contract-two-tables-build/assets/PeriodStatusTag-BIplmWjk.js                                         0.80 kB │ gzip:   0.50 kB
+.tmp/contract-two-tables-build/assets/ReportListView-BN0Nw9WO.js                                          0.95 kB │ gzip:   0.43 kB
+.tmp/contract-two-tables-build/assets/OvertimeListView-DMdbGVQ3.js                                        0.96 kB │ gzip:   0.43 kB
+.tmp/contract-two-tables-build/assets/PositionListView-C5qVUlZY.js                                        0.96 kB │ gzip:   0.43 kB
+.tmp/contract-two-tables-build/assets/DepartmentListView-Dh6ghz7S.js                                      0.96 kB │ gzip:   0.43 kB
+.tmp/contract-two-tables-build/assets/NightShiftListView-9wpdckaA.js                                      0.96 kB │ gzip:   0.44 kB
+.tmp/contract-two-tables-build/assets/ContractTypeListView-aOtRRAqi.js                                    0.97 kB │ gzip:   0.44 kB
+.tmp/contract-two-tables-build/assets/AllowanceTypeListView-Cn5lUP3Q.js                                   0.97 kB │ gzip:   0.44 kB
+.tmp/contract-two-tables-build/assets/RecruitmentTimeline-MvFxyGYr.js                                     1.41 kB │ gzip:   0.85 kB
+.tmp/contract-two-tables-build/assets/employee.service-Cnj_Kb6k.js                                        1.44 kB │ gzip:   0.78 kB
+.tmp/contract-two-tables-build/assets/BudgetTable.vue_vue_type_script_setup_true_lang-BRP9DvJt.js         1.58 kB │ gzip:   0.87 kB
+.tmp/contract-two-tables-build/assets/report-download-BkfISFxq.js                                         1.60 kB │ gzip:   0.97 kB
+.tmp/contract-two-tables-build/assets/SettingsHome-DXfKkYSq.js                                            1.64 kB │ gzip:   0.67 kB
+.tmp/contract-two-tables-build/assets/BudgetMetrics.vue_vue_type_script_setup_true_lang-DuXpBzYf.js       1.69 kB │ gzip:   0.93 kB
+.tmp/contract-two-tables-build/assets/index-B8s49CAL.js                                                   1.73 kB │ gzip:   1.03 kB
+.tmp/contract-two-tables-build/assets/index-CfQpgEFf.js                                                   1.73 kB │ gzip:   1.03 kB
+.tmp/contract-two-tables-build/assets/EmailSettingsLayout-D_Bnt_TW.js                                     1.96 kB │ gzip:   0.69 kB
+.tmp/contract-two-tables-build/assets/schedule-shift.service-CZNtzHNK.js                                  2.50 kB │ gzip:   1.17 kB
+.tmp/contract-two-tables-build/assets/insurance-units.service-q1azWgww.js                                 2.59 kB │ gzip:   1.17 kB
+.tmp/contract-two-tables-build/assets/insurance-records-T8x-h4Ng.js                                       2.77 kB │ gzip:   1.22 kB
+.tmp/contract-two-tables-build/assets/recruitment-DND6VMik.js                                             2.91 kB │ gzip:   1.39 kB
+.tmp/contract-two-tables-build/assets/AppDataTable.vue_vue_type_script_setup_true_lang-DqcvHe9y.js        2.97 kB │ gzip:   1.48 kB
+.tmp/contract-two-tables-build/assets/ContractExpiryView-BLpSknPR.js                                      3.13 kB │ gzip:   1.50 kB
+.tmp/contract-two-tables-build/assets/period.service-3NyRN8qc.js                                          3.13 kB │ gzip:   1.40 kB
+.tmp/contract-two-tables-build/assets/employee-HeLCBOtB.js                                                3.16 kB │ gzip:   1.25 kB
+.tmp/contract-two-tables-build/assets/EmployeeDetailView-xe1S5CTD.js                                      3.20 kB │ gzip:   1.64 kB
+.tmp/contract-two-tables-build/assets/AppLoading.vue_vue_type_script_setup_true_lang-qa8CbkJ7.js          3.23 kB │ gzip:   1.31 kB
+.tmp/contract-two-tables-build/assets/PeopleHubView-lwP3g90J.js                                           3.24 kB │ gzip:   1.52 kB
+.tmp/contract-two-tables-build/assets/index-BrKDzhzp.js                                                   3.32 kB │ gzip:   1.23 kB
+.tmp/contract-two-tables-build/assets/LoginView-DSEuzO2S.js                                               3.65 kB │ gzip:   1.59 kB
+.tmp/contract-two-tables-build/assets/budget-export-tquyLJ_9.js                                           3.79 kB │ gzip:   1.49 kB
+.tmp/contract-two-tables-build/assets/EmployeePickerDialog-B1BxUyDu.js                                    4.04 kB │ gzip:   1.96 kB
+.tmp/contract-two-tables-build/assets/insurance-records.service-BeMieN7N.js                               4.21 kB │ gzip:   1.78 kB
+.tmp/contract-two-tables-build/assets/BudgetList-DeK9VWNK.js                                              4.96 kB │ gzip:   2.28 kB
+.tmp/contract-two-tables-build/assets/EmployeeListView-CQ7s78ov.js                                        5.03 kB │ gzip:   2.24 kB
+.tmp/contract-two-tables-build/assets/index-C12Vaf2q.js                                                   5.16 kB │ gzip:   1.69 kB
+.tmp/contract-two-tables-build/assets/StatutoryHome-BdvFLWLr.js                                           5.24 kB │ gzip:   1.91 kB
+.tmp/contract-two-tables-build/assets/EmployeeCreateView-BwXfNeTd.js                                      5.25 kB │ gzip:   2.58 kB
+.tmp/contract-two-tables-build/assets/schedule-assignment.service-BCi0zv0K.js                             5.27 kB │ gzip:   1.96 kB
+.tmp/contract-two-tables-build/assets/ContractAllowanceTable-B1JhcLTi.js                                  5.46 kB │ gzip:   2.16 kB
+.tmp/contract-two-tables-build/assets/BudgetCreate-CqV-hsD5.js                                            5.83 kB │ gzip:   2.73 kB
+.tmp/contract-two-tables-build/assets/AttendanceDetailView-BrT783Tc.js                                    5.86 kB │ gzip:   2.44 kB
+.tmp/contract-two-tables-build/assets/BudgetDashboard-CMWajPMb.js                                         5.88 kB │ gzip:   2.58 kB
+.tmp/contract-two-tables-build/assets/useEmailSettings-YihfAPJ7.js                                        5.88 kB │ gzip:   2.43 kB
+.tmp/contract-two-tables-build/assets/BudgetReview-EkR52Opr.js                                            6.03 kB │ gzip:   2.80 kB
+.tmp/contract-two-tables-build/assets/AppForm.vue_vue_type_script_setup_true_lang-CTlZFCJy.js             6.60 kB │ gzip:   2.92 kB
+.tmp/contract-two-tables-build/assets/employee-history-gcXNuSHV.js                                        6.66 kB │ gzip:   2.21 kB
+.tmp/contract-two-tables-build/assets/insurance-movements-DG9qJULK.js                                     6.79 kB │ gzip:   2.36 kB
+.tmp/contract-two-tables-build/assets/recruitment.service-CYGjLK82.js                                     7.64 kB │ gzip:   2.87 kB
+.tmp/contract-two-tables-build/assets/index-PxKpBmb1.js                                                   7.92 kB │ gzip:   2.24 kB
+.tmp/contract-two-tables-build/assets/BudgetReports-B9kr4OST.js                                           8.33 kB │ gzip:   3.37 kB
+.tmp/contract-two-tables-build/assets/PeriodDetailPage-Cmsk77a2.js                                        9.38 kB │ gzip:   3.59 kB
+.tmp/contract-two-tables-build/assets/BudgetDetail-BqziLJDl.js                                            9.64 kB │ gzip:   3.88 kB
+.tmp/contract-two-tables-build/assets/PeriodListPage-CvqWMG8l.js                                          9.96 kB │ gzip:   4.11 kB
+.tmp/contract-two-tables-build/assets/useBudgetPage-uZROC7JQ.js                                          10.23 kB │ gzip:   4.58 kB
+.tmp/contract-two-tables-build/assets/InsuranceDeclarationPage-DR7Rh2SU.js                               10.53 kB │ gzip:   3.94 kB
+.tmp/contract-two-tables-build/assets/ModuleDetailView.vue_vue_type_script_setup_true_lang-q_kY2osS.js   10.84 kB │ gzip:   4.07 kB
+.tmp/contract-two-tables-build/assets/DashboardView-DT_og5ws.js                                          11.35 kB │ gzip:   4.72 kB
+.tmp/contract-two-tables-build/assets/index-CHoQgwYy.js                                                  11.94 kB │ gzip:   3.38 kB
+.tmp/contract-two-tables-build/assets/useContractPermission-CIaPF-Oj.js                                  12.27 kB │ gzip:   3.69 kB
+.tmp/contract-two-tables-build/assets/index-BGE8ddBm.js                                                  12.72 kB │ gzip:   3.50 kB
+.tmp/contract-two-tables-build/assets/EmailTemplatesPanel-BpOiZ1oX.js                                    12.73 kB │ gzip:   4.00 kB
+.tmp/contract-two-tables-build/assets/EmailConfigPanel-DWsLEKIS.js                                       12.89 kB │ gzip:   3.78 kB
+.tmp/contract-two-tables-build/assets/reports-vhHqayKq.js                                                12.93 kB │ gzip:   5.58 kB
+.tmp/contract-two-tables-build/assets/RecruitmentFormView-BGRY7Uwx.js                                    14.22 kB │ gzip:   4.47 kB
+.tmp/contract-two-tables-build/assets/LeaveRequestForm-VShAiXCO.js                                       14.91 kB │ gzip:   5.49 kB
+.tmp/contract-two-tables-build/assets/InsuranceMovementFormPage-7Ms_sMep.js                              15.08 kB │ gzip:   5.39 kB
+.tmp/contract-two-tables-build/assets/AppShell-BwA3Zofu.js                                               15.60 kB │ gzip:   5.72 kB
+.tmp/contract-two-tables-build/assets/InsuranceRecordList-CuvsN0rI.js                                    15.93 kB │ gzip:   5.65 kB
+.tmp/contract-two-tables-build/assets/ContractCreateView-DTM3vvnT.js                                     16.93 kB │ gzip:   6.15 kB
+.tmp/contract-two-tables-build/assets/AttendanceDashboardView-cj6TGhTn.js                                17.06 kB │ gzip:   6.16 kB
+.tmp/contract-two-tables-build/assets/index-gUHjsDQV.js                                                  17.23 kB │ gzip:   4.35 kB
+.tmp/contract-two-tables-build/assets/ServiceChargeWorkspace-DTtf7roZ.js                                 17.25 kB │ gzip:   6.12 kB
+.tmp/contract-two-tables-build/assets/InsuranceMovementWorkspace-CgONTkzc.js                             19.88 kB │ gzip:   6.12 kB
+.tmp/contract-two-tables-build/assets/ContractForm-D41O955E.js                                           20.21 kB │ gzip:   6.96 kB
+.tmp/contract-two-tables-build/assets/InsuranceRateList-BYwaCSzK.js                                      21.51 kB │ gzip:   7.18 kB
+.tmp/contract-two-tables-build/assets/PayrollWorkspaceView-hQxp3uUF.js                                   25.28 kB │ gzip:   8.78 kB
+.tmp/contract-two-tables-build/assets/RecruitmentView-BCGfe_AN.js                                        25.83 kB │ gzip:   8.52 kB
+.tmp/contract-two-tables-build/assets/AttendanceSyncPage-DE2mEvLg.js                                     26.02 kB │ gzip:   9.65 kB
+.tmp/contract-two-tables-build/assets/LeaveListView-BvcT30iz.js                                          27.58 kB │ gzip:   9.72 kB
+.tmp/contract-two-tables-build/assets/ContractListView-d8VtobA0.js                                       28.28 kB │ gzip:   9.20 kB
+.tmp/contract-two-tables-build/assets/index-DHrbtYu_.js                                                  30.06 kB │ gzip:   8.05 kB
+.tmp/contract-two-tables-build/assets/EmployeeProfileForm-JjTohNA9.js                                    32.07 kB │ gzip:  10.99 kB
+.tmp/contract-two-tables-build/assets/index-CjrHkeyZ.js                                                  36.27 kB │ gzip:   9.01 kB
+.tmp/contract-two-tables-build/assets/index-BupsP4VM.js                                                  36.93 kB │ gzip:   5.97 kB
+.tmp/contract-two-tables-build/assets/AnnualLeavePage-BDmfKAxN.js                                        41.09 kB │ gzip:  12.82 kB
+.tmp/contract-two-tables-build/assets/ModuleListView.vue_vue_type_script_setup_true_lang-DNH-fVxA.js     58.32 kB │ gzip:  14.45 kB
+.tmp/contract-two-tables-build/assets/index-bouNOQJ2.js                                                  75.24 kB │ gzip:  18.45 kB
+.tmp/contract-two-tables-build/assets/InsuranceUnitWorkspace--xwTaK5h.js                                 75.62 kB │ gzip:  19.35 kB
+.tmp/contract-two-tables-build/assets/AppDatePicker-DUmuFJPJ.js                                         103.28 kB │ gzip:  22.17 kB
+.tmp/contract-two-tables-build/assets/AttendanceWorkspaceView-BGMFqHBj.js                               135.22 kB │ gzip:  41.10 kB
+.tmp/contract-two-tables-build/assets/ScheduleListView-DmqbhtkF.js                                      166.94 kB │ gzip:  48.96 kB
+.tmp/contract-two-tables-build/assets/quill-BKoT5U3A.js                                                 204.03 kB │ gzip:  61.08 kB
+.tmp/contract-two-tables-build/assets/index-Be7h6HdM.js                                                 231.20 kB │ gzip:  47.03 kB
+.tmp/contract-two-tables-build/assets/index-d63XOoxV.js                                                 815.17 kB │ gzip: 228.02 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 2m 5s

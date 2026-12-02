@@ -1,0 +1,13 @@
+import { createApp, h } from 'vue';
+import { createPinia } from 'pinia';
+import { createRouter, createWebHistory } from 'vue-router';
+import PrimeVue from 'primevue/config';
+import Aura from '@primevue/themes/aura';
+import { definePreset } from '@primevue/themes';
+import ContractListView from '@/views/contracts/ContractListView.vue';
+import { i18n } from '@/locales';
+import 'primeicons/primeicons.css';import 'primeflex/primeflex.css';import '@/assets/styles/main.css';
+const theme=definePreset(Aura,{semantic:{primary:{50:'#eff7ff',100:'#dceeff',200:'#bddfff',300:'#90caff',400:'#53a9f5',500:'#1683df',600:'#0067c0',700:'#005aab',800:'#084b89',900:'#103f70',950:'#102943'}}});
+const router=createRouter({history:createWebHistory(),routes:[{path:'/:pathMatch(.*)*',component:ContractListView}]});
+createApp({render:()=>h('main',{style:'padding:28px;background:#f5f7fa;min-height:100vh'},[h(ContractListView)])}).use(createPinia()).use(router).use(i18n).use(PrimeVue,{theme:{preset:theme,options:{darkModeSelector:false}}}).mount('#app');
+setTimeout(()=>{const mode=new URLSearchParams(location.search).get('mode');if(mode && mode!=='dashboard'){document.querySelector('#labor-contracts-tab')?.click();setTimeout(()=>{if(mode==='all')document.querySelector('#contracts-tab')?.click();if(mode==='history')document.querySelector('button.employee-code')?.click();if(mode==='department')document.querySelectorAll('.department-option')[1]?.click();if(mode==='filters')document.querySelector('details')?.setAttribute('open','');},500);}},1800);

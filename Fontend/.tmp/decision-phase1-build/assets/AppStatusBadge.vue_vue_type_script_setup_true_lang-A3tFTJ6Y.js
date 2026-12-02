@@ -1,0 +1,1 @@
+import{d as s,o as t,e as n,f as o,g as l,t as r,n as p}from"./index-DRu-6ds4.js";const i=s({__name:"AppStatusBadge",props:{label:{},severity:{default:"secondary"}},setup(e){return(c,a)=>(t(),n("span",{class:p(["status-badge",e.severity])},[a[0]||(a[0]=o("span",{class:"status-dot"},null,-1)),l(r(e.label),1)],2))}});export{i as _};

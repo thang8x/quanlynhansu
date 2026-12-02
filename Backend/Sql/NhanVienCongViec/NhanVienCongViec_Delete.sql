@@ -1,0 +1,2 @@
+DELETE FROM dbo.NhanVienCongViec WHERE Id = @Id;
+SELECT @@ROWCOUNT;

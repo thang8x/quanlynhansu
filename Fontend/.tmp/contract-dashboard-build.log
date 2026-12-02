@@ -1,0 +1,181 @@
+vite v6.4.3 building for production...
+transforming...
+✓ 1859 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/auth/refresh-token.service.ts is dynamically imported by D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/graphql/apollo.ts but also statically imported by D:/Projects/Hospital/HrmsFontEnd/frontend/src/services/auth/auth.service.ts, dynamic import will not move module into another chunk.
+
+computing gzip size...
+.tmp/contract-dashboard-build/index.html                                                                 0.41 kB │ gzip:   0.30 kB
+.tmp/contract-dashboard-build/assets/primeicons-C6QP2o4f.woff2                                          35.15 kB
+.tmp/contract-dashboard-build/assets/primeicons-MpK4pl85.ttf                                            84.98 kB
+.tmp/contract-dashboard-build/assets/primeicons-WjwUDZjB.woff                                           85.06 kB
+.tmp/contract-dashboard-build/assets/primeicons-DMOk5skT.eot                                            85.16 kB
+.tmp/contract-dashboard-build/assets/primeicons-Dr5RGzOO.svg                                           342.53 kB │ gzip: 105.26 kB
+.tmp/contract-dashboard-build/assets/AppDatePicker-BOTjbWCm.css                                          0.20 kB │ gzip:   0.15 kB
+.tmp/contract-dashboard-build/assets/PeriodStatusTag-BmcKIlQV.css                                        0.35 kB │ gzip:   0.21 kB
+.tmp/contract-dashboard-build/assets/EmployeeCreateView-B-XRj2HB.css                                     0.70 kB │ gzip:   0.34 kB
+.tmp/contract-dashboard-build/assets/EmployeeDetailView-BtFglajX.css                                     0.70 kB │ gzip:   0.34 kB
+.tmp/contract-dashboard-build/assets/AppKpiCard-DAbWDILo.css                                             0.72 kB │ gzip:   0.36 kB
+.tmp/contract-dashboard-build/assets/EmployeePickerDialog-BD_WIOkp.css                                   1.05 kB │ gzip:   0.39 kB
+.tmp/contract-dashboard-build/assets/insurance-movements-CfndstL6.css                                    1.26 kB │ gzip:   0.52 kB
+.tmp/contract-dashboard-build/assets/DashboardView-CQ15o4nr.css                                          1.29 kB │ gzip:   0.44 kB
+.tmp/contract-dashboard-build/assets/LeaveRequestForm-B6syztbq.css                                       1.34 kB │ gzip:   0.52 kB
+.tmp/contract-dashboard-build/assets/PeopleHubView-vRfHPIeA.css                                          1.46 kB │ gzip:   0.59 kB
+.tmp/contract-dashboard-build/assets/InsuranceUnitWorkspace-CT3aRn4v.css                                 1.55 kB │ gzip:   0.65 kB
+.tmp/contract-dashboard-build/assets/RecruitmentTimeline-rX3wLQX-.css                                    2.25 kB │ gzip:   0.73 kB
+.tmp/contract-dashboard-build/assets/ContractCreateView-B01kAugc.css                                     2.86 kB │ gzip:   0.91 kB
+.tmp/contract-dashboard-build/assets/ContractAllowanceTable-ChghaQO2.css                                 3.45 kB │ gzip:   0.87 kB
+.tmp/contract-dashboard-build/assets/RecruitmentView-C6wkup44.css                                        3.76 kB │ gzip:   1.06 kB
+.tmp/contract-dashboard-build/assets/PeriodDetailPage-Rn3dA9bR.css                                       3.80 kB │ gzip:   0.96 kB
+.tmp/contract-dashboard-build/assets/RecruitmentFormView-BL5c3Kr5.css                                    3.94 kB │ gzip:   1.06 kB
+.tmp/contract-dashboard-build/assets/insurance-records-iVeFtQ65.css                                      4.51 kB │ gzip:   1.39 kB
+.tmp/contract-dashboard-build/assets/AttendanceDetailView-BlSl0n4V.css                                   4.56 kB │ gzip:   1.14 kB
+.tmp/contract-dashboard-build/assets/StatutoryHome-CWe6C-Dl.css                                          5.16 kB │ gzip:   1.47 kB
+.tmp/contract-dashboard-build/assets/InsuranceRateList-BsFcMSJP.css                                      5.56 kB │ gzip:   1.68 kB
+.tmp/contract-dashboard-build/assets/ServiceChargeWorkspace-G5faVl3P.css                                 6.24 kB │ gzip:   1.64 kB
+.tmp/contract-dashboard-build/assets/AnnualLeavePage-CQWvHbcS.css                                        6.43 kB │ gzip:   1.87 kB
+.tmp/contract-dashboard-build/assets/useBudgetPage-CbVEM2T-.css                                          6.90 kB │ gzip:   1.92 kB
+.tmp/contract-dashboard-build/assets/AppShell-DjclQ0IE.css                                               6.95 kB │ gzip:   1.86 kB
+.tmp/contract-dashboard-build/assets/PayrollWorkspaceView--e0XToil.css                                   7.55 kB │ gzip:   1.96 kB
+.tmp/contract-dashboard-build/assets/PeriodListPage-9YLVRU4N.css                                         7.60 kB │ gzip:   1.19 kB
+.tmp/contract-dashboard-build/assets/ContractForm-Bu3Mm-aP.css                                           7.85 kB │ gzip:   1.84 kB
+.tmp/contract-dashboard-build/assets/AttendanceDashboardView-BYEPVxgZ.css                               10.07 kB │ gzip:   2.32 kB
+.tmp/contract-dashboard-build/assets/settings-DTK31FDR.css                                              12.03 kB │ gzip:   2.79 kB
+.tmp/contract-dashboard-build/assets/LeaveListView-3R-SSwT8.css                                         12.41 kB │ gzip:   3.21 kB
+.tmp/contract-dashboard-build/assets/EmployeeProfileForm-UEpEvhs2.css                                   13.97 kB │ gzip:   2.74 kB
+.tmp/contract-dashboard-build/assets/reports-C_W_O7O6.css                                               14.71 kB │ gzip:   3.73 kB
+.tmp/contract-dashboard-build/assets/AttendanceSyncPage-D3-JztdO.css                                    15.96 kB │ gzip:   3.18 kB
+.tmp/contract-dashboard-build/assets/ContractListView-BuPpJtmO.css                                      19.56 kB │ gzip:   3.51 kB
+.tmp/contract-dashboard-build/assets/AttendanceWorkspaceView-DjkxrP9v.css                               28.08 kB │ gzip:   5.86 kB
+.tmp/contract-dashboard-build/assets/ScheduleListView-bwa9E0X3.css                                      49.73 kB │ gzip:   9.33 kB
+.tmp/contract-dashboard-build/assets/index-D7IYcnZP.css                                                381.98 kB │ gzip:  41.84 kB
+.tmp/contract-dashboard-build/assets/stitch-logo-uolxO6Yj.js                                             0.04 kB │ gzip:   0.06 kB
+.tmp/contract-dashboard-build/assets/_plugin-vue_export-helper-DlAUqK2U.js                               0.09 kB │ gzip:   0.10 kB
+.tmp/contract-dashboard-build/assets/currency-Bi9uwIDW.js                                                0.14 kB │ gzip:   0.14 kB
+.tmp/contract-dashboard-build/assets/date.utils-1500I1lu.js                                              0.16 kB │ gzip:   0.14 kB
+.tmp/contract-dashboard-build/assets/AppInput.vue_vue_type_script_setup_true_lang-DVJM7Kjb.js            0.27 kB │ gzip:   0.22 kB
+.tmp/contract-dashboard-build/assets/AppDrawer.vue_vue_type_script_setup_true_lang-eAInoYQT.js           0.28 kB │ gzip:   0.23 kB
+.tmp/contract-dashboard-build/assets/useConfirm-DVCpP-iO.js                                              0.31 kB │ gzip:   0.23 kB
+.tmp/contract-dashboard-build/assets/AppStatusBadge.vue_vue_type_script_setup_true_lang-B-xJDjYA.js      0.33 kB │ gzip:   0.25 kB
+.tmp/contract-dashboard-build/assets/useToast-DPHVnk1i.js                                                0.34 kB │ gzip:   0.25 kB
+.tmp/contract-dashboard-build/assets/export-BblXOGSb.js                                                  0.38 kB │ gzip:   0.30 kB
+.tmp/contract-dashboard-build/assets/schedule-date-C26Sytjz.js                                           0.39 kB │ gzip:   0.27 kB
+.tmp/contract-dashboard-build/assets/useRecordDetail-DY1bgAX4.js                                         0.43 kB │ gzip:   0.29 kB
+.tmp/contract-dashboard-build/assets/ForbiddenView-DYuGYzHa.js                                           0.47 kB │ gzip:   0.33 kB
+.tmp/contract-dashboard-build/assets/AppErrorState.vue_vue_type_script_setup_true_lang-DO87h-i5.js       0.52 kB │ gzip:   0.35 kB
+.tmp/contract-dashboard-build/assets/AppEmptyState.vue_vue_type_script_setup_true_lang-fSYR1nbN.js       0.54 kB │ gzip:   0.36 kB
+.tmp/contract-dashboard-build/assets/ServiceChargeListView-Bl8wz2lC.js                                   0.57 kB │ gzip:   0.34 kB
+.tmp/contract-dashboard-build/assets/attendance-BLj2zPj1.js                                              0.57 kB │ gzip:   0.28 kB
+.tmp/contract-dashboard-build/assets/AppKpiCard-BA6R8twy.js                                              0.65 kB │ gzip:   0.43 kB
+.tmp/contract-dashboard-build/assets/LeaveDetailView-Cw18bZKo.js                                         0.78 kB │ gzip:   0.39 kB
+.tmp/contract-dashboard-build/assets/ReportDetailView-IlMHKn2S.js                                        0.78 kB │ gzip:   0.40 kB
+.tmp/contract-dashboard-build/assets/PayrollDetailView-EAm0Sje9.js                                       0.78 kB │ gzip:   0.40 kB
+.tmp/contract-dashboard-build/assets/OvertimeDetailView-DUfTrbVc.js                                      0.78 kB │ gzip:   0.40 kB
+.tmp/contract-dashboard-build/assets/PositionDetailView-DMRznnwR.js                                      0.78 kB │ gzip:   0.40 kB
+.tmp/contract-dashboard-build/assets/DepartmentDetailView-MZknRGrr.js                                    0.79 kB │ gzip:   0.40 kB
+.tmp/contract-dashboard-build/assets/NightShiftDetailView-BRFV21On.js                                    0.79 kB │ gzip:   0.40 kB
+.tmp/contract-dashboard-build/assets/ContractTypeDetailView-C8MwLxi4.js                                  0.79 kB │ gzip:   0.40 kB
+.tmp/contract-dashboard-build/assets/ServiceChargeDetailView-BgdbnJUO.js                                 0.79 kB │ gzip:   0.40 kB
+.tmp/contract-dashboard-build/assets/AllowanceTypeDetailView-Da1rhvUZ.js                                 0.80 kB │ gzip:   0.40 kB
+.tmp/contract-dashboard-build/assets/PeriodStatusTag-BkP6kCYD.js                                         0.80 kB │ gzip:   0.50 kB
+.tmp/contract-dashboard-build/assets/ReportListView-Cl9HnjIB.js                                          0.95 kB │ gzip:   0.44 kB
+.tmp/contract-dashboard-build/assets/OvertimeListView-DQP0c1mK.js                                        0.96 kB │ gzip:   0.44 kB
+.tmp/contract-dashboard-build/assets/PositionListView-DTVTkQYm.js                                        0.96 kB │ gzip:   0.44 kB
+.tmp/contract-dashboard-build/assets/DepartmentListView-CT9bnxeN.js                                      0.96 kB │ gzip:   0.44 kB
+.tmp/contract-dashboard-build/assets/NightShiftListView-BEajZL7x.js                                      0.96 kB │ gzip:   0.44 kB
+.tmp/contract-dashboard-build/assets/ContractTypeListView-CosHlH2K.js                                    0.97 kB │ gzip:   0.45 kB
+.tmp/contract-dashboard-build/assets/AllowanceTypeListView-D5UwOfNE.js                                   0.97 kB │ gzip:   0.45 kB
+.tmp/contract-dashboard-build/assets/RecruitmentTimeline-D4iz8Luu.js                                     1.41 kB │ gzip:   0.85 kB
+.tmp/contract-dashboard-build/assets/employee.service-Dl2aYlVZ.js                                        1.44 kB │ gzip:   0.77 kB
+.tmp/contract-dashboard-build/assets/BudgetTable.vue_vue_type_script_setup_true_lang-CdvYnb3j.js         1.58 kB │ gzip:   0.87 kB
+.tmp/contract-dashboard-build/assets/report-download-wEbc-uJ6.js                                         1.60 kB │ gzip:   0.97 kB
+.tmp/contract-dashboard-build/assets/SettingsHome-B9F7OA78.js                                            1.64 kB │ gzip:   0.67 kB
+.tmp/contract-dashboard-build/assets/BudgetMetrics.vue_vue_type_script_setup_true_lang-DzzYUxPK.js       1.69 kB │ gzip:   0.93 kB
+.tmp/contract-dashboard-build/assets/index-CRXhMQPS.js                                                   1.73 kB │ gzip:   1.03 kB
+.tmp/contract-dashboard-build/assets/index-v7BWbMH-.js                                                   1.73 kB │ gzip:   1.03 kB
+.tmp/contract-dashboard-build/assets/EmailSettingsLayout-DRuMekjN.js                                     1.96 kB │ gzip:   0.69 kB
+.tmp/contract-dashboard-build/assets/schedule-shift.service-4hzR2vKp.js                                  2.50 kB │ gzip:   1.17 kB
+.tmp/contract-dashboard-build/assets/insurance-units.service-UeTgUPPf.js                                 2.59 kB │ gzip:   1.17 kB
+.tmp/contract-dashboard-build/assets/insurance-records-T8x-h4Ng.js                                       2.77 kB │ gzip:   1.22 kB
+.tmp/contract-dashboard-build/assets/recruitment-D-YwyluL.js                                             2.91 kB │ gzip:   1.39 kB
+.tmp/contract-dashboard-build/assets/AppDataTable.vue_vue_type_script_setup_true_lang-uJOYUyH8.js        2.97 kB │ gzip:   1.48 kB
+.tmp/contract-dashboard-build/assets/ContractExpiryView-BZdKZ9nQ.js                                      3.13 kB │ gzip:   1.51 kB
+.tmp/contract-dashboard-build/assets/period.service-DSV24e1K.js                                          3.13 kB │ gzip:   1.40 kB
+.tmp/contract-dashboard-build/assets/employee-D-B3fNNj.js                                                3.16 kB │ gzip:   1.25 kB
+.tmp/contract-dashboard-build/assets/EmployeeDetailView-BjkogVGC.js                                      3.20 kB │ gzip:   1.64 kB
+.tmp/contract-dashboard-build/assets/AppLoading.vue_vue_type_script_setup_true_lang-f92w8iRY.js          3.23 kB │ gzip:   1.31 kB
+.tmp/contract-dashboard-build/assets/PeopleHubView-DgdUoI2S.js                                           3.24 kB │ gzip:   1.52 kB
+.tmp/contract-dashboard-build/assets/index-DFhVJyBJ.js                                                   3.32 kB │ gzip:   1.23 kB
+.tmp/contract-dashboard-build/assets/LoginView-C3ofEk5N.js                                               3.65 kB │ gzip:   1.59 kB
+.tmp/contract-dashboard-build/assets/budget-export-tquyLJ_9.js                                           3.79 kB │ gzip:   1.49 kB
+.tmp/contract-dashboard-build/assets/EmployeePickerDialog-BGpWbiZF.js                                    4.04 kB │ gzip:   1.96 kB
+.tmp/contract-dashboard-build/assets/insurance-records.service-srRIuqLQ.js                               4.21 kB │ gzip:   1.79 kB
+.tmp/contract-dashboard-build/assets/BudgetList-BKnPC5pI.js                                              4.96 kB │ gzip:   2.29 kB
+.tmp/contract-dashboard-build/assets/EmployeeListView-Bkqaw4m9.js                                        5.03 kB │ gzip:   2.25 kB
+.tmp/contract-dashboard-build/assets/index-Cal9vQAo.js                                                   5.16 kB │ gzip:   1.69 kB
+.tmp/contract-dashboard-build/assets/StatutoryHome-CrUSNQln.js                                           5.24 kB │ gzip:   1.91 kB
+.tmp/contract-dashboard-build/assets/EmployeeCreateView-Dt74GsRW.js                                      5.25 kB │ gzip:   2.59 kB
+.tmp/contract-dashboard-build/assets/schedule-assignment.service-DXeZA8Fo.js                             5.27 kB │ gzip:   1.96 kB
+.tmp/contract-dashboard-build/assets/ContractAllowanceTable-5KSAl02M.js                                  5.46 kB │ gzip:   2.16 kB
+.tmp/contract-dashboard-build/assets/BudgetCreate-BU_-1NNo.js                                            5.83 kB │ gzip:   2.73 kB
+.tmp/contract-dashboard-build/assets/AttendanceDetailView-BBqEokUf.js                                    5.86 kB │ gzip:   2.45 kB
+.tmp/contract-dashboard-build/assets/BudgetDashboard-BBKqKFi_.js                                         5.88 kB │ gzip:   2.59 kB
+.tmp/contract-dashboard-build/assets/useEmailSettings-rz0IhPBK.js                                        5.88 kB │ gzip:   2.43 kB
+.tmp/contract-dashboard-build/assets/BudgetReview-BNg7Ooh-.js                                            6.03 kB │ gzip:   2.80 kB
+.tmp/contract-dashboard-build/assets/AppForm.vue_vue_type_script_setup_true_lang-VEiMCmDW.js             6.60 kB │ gzip:   2.92 kB
+.tmp/contract-dashboard-build/assets/employee-history-CH0HsrWa.js                                        6.66 kB │ gzip:   2.21 kB
+.tmp/contract-dashboard-build/assets/insurance-movements-D2UGLJw9.js                                     6.79 kB │ gzip:   2.36 kB
+.tmp/contract-dashboard-build/assets/recruitment.service-B66Nv_i2.js                                     7.64 kB │ gzip:   2.87 kB
+.tmp/contract-dashboard-build/assets/index-BjDMNwJh.js                                                   7.92 kB │ gzip:   2.24 kB
+.tmp/contract-dashboard-build/assets/BudgetReports-CJO5pKBD.js                                           8.33 kB │ gzip:   3.37 kB
+.tmp/contract-dashboard-build/assets/PeriodDetailPage-GokGWlWL.js                                        9.38 kB │ gzip:   3.59 kB
+.tmp/contract-dashboard-build/assets/BudgetDetail-UqUAvUvL.js                                            9.64 kB │ gzip:   3.89 kB
+.tmp/contract-dashboard-build/assets/PeriodListPage-BjJFqwBj.js                                          9.96 kB │ gzip:   4.11 kB
+.tmp/contract-dashboard-build/assets/useBudgetPage-CBI3Nvg2.js                                          10.23 kB │ gzip:   4.58 kB
+.tmp/contract-dashboard-build/assets/InsuranceDeclarationPage-DZicXnd6.js                               10.53 kB │ gzip:   3.94 kB
+.tmp/contract-dashboard-build/assets/ModuleDetailView.vue_vue_type_script_setup_true_lang-C-qHZueK.js   10.84 kB │ gzip:   4.07 kB
+.tmp/contract-dashboard-build/assets/DashboardView-Bcpez_I-.js                                          11.35 kB │ gzip:   4.72 kB
+.tmp/contract-dashboard-build/assets/index-ZnzS8I0a.js                                                  11.94 kB │ gzip:   3.38 kB
+.tmp/contract-dashboard-build/assets/index-C5VxLRHm.js                                                  12.72 kB │ gzip:   3.50 kB
+.tmp/contract-dashboard-build/assets/useContractPermission-BYI_U57y.js                                  12.72 kB │ gzip:   3.78 kB
+.tmp/contract-dashboard-build/assets/EmailTemplatesPanel-BIzQMNiZ.js                                    12.73 kB │ gzip:   4.00 kB
+.tmp/contract-dashboard-build/assets/EmailConfigPanel-B79hieS0.js                                       12.89 kB │ gzip:   3.79 kB
+.tmp/contract-dashboard-build/assets/reports-ChklK7Dz.js                                                12.93 kB │ gzip:   5.58 kB
+.tmp/contract-dashboard-build/assets/RecruitmentFormView--q_T7Dhh.js                                    14.22 kB │ gzip:   4.46 kB
+.tmp/contract-dashboard-build/assets/LeaveRequestForm-BBUgCQ1p.js                                       14.91 kB │ gzip:   5.49 kB
+.tmp/contract-dashboard-build/assets/InsuranceMovementFormPage-C0EyHnV4.js                              15.08 kB │ gzip:   5.39 kB
+.tmp/contract-dashboard-build/assets/AppShell-DnLeThRw.js                                               15.60 kB │ gzip:   5.72 kB
+.tmp/contract-dashboard-build/assets/InsuranceRecordList-DMv3nreJ.js                                    15.93 kB │ gzip:   5.65 kB
+.tmp/contract-dashboard-build/assets/ContractCreateView-S-GKxztq.js                                     16.93 kB │ gzip:   6.16 kB
+.tmp/contract-dashboard-build/assets/AttendanceDashboardView-mC1RwjeH.js                                17.06 kB │ gzip:   6.16 kB
+.tmp/contract-dashboard-build/assets/index-H0Z0Z47t.js                                                  17.23 kB │ gzip:   4.35 kB
+.tmp/contract-dashboard-build/assets/ServiceChargeWorkspace-DSQMw0EU.js                                 17.25 kB │ gzip:   6.12 kB
+.tmp/contract-dashboard-build/assets/InsuranceMovementWorkspace-DxjzzOO9.js                             19.88 kB │ gzip:   6.12 kB
+.tmp/contract-dashboard-build/assets/ContractForm-O6ovFCsW.js                                           20.21 kB │ gzip:   6.96 kB
+.tmp/contract-dashboard-build/assets/InsuranceRateList-CctMpT8S.js                                      21.51 kB │ gzip:   7.18 kB
+.tmp/contract-dashboard-build/assets/PayrollWorkspaceView-DLLhMJZp.js                                   25.28 kB │ gzip:   8.79 kB
+.tmp/contract-dashboard-build/assets/RecruitmentView-CZwC0eKa.js                                        25.83 kB │ gzip:   8.52 kB
+.tmp/contract-dashboard-build/assets/AttendanceSyncPage-Cvsp5VpP.js                                     26.02 kB │ gzip:   9.65 kB
+.tmp/contract-dashboard-build/assets/LeaveListView-BtQe7YRN.js                                          27.58 kB │ gzip:   9.72 kB
+.tmp/contract-dashboard-build/assets/index-DX5bFhkl.js                                                  30.06 kB │ gzip:   8.05 kB
+.tmp/contract-dashboard-build/assets/EmployeeProfileForm-nhtM7n49.js                                    32.07 kB │ gzip:  10.99 kB
+.tmp/contract-dashboard-build/assets/index-Cq3FMG-x.js                                                  36.27 kB │ gzip:   9.02 kB
+.tmp/contract-dashboard-build/assets/index-D6ecpJA7.js                                                  36.93 kB │ gzip:   5.97 kB
+.tmp/contract-dashboard-build/assets/AnnualLeavePage-CkYQkU8-.js                                        41.09 kB │ gzip:  12.82 kB
+.tmp/contract-dashboard-build/assets/ContractListView-CZE3dcpH.js                                       45.33 kB │ gzip:  14.01 kB
+.tmp/contract-dashboard-build/assets/ModuleListView.vue_vue_type_script_setup_true_lang-XSc2RjO3.js     58.32 kB │ gzip:  14.45 kB
+.tmp/contract-dashboard-build/assets/index-DuWPHp_M.js                                                  75.24 kB │ gzip:  18.45 kB
+.tmp/contract-dashboard-build/assets/InsuranceUnitWorkspace-DeojhS-V.js                                 75.62 kB │ gzip:  19.35 kB
+.tmp/contract-dashboard-build/assets/AppDatePicker-DD1KZ1ee.js                                         103.28 kB │ gzip:  22.17 kB
+.tmp/contract-dashboard-build/assets/AttendanceWorkspaceView-oZ_D5x4j.js                               135.22 kB │ gzip:  41.10 kB
+.tmp/contract-dashboard-build/assets/ScheduleListView-CheOp_OR.js                                      166.94 kB │ gzip:  48.96 kB
+.tmp/contract-dashboard-build/assets/quill-BKoT5U3A.js                                                 204.03 kB │ gzip:  61.08 kB
+.tmp/contract-dashboard-build/assets/index-CEoMnpCe.js                                                 231.20 kB │ gzip:  47.03 kB
+.tmp/contract-dashboard-build/assets/index-e_kQWUyD.js                                                 815.17 kB │ gzip: 228.04 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1m 20s

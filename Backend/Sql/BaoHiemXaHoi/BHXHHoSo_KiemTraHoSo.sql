@@ -1,0 +1,8 @@
+SELECT CAST(CASE WHEN EXISTS
+(
+    SELECT 1
+    FROM dbo.BHXHHoSoNhanVien AS H
+    WHERE H.MaNV = NV.MaNhanVien
+) THEN 1 ELSE 0 END AS bit) AS CoHoSo
+FROM dbo.NhanVien AS NV
+WHERE NV.MaNhanVien = @MaNV;

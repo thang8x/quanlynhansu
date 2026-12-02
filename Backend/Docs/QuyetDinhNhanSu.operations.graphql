@@ -1,0 +1,37 @@
+# Variables mẫu cho thao tác tạo (thay mã/ID bằng danh mục thật):
+# { "input": { "soQuyetDinh": null, "loaiQuyetDinh": "09001", "phamViApDung": "DEPARTMENT", "cachXacDinhDoiTuong": "B", "ngayQuyetDinh": "2026-11-30", "ngayHieuLuc": "2026-12-01", "tieuDe": "Quyết định điều chuyển nhân sự", "lyDo": null, "ghiChu": null, "nhanViens": [{ "maNhanVien": "000123", "nguonDoiTuong": "B", "lyDoNgoaiLe": null, "boNhiems": [{ "maBoPhanMoi": "02", "maChucVuMoi": "0002", "loaiBienDong": "D", "ngayHieuLuc": "2026-12-01", "lyDo": null }], "luongs": [] }] } }
+mutation TaoQuyetDinh($input: QuyetDinhSaveInput!) {
+  taoQuyetDinhNhanSu(input: $input) {
+    isResults message data { id soQuyetDinh trangThai rowVersion soNhanVien }
+  }
+}
+mutation SuaQuyetDinh($input: QuyetDinhUpdateInput!) {
+  capNhatQuyetDinhNhanSu(input: $input) {
+    isResults message data { id soQuyetDinh trangThai rowVersion nhanViens { id maNhanVien boNhiems { id loaiBienDong ngayHieuLuc } luongs { id thanhPhanLuongId giaTriCu giaTriMoi } } }
+  }
+}
+# Variables: { "input": { "id": "1", "rowVersion": "0x0000000000000001", "trangThai": "02" } }
+mutation ChuyenTrangThaiQuyetDinh($input: QuyetDinhStatusInput!) {
+  capNhatTrangThaiQuyetDinhNhanSu(input: $input) {
+    isResults message data { id trangThai rowVersion daChotDanhSach nguoiBanHanh ngayBanHanh }
+  }
+}
+# Variables: { "input": { "id": "1", "rowVersion": "0x0000000000000001", "trangThai": "99" } }
+mutation HuyQuyetDinh($input: QuyetDinhStatusInput!) {
+  huyQuyetDinhNhanSu(input: $input) { isResults message data { id trangThai rowVersion } }
+}
+query DanhSachQuyetDinh($pageIndex: Int!, $pageSize: Int!, $keyword: String, $trangThai: String) {
+  danhSachQuyetDinhNhanSu(pageIndex:$pageIndex,pageSize:$pageSize,keyword:$keyword,trangThai:$trangThai) {
+    isResults message data { pageIndex pageSize totalRecords items { id soQuyetDinh tieuDe trangThai rowVersion soNhanVien boPhans { maBoPhan tenBoPhan } } }
+  }
+}
+query ChiTietQuyetDinh($id: ID!) {
+  thongTinQuyetDinhNhanSu(id:$id) {
+    isResults message data { id soQuyetDinh loaiQuyetDinh tieuDe ngayQuyetDinh ngayHieuLuc trangThai rowVersion
+      nhanViens { id maNhanVien hoTen maBoPhan maChucVu nguonDoiTuong lyDoNgoaiLe
+        boNhiems { id maBoPhanCu maBoPhanMoi maChucVuCu maChucVuMoi loaiBienDong ngayHieuLuc lyDo }
+        luongs { id thanhPhanLuongId giaTriCu cachTinhCu donViGiaTriCu mucTinhHangMucCuId giaTriMoi cachTinhMoi donViGiaTriMoi mucTinhHangMucMoiId phuongThuc tyLeDieuChinh nguonGiaTri lyDoDieuChinh ngayBatDau ngayKetThuc }
+      }
+    }
+  }
+}

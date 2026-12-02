@@ -1,0 +1,3 @@
+import { createServer } from 'vite';import vue from '@vitejs/plugin-vue';import path from 'node:path';
+const base=process.cwd(),root=path.join(base,'.tmp/contract-ui-preview');
+const server=await createServer({configFile:false,root,plugins:[vue()],resolve:{alias:[{find:'@/services/modules/contract.service',replacement:path.join(root,'service.ts')},{find:'@/composables/useContractPermission',replacement:path.join(root,'permission.ts')},{find:'@/components/contracts/ContractInspector.vue',replacement:path.join(root,'inspector.ts')},{find:'@',replacement:path.join(base,'src')}]},server:{host:'127.0.0.1',port:5187,strictPort:true,fs:{allow:[base]}}});await server.listen();console.log('Contract UI fixture listening at http://127.0.0.1:5187');

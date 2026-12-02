@@ -1,0 +1,397 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/src/components/contracts/ContractEmployeeTable.vue");import { defineComponent as _defineComponent } from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/node_modules/.vite/deps/vue.js?v=4a40c24e";
+import DataTable from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/node_modules/.vite/deps/primevue_datatable.js?v=4a40c24e";
+import Column from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/node_modules/.vite/deps/primevue_column.js?v=4a40c24e";
+import AppButton from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/src/components/common/AppButton.vue";
+import AppEmptyState from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/src/components/common/AppEmptyState.vue";
+import AppErrorState from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/src/components/common/AppErrorState.vue";
+import AppStatusBadge from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/src/components/common/AppStatusBadge.vue";
+import ContractStatusBadge from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/src/components/contracts/ContractStatusBadge.vue";
+import ContractRowsTable from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/src/components/contracts/ContractRowsTable.vue?t=1795840203203";
+import { contractDate } from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/src/utils/contract.ts";
+const _sfc_main = /* @__PURE__ */ _defineComponent({
+  __name: "ContractEmployeeTable",
+  props: {
+    items: { type: Array, required: true },
+    total: { type: Number, required: true },
+    page: { type: Number, required: true },
+    pageSize: { type: Number, required: true },
+    loading: { type: Boolean, required: true },
+    error: { type: String, required: true },
+    expanded: { type: Object, required: true },
+    histories: { type: Object, required: true },
+    busy: { type: Boolean, required: true }
+  },
+  emits: ["update:expanded", "expand", "historyPage", "historyRetry", "page", "sort", "view", "retry", "reset"],
+  setup(__props, { expose: __expose, emit: __emit }) {
+    __expose();
+    const props = __props;
+    const emit = __emit;
+    function updateExpanded(value) {
+      emit(
+        "update:expanded",
+        Array.isArray(value) ? Object.fromEntries(value.map((row) => [row.maNhanVien, true])) : value
+      );
+    }
+    function toggle(code) {
+      const next = { ...props.expanded };
+      if (next[code]) delete next[code];
+      else {
+        next[code] = true;
+        emit("expand", code);
+      }
+      emit("update:expanded", next);
+    }
+    const __returned__ = { props, emit, updateExpanded, toggle, get DataTable() {
+      return DataTable;
+    }, get Column() {
+      return Column;
+    }, AppButton, AppEmptyState, AppErrorState, AppStatusBadge, ContractStatusBadge, ContractRowsTable, get contractDate() {
+      return contractDate;
+    } };
+    Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+    return __returned__;
+  }
+});
+import { openBlock as _openBlock, createBlock as _createBlock, createCommentVNode as _createCommentVNode, createVNode as _createVNode, toDisplayString as _toDisplayString, createElementVNode as _createElementVNode, withCtx as _withCtx, createTextVNode as _createTextVNode, createElementBlock as _createElementBlock } from "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/node_modules/.vite/deps/vue.js?v=4a40c24e";
+const _hoisted_1 = ["aria-expanded", "onClick"];
+const _hoisted_2 = { class: "employee-name" };
+const _hoisted_3 = {
+  key: 0,
+  class: "overlap-warning",
+  role: "status"
+};
+const _hoisted_4 = { class: "contract-count" };
+const _hoisted_5 = ["disabled", "onClick"];
+const _hoisted_6 = {
+  key: 1,
+  class: "muted"
+};
+const _hoisted_7 = {
+  key: 2,
+  class: "contract-kind"
+};
+const _hoisted_8 = ["aria-label"];
+const _hoisted_9 = {
+  key: 0,
+  class: "overlap-notice",
+  role: "alert"
+};
+const _hoisted_10 = { key: 1 };
+function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
+  return $props.error ? (_openBlock(), _createBlock($setup["AppErrorState"], {
+    key: 0,
+    error: $props.error,
+    onRetry: _cache[0] || (_cache[0] = ($event) => $setup.emit("retry"))
+  }, null, 8, ["error"])) : (_openBlock(), _createBlock($setup["DataTable"], {
+    key: 1,
+    value: $props.items,
+    "data-key": "maNhanVien",
+    "expanded-rows": $props.expanded,
+    lazy: "",
+    paginator: "",
+    rows: $props.pageSize,
+    "total-records": $props.total,
+    first: ($props.page - 1) * $props.pageSize,
+    "rows-per-page-options": [10, 20, 50, 100],
+    loading: $props.loading,
+    scrollable: "",
+    "scroll-height": "560px",
+    "removable-sort": "",
+    class: "employee-contract-table",
+    "onUpdate:expandedRows": $setup.updateExpanded,
+    onRowExpand: _cache[3] || (_cache[3] = ($event) => $setup.emit("expand", $event.data.maNhanVien)),
+    onPage: _cache[4] || (_cache[4] = ($event) => $setup.emit("page", $event)),
+    onSort: _cache[5] || (_cache[5] = ($event) => $setup.emit("sort", {
+      sortField: typeof $event.sortField === "string" ? $event.sortField : void 0,
+      sortOrder: $event.sortOrder ?? 0
+    }))
+  }, {
+    expansion: _withCtx(({ data }) => [
+      _createElementVNode("section", {
+        class: "history-panel",
+        "aria-label": "Lịch sử hợp đồng của " + data.tenNhanVien
+      }, [
+        _createElementVNode("header", null, [
+          _createElementVNode("div", null, [
+            _createElementVNode("h3", null, [
+              _cache[7] || (_cache[7] = _createTextVNode(
+                " Lịch sử hợp đồng ",
+                -1
+                /* CACHED */
+              )),
+              _createElementVNode(
+                "span",
+                null,
+                "· " + _toDisplayString(data.tenNhanVien || data.maNhanVien),
+                1
+                /* TEXT */
+              )
+            ]),
+            _createElementVNode(
+              "p",
+              null,
+              "Toàn bộ " + _toDisplayString(data.soLuongHopDong) + " hợp đồng, bao gồm cả các hợp đồng ngoài bộ lọc.",
+              1
+              /* TEXT */
+            )
+          ]),
+          _createVNode($setup["AppButton"], {
+            label: "Thu gọn",
+            icon: "pi pi-chevron-up",
+            text: "",
+            size: "small",
+            onClick: ($event) => $setup.toggle(data.maNhanVien)
+          }, null, 8, ["onClick"])
+        ]),
+        data.coNhieuHopDongHieuLuc ? (_openBlock(), _createElementBlock("p", _hoisted_9, [
+          _cache[8] || (_cache[8] = _createElementVNode(
+            "i",
+            { class: "pi pi-exclamation-triangle" },
+            null,
+            -1
+            /* CACHED */
+          )),
+          _createTextVNode(
+            " Có " + _toDisplayString(data.soHopDongHieuLuc) + " hợp đồng cùng hiệu lực. Vui lòng kiểm tra lịch sử; hợp đồng bắt đầu gần nhất đang được hiển thị ở dòng nhân viên. ",
+            1
+            /* TEXT */
+          )
+        ])) : _createCommentVNode("v-if", true),
+        _createVNode($setup["ContractRowsTable"], {
+          items: $props.histories[data.maNhanVien]?.items || [],
+          total: $props.histories[data.maNhanVien]?.total || 0,
+          page: $props.histories[data.maNhanVien]?.page || 1,
+          "page-size": $props.histories[data.maNhanVien]?.pageSize || 10,
+          loading: $props.histories[data.maNhanVien]?.loading ?? true,
+          error: $props.histories[data.maNhanVien]?.error || "",
+          busy: $props.busy,
+          onPage: ($event) => $setup.emit("historyPage", data.maNhanVien, $event),
+          onView: _cache[1] || (_cache[1] = ($event) => $setup.emit("view", $event)),
+          onRetry: ($event) => $setup.emit("historyRetry", data.maNhanVien)
+        }, null, 8, ["items", "total", "page", "page-size", "loading", "error", "busy", "onPage", "onRetry"])
+      ], 8, _hoisted_8)
+    ]),
+    empty: _withCtx(() => [
+      !$props.loading ? (_openBlock(), _createBlock($setup["AppEmptyState"], {
+        key: 0,
+        onReset: _cache[2] || (_cache[2] = ($event) => $setup.emit("reset"))
+      })) : (_openBlock(), _createElementBlock("span", _hoisted_10, "Đang tải nhân viên..."))
+    ]),
+    default: _withCtx(() => [
+      _createVNode($setup["Column"], {
+        expander: "",
+        style: { "width": "40px" }
+      }),
+      _createVNode($setup["Column"], {
+        field: "maNhanVien",
+        header: "Mã nhân viên",
+        sortable: "",
+        style: { "min-width": "120px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          _createElementVNode("button", {
+            class: "employee-code",
+            type: "button",
+            "aria-expanded": !!$props.expanded[data.maNhanVien],
+            onClick: ($event) => $setup.toggle(data.maNhanVien)
+          }, _toDisplayString(data.maNhanVien), 9, _hoisted_1)
+        ]),
+        _: 1
+        /* STABLE */
+      }),
+      _createVNode($setup["Column"], {
+        field: "tenNhanVien",
+        header: "Họ tên",
+        sortable: "",
+        style: { "min-width": "190px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          _createElementVNode(
+            "div",
+            _hoisted_2,
+            _toDisplayString(data.tenNhanVien || data.maNhanVien),
+            1
+            /* TEXT */
+          ),
+          data.coNhieuHopDongHieuLuc ? (_openBlock(), _createElementBlock("span", _hoisted_3, [
+            _cache[6] || (_cache[6] = _createElementVNode(
+              "i",
+              { class: "pi pi-exclamation-triangle" },
+              null,
+              -1
+              /* CACHED */
+            )),
+            _createTextVNode(
+              " " + _toDisplayString(data.soHopDongHieuLuc) + " hợp đồng cùng hiệu lực",
+              1
+              /* TEXT */
+            )
+          ])) : _createCommentVNode("v-if", true)
+        ]),
+        _: 1
+        /* STABLE */
+      }),
+      _createVNode($setup["Column"], {
+        field: "tenBoPhan",
+        header: "Bộ phận",
+        sortable: "",
+        style: { "min-width": "140px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          _createTextVNode(
+            _toDisplayString(data.tenBoPhan || data.maBoPhan || "—"),
+            1
+            /* TEXT */
+          )
+        ]),
+        _: 1
+        /* STABLE */
+      }),
+      _createVNode($setup["Column"], {
+        field: "tenChucVu",
+        header: "Chức vụ",
+        sortable: "",
+        style: { "min-width": "140px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          _createTextVNode(
+            _toDisplayString(data.tenChucVu || data.maChucVu || "—"),
+            1
+            /* TEXT */
+          )
+        ]),
+        _: 1
+        /* STABLE */
+      }),
+      _createVNode($setup["Column"], {
+        field: "soLuongHopDong",
+        header: "Số HĐ",
+        sortable: "",
+        style: { "width": "90px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          _createElementVNode(
+            "span",
+            _hoisted_4,
+            _toDisplayString(data.soLuongHopDong),
+            1
+            /* TEXT */
+          )
+        ]),
+        _: 1
+        /* STABLE */
+      }),
+      _createVNode($setup["Column"], {
+        header: "Hợp đồng hiện tại",
+        style: { "min-width": "175px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          data.hopDongHienTaiId ? (_openBlock(), _createElementBlock("button", {
+            key: 0,
+            type: "button",
+            class: "current-contract",
+            disabled: $props.busy,
+            onClick: ($event) => $setup.emit("view", { id: data.hopDongHienTaiId, maNhanVien: data.maNhanVien })
+          }, _toDisplayString(data.soHopDongHienTai), 9, _hoisted_5)) : (_openBlock(), _createElementBlock("span", _hoisted_6, "Chưa có hợp đồng hiệu lực")),
+          data.tenLoaiHopDongHienTai ? (_openBlock(), _createElementBlock(
+            "small",
+            _hoisted_7,
+            _toDisplayString(data.tenLoaiHopDongHienTai),
+            1
+            /* TEXT */
+          )) : _createCommentVNode("v-if", true)
+        ]),
+        _: 1
+        /* STABLE */
+      }),
+      _createVNode($setup["Column"], {
+        field: "ngayBatDau",
+        header: "Bắt đầu",
+        sortable: "",
+        style: { "min-width": "115px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          _createTextVNode(
+            _toDisplayString($setup.contractDate(data.ngayBatDau || null)),
+            1
+            /* TEXT */
+          )
+        ]),
+        _: 1
+        /* STABLE */
+      }),
+      _createVNode($setup["Column"], {
+        field: "ngayKetThuc",
+        header: "Kết thúc",
+        sortable: "",
+        style: { "min-width": "125px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          _createTextVNode(
+            _toDisplayString(data.hopDongHienTaiId ? data.ngayKetThuc ? $setup.contractDate(data.ngayKetThuc) : "Không thời hạn" : "—"),
+            1
+            /* TEXT */
+          )
+        ]),
+        _: 1
+        /* STABLE */
+      }),
+      _createVNode($setup["Column"], {
+        header: "Trạng thái",
+        style: { "min-width": "150px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          data.coNhieuHopDongHieuLuc ? (_openBlock(), _createBlock($setup["AppStatusBadge"], {
+            key: 0,
+            label: "Cần kiểm tra",
+            severity: "warning"
+          })) : (_openBlock(), _createBlock($setup["ContractStatusBadge"], {
+            key: 1,
+            status: data.trangThaiHopDong
+          }, null, 8, ["status"]))
+        ]),
+        _: 1
+        /* STABLE */
+      }),
+      _createVNode($setup["Column"], {
+        header: "Thao tác",
+        frozen: "",
+        "align-frozen": "right",
+        style: { "min-width": "110px" }
+      }, {
+        body: _withCtx(({ data }) => [
+          _createVNode($setup["AppButton"], {
+            label: $props.expanded[data.maNhanVien] ? "Thu gọn" : "Lịch sử",
+            icon: $props.expanded[data.maNhanVien] ? "pi pi-chevron-up" : "pi pi-history",
+            size: "small",
+            text: "",
+            onClick: ($event) => $setup.toggle(data.maNhanVien)
+          }, null, 8, ["label", "icon", "onClick"])
+        ]),
+        _: 1
+        /* STABLE */
+      })
+    ]),
+    _: 1
+    /* STABLE */
+  }, 8, ["value", "expanded-rows", "rows", "total-records", "first", "loading"]));
+}
+import "/@fs/D:/Projects/Hospital/HrmsFontEnd/frontend/src/components/contracts/ContractEmployeeTable.vue?t=1795840202962&vue&type=style&index=0&scoped=026ead32&lang.css";
+_sfc_main.__hmrId = "026ead32";
+typeof __VUE_HMR_RUNTIME__ !== "undefined" && __VUE_HMR_RUNTIME__.createRecord(_sfc_main.__hmrId, _sfc_main);
+import.meta.hot.on("file-changed", ({ file }) => {
+  __VUE_HMR_RUNTIME__.CHANGED_FILE = file;
+});
+import.meta.hot.accept((mod) => {
+  if (!mod) return;
+  const { default: updated, _rerender_only } = mod;
+  if (_rerender_only) {
+    __VUE_HMR_RUNTIME__.rerender(updated.__hmrId, updated.render);
+  } else {
+    __VUE_HMR_RUNTIME__.reload(updated.__hmrId, updated);
+  }
+});
+import _export_sfc from "/@id/__x00__plugin-vue:export-helper";
+export default /* @__PURE__ */ _export_sfc(_sfc_main, [["render", _sfc_render], ["__scopeId", "data-v-026ead32"], ["__file", "D:/Projects/Hospital/HrmsFontEnd/frontend/src/components/contracts/ContractEmployeeTable.vue"]]);
+
+//# sourceMappingURL=data:application/json;base64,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WUFDL0IsTUFBSztBQUFBLFlBQ0w7QUFBQSxZQUNDLFNBQUssWUFBRSxjQUFPLEtBQUssVUFBVTtBQUFBIiwibmFtZXMiOltdLCJpZ25vcmVMaXN0IjpbXSwic291cmNlcyI6WyJDb250cmFjdEVtcGxveWVlVGFibGUudnVlIl0sInNvdXJjZXNDb250ZW50IjpbIjxzY3JpcHQgc2V0dXAgbGFuZz1cInRzXCI+XG5pbXBvcnQgRGF0YVRhYmxlLCB7IHR5cGUgRGF0YVRhYmxlRXhwYW5kZWRSb3dzIH0gZnJvbSAncHJpbWV2dWUvZGF0YXRhYmxlJztcbmltcG9ydCBDb2x1bW4gZnJvbSAncHJpbWV2dWUvY29sdW1uJztcbmltcG9ydCBBcHBCdXR0b24gZnJvbSAnQC9jb21wb25lbnRzL2NvbW1vbi9BcHBCdXR0b24udnVlJztcbmltcG9ydCBBcHBFbXB0eVN0YXRlIGZyb20gJ0AvY29tcG9uZW50cy9jb21tb24vQXBwRW1wdHlTdGF0ZS52dWUnO1xuaW1wb3J0IEFwcEVycm9yU3RhdGUgZnJvbSAnQC9jb21wb25lbnRzL2NvbW1vbi9BcHBFcnJvclN0YXRlLnZ1ZSc7XG5pbXBvcnQgQXBwU3RhdHVzQmFkZ2UgZnJvbSAnQC9jb21wb25lbnRzL2NvbW1vbi9BcHBTdGF0dXNCYWRnZS52dWUnO1xuaW1wb3J0IENvbnRyYWN0U3RhdHVzQmFkZ2UgZnJvbSAnLi9Db250cmFjdFN0YXR1c0JhZGdlLnZ1ZSc7XG5pbXBvcnQgQ29udHJhY3RSb3dzVGFibGUgZnJvbSAnLi9Db250cmFjdFJvd3NUYWJsZS52dWUnO1xuaW1wb3J0IHsgY29udHJhY3REYXRlIH0gZnJvbSAnQC91dGlscy9jb250cmFjdCc7XG5pbXBvcnQgdHlwZSB7IENvbnRyYWN0RW1wbG95ZWVSb3csIENvbnRyYWN0RHRvIH0gZnJvbSAnQC90eXBlcy9jb250cmFjdC1hcGknO1xuaW1wb3J0IHR5cGUgeyBDb250cmFjdEhpc3RvcnlTdGF0ZSB9IGZyb20gJ0AvY29tcG9zYWJsZXMvdXNlQ29udHJhY3RXb3Jrc3BhY2UnO1xuY29uc3QgcHJvcHMgPSBkZWZpbmVQcm9wczx7XG4gIGl0ZW1zOiBDb250cmFjdEVtcGxveWVlUm93W107XG4gIHRvdGFsOiBudW1iZXI7XG4gIHBhZ2U6IG51bWJlcjtcbiAgcGFnZVNpemU6IG51bWJlcjtcbiAgbG9hZGluZzogYm9vbGVhbjtcbiAgZXJyb3I6IHN0cmluZztcbiAgZXhwYW5kZWQ6IFJlY29yZDxzdHJpbmcsIGJvb2xlYW4+O1xuICBoaXN0b3JpZXM6IFJlY29yZDxzdHJpbmcsIENvbnRyYWN0SGlzdG9yeVN0YXRlPjtcbiAgYnVzeTogYm9vbGVhbjtcbn0+KCk7XG5jb25zdCBlbWl0ID0gZGVmaW5lRW1pdHM8e1xuICAndXBkYXRlOmV4cGFuZGVkJzogW3ZhbHVlOiBSZWNvcmQ8c3RyaW5nLCBib29sZWFuPl07XG4gIGV4cGFuZDogW2NvZGU6IHN0cmluZ107XG4gIGhpc3RvcnlQYWdlOiBbY29kZTogc3RyaW5nLCBldmVudDogeyBwYWdlOiBudW1iZXI7IHJvd3M6IG51bWJlciB9XTtcbiAgaGlzdG9yeVJldHJ5OiBbY29kZTogc3RyaW5nXTtcbiAgcGFnZTogW2V2ZW50OiB7IHBhZ2U6IG51bWJlcjsgcm93czogbnVtYmVyIH1dO1xuICBzb3J0OiBbZXZlbnQ6IHsgc29ydEZpZWxkPzogc3RyaW5nOyBzb3J0T3JkZXI/OiBudW1iZXIgfV07XG4gIHZpZXc6IFtyZWNvcmQ6IFBpY2s8Q29udHJhY3REdG8sICdpZCcgfCAnbWFOaGFuVmllbic+XTtcbiAgcmV0cnk6IFtdO1xuICByZXNldDogW107XG59PigpO1xuZnVuY3Rpb24gdXBkYXRlRXhwYW5kZWQodmFsdWU6IERhdGFUYWJsZUV4cGFuZGVkUm93cyB8IENvbnRyYWN0RW1wbG95ZWVSb3dbXSkge1xuICBlbWl0KFxuICAgICd1cGRhdGU6ZXhwYW5kZWQnLFxuICAgIEFycmF5LmlzQXJyYXkodmFsdWUpID8gT2JqZWN0LmZyb21FbnRyaWVzKHZhbHVlLm1hcCgocm93KSA9PiBbcm93Lm1hTmhhblZpZW4sIHRydWVdKSkgOiB2YWx1ZSxcbiAgKTtcbn1cbmZ1bmN0aW9uIHRvZ2dsZShjb2RlOiBzdHJpbmcpIHtcbiAgY29uc3QgbmV4dCA9IHsgLi4ucHJvcHMuZXhwYW5kZWQgfTtcbiAgaWYgKG5leHRbY29kZV0pIGRlbGV0ZSBuZXh0W2NvZGVdO1xuICBlbHNlIHtcbiAgICBuZXh0W2NvZGVdID0gdHJ1ZTtcbiAgICBlbWl0KCdleHBhbmQnLCBjb2RlKTtcbiAgfVxuICBlbWl0KCd1cGRhdGU6ZXhwYW5kZWQnLCBuZXh0KTtcbn1cbjwvc2NyaXB0PlxuPHRlbXBsYXRlPlxuICA8QXBwRXJyb3JTdGF0ZSB2LWlmPVwiZXJyb3JcIiA6ZXJyb3I9XCJlcnJvclwiIEByZXRyeT1cImVtaXQoJ3JldHJ5JylcIiAvPlxuICA8RGF0YVRhYmxlXG4gICAgdi1lbHNlXG4gICAgOnZhbHVlPVwiaXRlbXNcIlxuICAgIGRhdGEta2V5PVwibWFOaGFuVmllblwiXG4gICAgOmV4cGFuZGVkLXJvd3M9XCJleHBhbmRlZFwiXG4gICAgbGF6eVxuICAgIHBhZ2luYXRvclxuICAgIDpyb3dzPVwicGFnZVNpemVcIlxuICAgIDp0b3RhbC1yZWNvcmRzPVwidG90YWxcIlxuICAgIDpmaXJzdD1cIihwYWdlIC0gMSkgKiBwYWdlU2l6ZVwiXG4gICAgOnJvd3MtcGVyLXBhZ2Utb3B0aW9ucz1cIlsxMCwgMjAsIDUwLCAxMDBdXCJcbiAgICA6bG9hZGluZz1cImxvYWRpbmdcIlxuICAgIHNjcm9sbGFibGVcbiAgICBzY3JvbGwtaGVpZ2h0PVwiNTYwcHhcIlxuICAgIHJlbW92YWJsZS1zb3J0XG4gICAgY2xhc3M9XCJlbXBsb3llZS1jb250cmFjdC10YWJsZVwiXG4gICAgQHVwZGF0ZTpleHBhbmRlZC1yb3dzPVwidXBkYXRlRXhwYW5kZWRcIlxuICAgIEByb3ctZXhwYW5kPVwiZW1pdCgnZXhwYW5kJywgJGV2ZW50LmRhdGEubWFOaGFuVmllbilcIlxuICAgIEBwYWdlPVwiZW1pdCgncGFnZScsICRldmVudClcIlxuICAgIEBzb3J0PVwiXG4gICAgICBlbWl0KCdzb3J0Jywge1xuICAgICAgICBzb3J0RmllbGQ6IHR5cGVvZiAkZXZlbnQuc29ydEZpZWxkID09PSAnc3RyaW5nJyA/ICRldmVudC5zb3J0RmllbGQgOiB1bmRlZmluZWQsXG4gICAgICAgIHNvcnRPcmRlcjogJGV2ZW50LnNvcnRPcmRlciA/PyAwLFxuICAgICAgfSlcbiAgICBcIlxuICA+XG4gICAgPENvbHVtbiBleHBhbmRlciBzdHlsZT1cIndpZHRoOiA0MHB4XCIgLz5cbiAgICA8Q29sdW1uIGZpZWxkPVwibWFOaGFuVmllblwiIGhlYWRlcj1cIk3DoyBuaMOibiB2acOqblwiIHNvcnRhYmxlIHN0eWxlPVwibWluLXdpZHRoOiAxMjBweFwiXG4gICAgICA+PHRlbXBsYXRlICNib2R5PVwieyBkYXRhIH1cIlxuICAgICAgICA+PGJ1dHRvblxuICAgICAgICAgIGNsYXNzPVwiZW1wbG95ZWUtY29kZVwiXG4gICAgICAgICAgdHlwZT1cImJ1dHRvblwiXG4gICAgICAgICAgOmFyaWEtZXhwYW5kZWQ9XCIhIWV4cGFuZGVkW2RhdGEubWFOaGFuVmllbl1cIlxuICAgICAgICAgIEBjbGljaz1cInRvZ2dsZShkYXRhLm1hTmhhblZpZW4pXCJcbiAgICAgICAgPlxuICAgICAgICAgIHt7IGRhdGEubWFOaGFuVmllbiB9fVxuICAgICAgICA8L2J1dHRvbj48L3RlbXBsYXRlXG4gICAgICA+PC9Db2x1bW5cbiAgICA+XG4gICAgPENvbHVtbiBmaWVsZD1cInRlbk5oYW5WaWVuXCIgaGVhZGVyPVwiSOG7jSB0w6puXCIgc29ydGFibGUgc3R5bGU9XCJtaW4td2lkdGg6IDE5MHB4XCJcbiAgICAgID48dGVtcGxhdGUgI2JvZHk9XCJ7IGRhdGEgfVwiXG4gICAgICAgID48ZGl2IGNsYXNzPVwiZW1wbG95ZWUtbmFtZVwiPnt7IGRhdGEudGVuTmhhblZpZW4gfHwgZGF0YS5tYU5oYW5WaWVuIH19PC9kaXY+XG4gICAgICAgIDxzcGFuIHYtaWY9XCJkYXRhLmNvTmhpZXVIb3BEb25nSGlldUx1Y1wiIGNsYXNzPVwib3ZlcmxhcC13YXJuaW5nXCIgcm9sZT1cInN0YXR1c1wiXG4gICAgICAgICAgPjxpIGNsYXNzPVwicGkgcGktZXhjbGFtYXRpb24tdHJpYW5nbGVcIiAvPiB7eyBkYXRhLnNvSG9wRG9uZ0hpZXVMdWMgfX0gaOG7o3AgxJHhu5NuZyBjw7luZyBoaeG7h3VcbiAgICAgICAgICBs4buxYzwvc3BhblxuICAgICAgICA+PC90ZW1wbGF0ZVxuICAgICAgPjwvQ29sdW1uXG4gICAgPlxuICAgIDxDb2x1bW4gZmllbGQ9XCJ0ZW5Cb1BoYW5cIiBoZWFkZXI9XCJC4buZIHBo4bqtblwiIHNvcnRhYmxlIHN0eWxlPVwibWluLXdpZHRoOiAxNDBweFwiXG4gICAgICA+PHRlbXBsYXRlICNib2R5PVwieyBkYXRhIH1cIj57eyBkYXRhLnRlbkJvUGhhbiB8fCBkYXRhLm1hQm9QaGFuIHx8ICfigJQnIH19PC90ZW1wbGF0ZT48L0NvbHVtblxuICAgID5cbiAgICA8Q29sdW1uIGZpZWxkPVwidGVuQ2h1Y1Z1XCIgaGVhZGVyPVwiQ2jhu6ljIHbhu6VcIiBzb3J0YWJsZSBzdHlsZT1cIm1pbi13aWR0aDogMTQwcHhcIlxuICAgICAgPjx0ZW1wbGF0ZSAjYm9keT1cInsgZGF0YSB9XCI+e3sgZGF0YS50ZW5DaHVjVnUgfHwgZGF0YS5tYUNodWNWdSB8fCAn4oCUJyB9fTwvdGVtcGxhdGU+PC9Db2x1bW5cbiAgICA+XG4gICAgPENvbHVtbiBmaWVsZD1cInNvTHVvbmdIb3BEb25nXCIgaGVhZGVyPVwiU+G7kSBIxJBcIiBzb3J0YWJsZSBzdHlsZT1cIndpZHRoOiA5MHB4XCJcbiAgICAgID48dGVtcGxhdGUgI2JvZHk9XCJ7IGRhdGEgfVwiXG4gICAgICAgID48c3BhbiBjbGFzcz1cImNvbnRyYWN0LWNvdW50XCI+e3sgZGF0YS5zb0x1b25nSG9wRG9uZyB9fTwvc3Bhbj48L3RlbXBsYXRlXG4gICAgICA+PC9Db2x1bW5cbiAgICA+XG4gICAgPENvbHVtbiBoZWFkZXI9XCJI4bujcCDEkeG7k25nIGhp4buHbiB04bqhaVwiIHN0eWxlPVwibWluLXdpZHRoOiAxNzVweFwiXG4gICAgICA+PHRlbXBsYXRlICNib2R5PVwieyBkYXRhIH1cIlxuICAgICAgICA+PGJ1dHRvblxuICAgICAgICAgIHYtaWY9XCJkYXRhLmhvcERvbmdIaWVuVGFpSWRcIlxuICAgICAgICAgIHR5cGU9XCJidXR0b25cIlxuICAgICAgICAgIGNsYXNzPVwiY3VycmVudC1jb250cmFjdFwiXG4gICAgICAgICAgOmRpc2FibGVkPVwiYnVzeVwiXG4gICAgICAgICAgQGNsaWNrPVwiZW1pdCgndmlldycsIHsgaWQ6IGRhdGEuaG9wRG9uZ0hpZW5UYWlJZCwgbWFOaGFuVmllbjogZGF0YS5tYU5oYW5WaWVuIH0pXCJcbiAgICAgICAgPlxuICAgICAgICAgIHt7IGRhdGEuc29Ib3BEb25nSGllblRhaSB9fTwvYnV0dG9uXG4gICAgICAgID48c3BhbiB2LWVsc2UgY2xhc3M9XCJtdXRlZFwiPkNoxrBhIGPDsyBo4bujcCDEkeG7k25nIGhp4buHdSBs4buxYzwvc3BhblxuICAgICAgICA+PHNtYWxsIHYtaWY9XCJkYXRhLnRlbkxvYWlIb3BEb25nSGllblRhaVwiIGNsYXNzPVwiY29udHJhY3Qta2luZFwiPnt7XG4gICAgICAgICAgZGF0YS50ZW5Mb2FpSG9wRG9uZ0hpZW5UYWlcbiAgICAgICAgfX08L3NtYWxsPjwvdGVtcGxhdGVcbiAgICAgID48L0NvbHVtblxuICAgID5cbiAgICA8Q29sdW1uIGZpZWxkPVwibmdheUJhdERhdVwiIGhlYWRlcj1cIkLhuq90IMSR4bqndVwiIHNvcnRhYmxlIHN0eWxlPVwibWluLXdpZHRoOiAxMTVweFwiXG4gICAgICA+PHRlbXBsYXRlICNib2R5PVwieyBkYXRhIH1cIj57eyBjb250cmFjdERhdGUoZGF0YS5uZ2F5QmF0RGF1IHx8IG51bGwpIH19PC90ZW1wbGF0ZT48L0NvbHVtblxuICAgID5cbiAgICA8Q29sdW1uIGZpZWxkPVwibmdheUtldFRodWNcIiBoZWFkZXI9XCJL4bq/dCB0aMO6Y1wiIHNvcnRhYmxlIHN0eWxlPVwibWluLXdpZHRoOiAxMjVweFwiXG4gICAgICA+PHRlbXBsYXRlICNib2R5PVwieyBkYXRhIH1cIj57e1xuICAgICAgICBkYXRhLmhvcERvbmdIaWVuVGFpSWRcbiAgICAgICAgICA/IGRhdGEubmdheUtldFRodWNcbiAgICAgICAgICAgID8gY29udHJhY3REYXRlKGRhdGEubmdheUtldFRodWMpXG4gICAgICAgICAgICA6ICdLaMO0bmcgdGjhu51pIGjhuqFuJ1xuICAgICAgICAgIDogJ+KAlCdcbiAgICAgIH19PC90ZW1wbGF0ZT48L0NvbHVtblxuICAgID5cbiAgICA8Q29sdW1uIGhlYWRlcj1cIlRy4bqhbmcgdGjDoWlcIiBzdHlsZT1cIm1pbi13aWR0aDogMTUwcHhcIlxuICAgICAgPjx0ZW1wbGF0ZSAjYm9keT1cInsgZGF0YSB9XCJcbiAgICAgICAgPjxBcHBTdGF0dXNCYWRnZVxuICAgICAgICAgIHYtaWY9XCJkYXRhLmNvTmhpZXVIb3BEb25nSGlldUx1Y1wiXG4gICAgICAgICAgbGFiZWw9XCJD4bqnbiBraeG7g20gdHJhXCJcbiAgICAgICAgICBzZXZlcml0eT1cIndhcm5pbmdcIiAvPjxDb250cmFjdFN0YXR1c0JhZGdlXG4gICAgICAgICAgdi1lbHNlXG4gICAgICAgICAgOnN0YXR1cz1cImRhdGEudHJhbmdUaGFpSG9wRG9uZ1wiIC8+PC90ZW1wbGF0ZVxuICAgID48L0NvbHVtbj5cbiAgICA8Q29sdW1uIGhlYWRlcj1cIlRoYW8gdMOhY1wiIGZyb3plbiBhbGlnbi1mcm96ZW49XCJyaWdodFwiIHN0eWxlPVwibWluLXdpZHRoOiAxMTBweFwiXG4gICAgICA+PHRlbXBsYXRlICNib2R5PVwieyBkYXRhIH1cIlxuICAgICAgICA+PEFwcEJ1dHRvblxuICAgICAgICAgIDpsYWJlbD1cImV4cGFuZGVkW2RhdGEubWFOaGFuVmllbl0gPyAnVGh1IGfhu41uJyA6ICdM4buLY2ggc+G7rSdcIlxuICAgICAgICAgIDppY29uPVwiZXhwYW5kZWRbZGF0YS5tYU5oYW5WaWVuXSA/ICdwaSBwaS1jaGV2cm9uLXVwJyA6ICdwaSBwaS1oaXN0b3J5J1wiXG4gICAgICAgICAgc2l6ZT1cInNtYWxsXCJcbiAgICAgICAgICB0ZXh0XG4gICAgICAgICAgQGNsaWNrPVwidG9nZ2xlKGRhdGEubWFOaGFuVmllbilcIiAvPjwvdGVtcGxhdGVcbiAgICA+PC9Db2x1bW4+XG4gICAgPHRlbXBsYXRlICNleHBhbnNpb249XCJ7IGRhdGEgfVwiPlxuICAgICAgPHNlY3Rpb24gY2xhc3M9XCJoaXN0b3J5LXBhbmVsXCIgOmFyaWEtbGFiZWw9XCInTOG7i2NoIHPhu60gaOG7o3AgxJHhu5NuZyBj4bunYSAnICsgZGF0YS50ZW5OaGFuVmllblwiPlxuICAgICAgICA8aGVhZGVyPlxuICAgICAgICAgIDxkaXY+XG4gICAgICAgICAgICA8aDM+XG4gICAgICAgICAgICAgIEzhu4tjaCBz4butIGjhu6NwIMSR4buTbmcgPHNwYW4+wrcge3sgZGF0YS50ZW5OaGFuVmllbiB8fCBkYXRhLm1hTmhhblZpZW4gfX08L3NwYW4+XG4gICAgICAgICAgICA8L2gzPlxuICAgICAgICAgICAgPHA+VG/DoG4gYuG7mSB7eyBkYXRhLnNvTHVvbmdIb3BEb25nIH19IGjhu6NwIMSR4buTbmcsIGJhbyBn4buTbSBj4bqjIGPDoWMgaOG7o3AgxJHhu5NuZyBuZ2/DoGkgYuG7mSBs4buNYy48L3A+XG4gICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgPEFwcEJ1dHRvblxuICAgICAgICAgICAgbGFiZWw9XCJUaHUgZ+G7jW5cIlxuICAgICAgICAgICAgaWNvbj1cInBpIHBpLWNoZXZyb24tdXBcIlxuICAgICAgICAgICAgdGV4dFxuICAgICAgICAgICAgc2l6ZT1cInNtYWxsXCJcbiAgICAgICAgICAgIEBjbGljaz1cInRvZ2dsZShkYXRhLm1hTmhhblZpZW4pXCJcbiAgICAgICAgICAvPlxuICAgICAgICA8L2hlYWRlcj5cbiAgICAgICAgPHAgdi1pZj1cImRhdGEuY29OaGlldUhvcERvbmdIaWV1THVjXCIgY2xhc3M9XCJvdmVybGFwLW5vdGljZVwiIHJvbGU9XCJhbGVydFwiPlxuICAgICAgICAgIDxpIGNsYXNzPVwicGkgcGktZXhjbGFtYXRpb24tdHJpYW5nbGVcIiAvPiBDw7Mge3sgZGF0YS5zb0hvcERvbmdIaWV1THVjIH19IGjhu6NwIMSR4buTbmcgY8O5bmcgaGnhu4d1XG4gICAgICAgICAgbOG7sWMuIFZ1aSBsw7JuZyBraeG7g20gdHJhIGzhu4tjaCBz4butOyBo4bujcCDEkeG7k25nIGLhuq90IMSR4bqndSBn4bqnbiBuaOG6pXQgxJFhbmcgxJHGsOG7o2MgaGnhu4NuIHRo4buLIOG7nyBkw7JuZyBuaMOiblxuICAgICAgICAgIHZpw6puLlxuICAgICAgICA8L3A+XG4gICAgICAgIDxDb250cmFjdFJvd3NUYWJsZVxuICAgICAgICAgIDppdGVtcz1cImhpc3Rvcmllc1tkYXRhLm1hTmhhblZpZW5dPy5pdGVtcyB8fCBbXVwiXG4gICAgICAgICAgOnRvdGFsPVwiaGlzdG9yaWVzW2RhdGEubWFOaGFuVmllbl0/LnRvdGFsIHx8IDBcIlxuICAgICAgICAgIDpwYWdlPVwiaGlzdG9yaWVzW2RhdGEubWFOaGFuVmllbl0/LnBhZ2UgfHwgMVwiXG4gICAgICAgICAgOnBhZ2Utc2l6ZT1cImhpc3Rvcmllc1tkYXRhLm1hTmhhblZpZW5dPy5wYWdlU2l6ZSB8fCAxMFwiXG4gICAgICAgICAgOmxvYWRpbmc9XCJoaXN0b3JpZXNbZGF0YS5tYU5oYW5WaWVuXT8ubG9hZGluZyA/PyB0cnVlXCJcbiAgICAgICAgICA6ZXJyb3I9XCJoaXN0b3JpZXNbZGF0YS5tYU5oYW5WaWVuXT8uZXJyb3IgfHwgJydcIlxuICAgICAgICAgIDpidXN5PVwiYnVzeVwiXG4gICAgICAgICAgQHBhZ2U9XCJlbWl0KCdoaXN0b3J5UGFnZScsIGRhdGEubWFOaGFuVmllbiwgJGV2ZW50KVwiXG4gICAgICAgICAgQHZpZXc9XCJlbWl0KCd2aWV3JywgJGV2ZW50KVwiXG4gICAgICAgICAgQHJldHJ5PVwiZW1pdCgnaGlzdG9yeVJldHJ5JywgZGF0YS5tYU5oYW5WaWVuKVwiXG4gICAgICAgIC8+XG4gICAgICA8L3NlY3Rpb24+XG4gICAgPC90ZW1wbGF0ZT5cbiAgICA8dGVtcGxhdGUgI2VtcHR5XG4gICAgICA+PEFwcEVtcHR5U3RhdGUgdi1pZj1cIiFsb2FkaW5nXCIgQHJlc2V0PVwiZW1pdCgncmVzZXQnKVwiIC8+PHNwYW4gdi1lbHNlXG4gICAgICAgID7EkGFuZyB04bqjaSBuaMOibiB2acOqbi4uLjwvc3BhblxuICAgICAgPjwvdGVtcGxhdGVcbiAgICA+XG4gIDwvRGF0YVRhYmxlPlxuPC90ZW1wbGF0ZT5cbjxzdHlsZSBzY29wZWQ+XG4uZW1wbG95ZWUtY29udHJhY3QtdGFibGUge1xuICBmb250LXNpemU6IDEycHg7XG59XG4uZW1wbG95ZWUtY29udHJhY3QtdGFibGUgOmRlZXAodGgpIHtcbiAgZm9udC1zaXplOiAxMXB4O1xuICB3aGl0ZS1zcGFjZTogbm93cmFwO1xuICBiYWNrZ3JvdW5kOiB2YXIoLS1wLXN1cmZhY2UtNTApO1xuICBwYWRkaW5nOiAxMnB4O1xufVxuLmVtcGxveWVlLWNvbnRyYWN0LXRhYmxlIDpkZWVwKHRkKSB7XG4gIGZvbnQtc2l6ZTogMTNweDtcbiAgcGFkZGluZzogMTJweDtcbiAgdmVydGljYWwtYWxpZ246IG1pZGRsZTtcbn1cbi5lbXBsb3llZS1jb250cmFjdC10YWJsZSA6ZGVlcCgucC1kYXRhdGFibGUtcm93LWV4cGFuc2lvbiA+IHRkKSB7XG4gIHBhZGRpbmc6IDA7XG4gIGJhY2tncm91bmQ6IHZhcigtLXAtc3VyZmFjZS01MCk7XG59XG4uZW1wbG95ZWUtY29kZSxcbi5jdXJyZW50LWNvbnRyYWN0IHtcbiAgYm9yZGVyOiAwO1xuICBiYWNrZ3JvdW5kOiBub25lO1xuICBwYWRkaW5nOiAwO1xuICBjb2xvcjogdmFyKC0tcC1wcmltYXJ5LTYwMCk7XG4gIGZvbnQ6IGluaGVyaXQ7XG4gIGZvbnQtd2VpZ2h0OiA2MDA7XG4gIGN1cnNvcjogcG9pbnRlcjtcbiAgd2hpdGUtc3BhY2U6IG5vd3JhcDtcbn1cbi5lbXBsb3llZS1jb2RlIHtcbiAgZm9udC1mYW1pbHk6IHVpLW1vbm9zcGFjZSwgbW9ub3NwYWNlO1xufVxuLmVtcGxveWVlLW5hbWUge1xuICBmb250LXdlaWdodDogNjAwO1xuICBjb2xvcjogdmFyKC0tcC1zdXJmYWNlLTgwMCk7XG59XG4uY29udHJhY3QtY291bnQge1xuICBkaXNwbGF5OiBpbmxpbmUtZ3JpZDtcbiAgcGxhY2UtaXRlbXM6IGNlbnRlcjtcbiAgbWluLXdpZHRoOiAzMHB4O1xuICBwYWRkaW5nOiAzcHggOHB4O1xuICBib3JkZXItcmFkaXVzOiA2cHg7XG4gIGJhY2tncm91bmQ6IHZhcigtLXAtcHJpbWFyeS01MCk7XG4gIGNvbG9yOiB2YXIoLS1wLXByaW1hcnktNzAwKTtcbiAgZm9udC13ZWlnaHQ6IDYwMDtcbn1cbi5jb250cmFjdC1raW5kIHtcbiAgZGlzcGxheTogYmxvY2s7XG4gIGZvbnQtc2l6ZTogMTFweDtcbiAgY29sb3I6IHZhcigtLXAtc3VyZmFjZS01MDApO1xuICBtYXJnaW4tdG9wOiA0cHg7XG59XG4ubXV0ZWQge1xuICBjb2xvcjogdmFyKC0tcC1zdXJmYWNlLTQwMCk7XG4gIGZvbnQtc2l6ZTogMTFweDtcbn1cbi5vdmVybGFwLXdhcm5pbmcge1xuICBkaXNwbGF5OiBibG9jaztcbiAgY29sb3I6IHZhcigtLXAtb3JhbmdlLTcwMCk7XG4gIGZvbnQtc2l6ZTogMTFweDtcbiAgbWFyZ2luLXRvcDogNnB4O1xufVxuLm92ZXJsYXAtd2FybmluZyBpIHtcbiAgZm9udC1zaXplOiAxMHB4O1xufVxuLmhpc3RvcnktcGFuZWwge1xuICBwYWRkaW5nOiAxOHB4IDIwcHggMjBweCAzNHB4O1xuICBib3JkZXItbGVmdDogM3B4IHNvbGlkIHZhcigtLXAtcHJpbWFyeS0zMDApO1xufVxuLmhpc3RvcnktcGFuZWwgPiBoZWFkZXIge1xuICBkaXNwbGF5OiBmbGV4O1xuICBqdXN0aWZ5LWNvbnRlbnQ6IHNwYWNlLWJldHdlZW47XG4gIGFsaWduLWl0ZW1zOiBjZW50ZXI7XG4gIGdhcDogMTJweDtcbiAgbWFyZ2luLWJvdHRvbTogMTJweDtcbn1cbi5oaXN0b3J5LXBhbmVsIGgzIHtcbiAgbWFyZ2luOiAwO1xuICBmb250LXNpemU6IDEzcHg7XG59XG4uaGlzdG9yeS1wYW5lbCBoMyBzcGFuIHtcbiAgZm9udC13ZWlnaHQ6IDQwMDtcbiAgY29sb3I6IHZhcigtLXAtc3VyZmFjZS01MDApO1xufVxuLmhpc3RvcnktcGFuZWwgcCB7XG4gIGZvbnQtc2l6ZTogMTJweDtcbiAgY29sb3I6IHZhcigtLXAtc3VyZmFjZS01MDApO1xuICBtYXJnaW46IDVweCAwIDA7XG59XG4uaGlzdG9yeS1wYW5lbCAub3ZlcmxhcC1ub3RpY2Uge1xuICBwYWRkaW5nOiAxMHB4IDEycHg7XG4gIGJhY2tncm91bmQ6IHZhcigtLXAtb3JhbmdlLTUwKTtcbiAgY29sb3I6IHZhcigtLXAtb3JhbmdlLTgwMCk7XG4gIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLXAtb3JhbmdlLTIwMCk7XG4gIGJvcmRlci1yYWRpdXM6IDdweDtcbiAgbWFyZ2luLWJvdHRvbTogMTJweDtcbiAgbGluZS1oZWlnaHQ6IDEuNjtcbn1cbi5lbXBsb3llZS1jb250cmFjdC10YWJsZSA6ZGVlcCgucC1wYWdpbmF0b3IpIHtcbiAgYm9yZGVyLXRvcDogMXB4IHNvbGlkIHZhcigtLXAtc3VyZmFjZS0xMDApO1xufVxuPC9zdHlsZT5cbiJdLCJmaWxlIjoiRDovUHJvamVjdHMvSG9zcGl0YWwvSHJtc0ZvbnRFbmQvZnJvbnRlbmQvc3JjL2NvbXBvbmVudHMvY29udHJhY3RzL0NvbnRyYWN0RW1wbG95ZWVUYWJsZS52dWUifQ==

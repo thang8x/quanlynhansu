@@ -1,0 +1,193 @@
+# SDL trích từ schema Hot Chocolate cho module kiểm tra và chốt công.
+
+schema {
+  query: RootQueries
+  mutation: RootMutations
+}
+
+type RootQueries {
+  ketQuaKiemTraCong(kyChamCongId: Long!, input: DoiSoatPageInput): ActionResultsOfKiemTraCongResult! @authorize(roles: ["0", "3"]) @cost(weight: "10")
+  kiemTraChotCong(kyChamCongId: Long!): ActionResultsOfKiemTraChotCongDto! @authorize(roles: ["0", "3"]) @cost(weight: "10")
+}
+
+"The `Long` scalar type represents a signed 64-bit integer."
+scalar Long @specifiedBy(url: "https://scalars.graphql.org/chillicream/long.html")
+
+input DoiSoatPageInput {
+  pageIndex: Int! = 1
+  pageSize: Int! = 20
+}
+
+type ActionResultsOfKiemTraCongResult {
+  isResults: Boolean!
+  message: String!
+  data: KiemTraCongResult
+}
+
+type KiemTraCongResult {
+  tongHop: KiemTraCongTongHopDto
+  chiTiet: DoiSoatPageOfKiemTraCongChiTietDto!
+}
+
+type KiemTraCongTongHopDto {
+  kiemTraKyCongId: Long!
+  kyChamCongId: Long!
+  ngayKiemTra: Date
+  tongSoNhanVien: Int
+  tongSoCongHanhChinh: Int
+  tongSoCongXoayCa: Int
+  tongCongDat: Int
+  tongCongKhongDat: Int
+  soCongDat: Int
+  soCongKhongDat: Int
+  soCongCanBoSung: Int
+  soCongCanBoSungTangCa: Int
+  soCongCanLogPhep: Int
+  nguonKetQua: String!
+  ngayKiemTraGanNhat: LocalDateTime
+  chayKiemTraLanThu: Int
+  kiemTraLanThu: Int
+  ngayKiemTraMotNhat: LocalDateTime
+  sanSangChotCong: Boolean
+  ngayChotKyChamCong: Date
+  createdAt: LocalDateTime
+  createdBy: String
+  updatedAt: LocalDateTime
+  updatedBy: String
+}
+
+"The `Date` scalar type represents a date in UTC."
+scalar Date @specifiedBy(url: "https://scalars.graphql.org/chillicream/date.html")
+
+"The `LocalDateTime` scalar type represents a date and time without time zone information."
+scalar LocalDateTime @specifiedBy(url: "https://scalars.graphql.org/chillicream/local-date-time.html")
+
+type DoiSoatPageOfKiemTraCongChiTietDto {
+  pageIndex: Int!
+  pageSize: Int!
+  totalRecords: Long!
+  items: [KiemTraCongChiTietDto!]!
+  totalPages: Long!
+}
+
+type KiemTraCongChiTietDto {
+  kiemTraKyCongDetailId: Long!
+  kiemTraKyCongId: Long!
+  maNhanVien: String!
+  hoTen: String
+  ngaySinh: Date
+  gioiTinh: String
+  maBoPhan: String
+  tenBoPhan: String
+  maCa: String
+  congDat: Boolean!
+  maLoi: String
+  boSungCong: Boolean!
+  boSungNghiPhepRefId: Long
+  boSungTangCa: Boolean!
+  tangCaRefId: Long
+  soPhutTre: Int!
+  soPhutVeSom: Int!
+  coBiTruLuong: Boolean!
+  bangChamCongNgayId: Long
+  ngayChamCong: Date
+  boSungCa: Boolean!
+  maCanhBao: String
+  noiDungQuyTac: String
+  chanChotCong: Boolean
+  loaiHinhLamViec: String
+  ngayKiemTra: LocalDateTime
+}
+
+"The authorize directive."
+directive @authorize(
+  "The name of the authorization policy that determines access to the annotated resource."
+  policy: String
+  "Roles that are allowed to access the annotated resource."
+  roles: [String!]
+  "Defines when the authorize directive shall be applied. By default the authorize directive is applied before the resolver is executed."
+  apply: ApplyPolicy! = BEFORE_RESOLVER
+) repeatable on OBJECT | FIELD_DEFINITION
+
+"Defines when a policy shall be executed."
+enum ApplyPolicy {
+  "Before the resolver was executed."
+  BEFORE_RESOLVER
+  "After the resolver was executed."
+  AFTER_RESOLVER
+  "The policy is applied in the validation step before the execution."
+  VALIDATION
+}
+
+"The purpose of the `cost` directive is to define a `weight` for GraphQL types, fields, and arguments. Static analysis can use these weights when calculating the overall cost of a query or response."
+directive @cost(
+  "The `weight` argument defines what value to add to the overall cost for every appearance, or possible appearance, of a type, field, argument, etc."
+  weight: String!
+) on SCALAR | OBJECT | FIELD_DEFINITION | ARGUMENT_DEFINITION | ENUM | INPUT_FIELD_DEFINITION
+
+type ActionResultsOfKiemTraChotCongDto {
+  isResults: Boolean!
+  message: String!
+  data: KiemTraChotCongDto
+}
+
+type KiemTraChotCongDto {
+  kyChamCongId: Long!
+  trangThaiKy: String
+  sanSangChotCong: Boolean!
+  soPhanCaThieuCong: Int!
+  soDongBiChan: Int!
+  maLyDo: String
+  lyDo: String!
+  danhSachMaChan: String
+}
+
+type RootMutations {
+  kiemTraCongTheoKy(kyChamCongId: Long!, maTinhTrangNghiPhepDuyet: String! = "A", trangThaiKyBiChan: String, choPhepDuLieuCu: Boolean! = false): ActionResultsOfKiemTraCongRunResult! @authorize(roles: ["0", "3"]) @cost(weight: "10")
+  chotCong(id: Long!): ActionResultsOfKyChamCongDto! @authorize @cost(weight: "10")
+}
+
+type ActionResultsOfKiemTraCongRunResult {
+  isResults: Boolean!
+  message: String!
+  data: KiemTraCongRunResult
+}
+
+type KiemTraCongRunResult {
+  result: Int!
+  msg: String!
+}
+
+type ActionResultsOfKyChamCongDto {
+  isResults: Boolean!
+  message: String!
+  data: KyChamCongDto
+}
+
+type KyChamCongDto {
+  id: Long!
+  maKy: String!
+  nam: Short!
+  thang: UnsignedByte!
+  tuNgay: DateTime!
+  denNgay: DateTime!
+  trangThai: String!
+  ngayChot: DateTime
+  nguoiChot: String
+  ngayKhoa: DateTime
+  nguoiKhoa: String
+  ghiChu: String
+  createdAt: DateTime!
+  createdBy: String
+  updatedAt: DateTime
+  updatedBy: String
+}
+
+"The `Short` scalar type represents a signed 16-bit integer."
+scalar Short @specifiedBy(url: "https://scalars.graphql.org/chillicream/short.html")
+
+"The `UnsignedByte` scalar type represents an unsigned 8-bit integer."
+scalar UnsignedByte @specifiedBy(url: "https://scalars.graphql.org/chillicream/unsigned-byte.html")
+
+"The `DateTime` scalar type represents a date and time with time zone offset information."
+scalar DateTime @specifiedBy(url: "https://scalars.graphql.org/chillicream/date-time.html")

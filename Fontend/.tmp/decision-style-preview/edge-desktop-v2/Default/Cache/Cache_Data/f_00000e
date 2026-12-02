@@ -1,0 +1,331 @@
+export const brand = "Hotel human resources";
+export const dashboard = "Overview";
+export const workspace = "Workspace";
+export const people = "People";
+export const operations = "Operations";
+export const finance = "Finance";
+export const search = "Search code or employee…";
+export const all = "All";
+export const create = "Create new";
+export const refresh = "Refresh";
+export const more = "More";
+export const save = "Save changes";
+export const cancel = "Cancel";
+export const close = "Close";
+export const edit = "Edit";
+export const view = "View details";
+export const renew = "Renew";
+export const terminate = "Terminate";
+export const print = "Print";
+export const approve = "Approve";
+export const reject = "Reject";
+export const code = "Record code";
+export const employeeId = "Employee ID";
+export const name = "Name";
+export const department = "Department";
+export const workSchedule = "Work schedule type";
+export const administrativeSchedule = "Administrative";
+export const rotatingSchedule = "Shift-based";
+export const position = "Position";
+export const type = "Type";
+export const signingDate = "Signing date";
+export const startDate = "Start date";
+export const endDate = "End date";
+export const salary = "Basic salary";
+export const income = "Total income";
+export const status = "Status";
+export const actions = "Actions";
+export const phone = "Phone";
+export const email = "Email";
+export const hod = "Head of department";
+export const count = "Employee count";
+export const date = "Date";
+export const hours = "Hours";
+export const amount = "Amount";
+export const note = "Notes";
+export const shift = "Shift";
+export const days = "Days";
+export const period = "Period";
+export const rate = "Rate (%)";
+export const active = "Active";
+export const pending = "Pending";
+export const expired = "Expired";
+export const terminated = "Terminated";
+export const approved = "Approved";
+export const rejected = "Rejected";
+export const draft = "Draft";
+export const fixed = "Fixed term";
+export const permanent = "Permanent";
+export const probation = "Probation";
+export const total = "Total records";
+export const activeCount = "Active records";
+export const expiring30 = "Expiring in 30 days";
+export const expiring7 = "Expiring in 7 days";
+export const expiredCount = "Expired records";
+export const subtitle = "Manage your hotel’s people and daily HR operations.";
+export const empty = "No matching records";
+export const emptyHint = "Try changing your search or filters.";
+export const reset = "Reset filters";
+export const retry = "Try again";
+export const error = "Unable to complete request";
+export const confirm = "Confirm action";
+export const confirmMessage = "Are you sure you want to continue?";
+export const success = "Changes saved successfully";
+export const required = "This field is required";
+export const invalidDate = "End date must follow start date";
+export const nonNegative = "Value must be zero or greater";
+export const login = "Sign in";
+export const logout = "Sign out";
+export const welcome = "Welcome back";
+export const loginHint = "Choose a role to explore the prototype.";
+export const role = "Role";
+export const demo = "Prototype • Mock data";
+export const sessionWarning = "Your session will expire in 2 minutes.";
+export const sessionExpired = "Session expired. Please sign in again.";
+export const forbidden = "You do not have access to this area.";
+export const information = "Information";
+export const compensation = "Compensation";
+export const allowances = "Allowances";
+export const history = "Adjustment history";
+export const documents = "Documents";
+export const personal = "Personal information";
+export const employment = "Employment";
+export const upload = "Attach document";
+export const documentHint = "Files stay in this browser session (maximum 5 MB).";
+export const back = "Back to list";
+export const notifications = "Notifications";
+export const noNotifications = "No new notifications";
+export const columns = "Visible columns";
+export const expiration = "Expiration";
+export const allTime = "Any time";
+export const days7 = "Within 7 days";
+export const days30 = "Within 30 days";
+export const simulate = "Simulate API error";
+export const normal = "Normal operation";
+export const distribution = "Employees by department";
+export const recent = "Recent contracts";
+export const noHistory = "No changes yet";
+export const newContract = "New contract";
+export const download = "Download";
+export const fileTooLarge = "File exceeds 5 MB";
+export const modules = {"tuyen-dung":"Recruitment","contracts":"Employment contracts","employees":"Employees","departments":"Departments","positions":"Positions","contract-types":"Contract types","allowance-types":"Allowance types","attendance":"Attendance","schedules":"Schedules","leave":"Leave requests","overtime":"Overtime","night-shift":"Night shifts","payroll":"Payroll","insurance":"Insurance","pit":"Personal income tax","service-charge":"Service charge","reports":"Reports","statutory":"Social Insurance & Personal Income Tax","payroll-budget":"Payroll Budget","employee-decisions":"Employee Decisions"};
+export const errors = {"400":"Invalid request.","401":"Invalid session.","403":"You do not have permission for this action.","404":"Resource not found.","409":"Record code already exists.","422":"Please check the form fields.","429":"Too many requests. Please try later.","500":"Unexpected error. Please try again later.","503":"Service temporarily unavailable."};
+export const gender = "Giới tính";
+export const birthDate = "Ngày sinh";
+export const identityNumber = "Số CCCD / Hộ chiếu";
+export const address = "Địa chỉ thường trú";
+export const emergencyContact = "Liên hệ khẩn cấp";
+export const education = "Trình độ học vấn";
+export const bank = "Ngân hàng";
+export const bankAccount = "Số tài khoản";
+export const taxNumber = "Mã số thuế";
+export const insuranceNumber = "Số sổ BHXH";
+export const serviceCharge = "Service Charge";
+export const coefficient = "Điểm SC";
+export const overtimePay = "OT & Ca đêm";
+export const allowance = "Phụ cấp & Thưởng";
+export const gross = "Tổng Gross";
+export const insurance = "BHXH";
+export const tax = "Thuế TNCN";
+export const deductions = "Khấu trừ khác";
+export const attendanceDetailTitle = "Attendance details";
+export const checkIn = "Check-in";
+export const checkOut = "Check-out";
+export const lateMinutes = "Late (min)";
+export const terminatedCount = "Đã chấm dứt";
+export const employeeTotal = "Tổng nhân sự hiện diện";
+export const employeeActive = "Đang làm việc chính thức";
+export const employeeProbation = "Thử việc";
+export const employeeInactive = "Ngừng làm việc";
+export const employeeCreate = "Thêm nhân viên mới";
+export const locked = "Đã khóa";
+export const hotel = "Khách sạn / Cơ sở";
+export const subDepartment = "Bộ phận chuyên trách";
+export const grade = "Cấp bậc / Ngạch lương";
+export const manager = "Quản lý trực tiếp";
+export const shiftPattern = "Mô hình ca làm việc";
+export const probationSalary = "Lương thử việc";
+export const serviceChargeRate = "Hệ số Service Charge";
+export const healthInsuranceNumber = "Số thẻ BHYT";
+export const healthcareProvider = "Nơi đăng ký khám chữa bệnh";
+export const invalidEmail = "Invalid email address";
+export const COMMON_REQUIRED = "Please complete all required fields.";
+export const COMMON_INVALID_DATA = "Invalid data.";
+export const COMMON_UNAUTHORIZED = "You are not authenticated.";
+export const COMMON_FORBIDDEN = "You do not have permission to perform this action.";
+export const COMMON_NOT_FOUND = "Data was not found.";
+export const COMMON_INTERNAL_ERROR = "An internal error occurred.";
+export const COMMON_NETWORK_ERROR = "Unable to connect to the server.";
+export const COMMON_UNKNOWN_ERROR = "An unknown error occurred.";
+export const attendanceStatus = {"label":"Status","NORMAL":"Normal","IN_LATE":"Late arrival","OUT_EARLY":"Early departure","ABNORMAL":"Abnormal","ATTENDANCE_ABNORMAL":"Abnormal attendance","CHECK_YOUR_LOG_WORK":"Attendance records need review","LEAVE_NORMAL":"Leave","LEAVE_VACATION":"Public holiday","WORK_IN_VACATION":"Work on a public holiday","HALF_WORK":"Half working day","LEAVE_ABNORMAL":"Abnormal absence","UNKNOWN":"Unknown status","EMPTY":"Not specified"};
+export const statutory = {"title":"Social Insurance & Personal Income Tax","breadcrumb":"Social insurance and tax breadcrumb","eyebrow":"Statutory management","description":"A shared workspace for social insurance and personal income tax. Choose a business area to find the function you need.","workspace":"Insurance & Tax","tabsLabel":"Insurance and tax business areas","comingSoon":"Coming soon","preparing":"In preparation","open":"Open function","functionCount":"{count} functions","phaseTitle":"This workspace is being prepared","phaseDescription":"Functions are organized by business area. Items marked Coming soon will open when they are ready to use.","sections":{"insurance":{"title":"Social insurance","subtitle":"Social · Health · Unemployment","description":"Manage participation settings, insurance records and contribution obligations."},"pit":{"title":"Personal income tax","subtitle":"Registration · Withholding · Settlement","description":"Organize tax information, dependents, withholding periods and annual settlements."}},"cards":{"insuranceSettings":{"title":"Insurance settings","description":"Set participation details and parameters by effective period.","topics":["Participating organization","Contribution rates and parameters","Regional wages, caps, floors and contribution bases","Initial healthcare provider"]},"insuranceMovements":{"title":"Insurance changes","description":"Track participation changes and employee contribution details.","topics":["Filter changes by period and department","Create and edit insurance changes","Movement type catalog"]},"insuranceUnits":{"title":"Social insurance units","description":"Manage social insurance units and their reporting hierarchy.","topics":["Unit hierarchy","Directly subordinate units","Unit details and status"]},"insuranceSubmissions":{"title":"Records & declarations","description":"Manage employee social insurance records.","topics":["Record list and declaration preparation","Issue and close insurance books","Print TK1-TS declarations"]},"insuranceBenefits":{"title":"Insurance benefits","description":"Manage benefit claims and processing progress.","topics":["Sickness, maternity and recovery","Benefit applications","Processing and payment tracking"]},"insurancePayments":{"title":"Contributions & reconciliation","description":"Track insurance obligations and reconcile contribution figures.","topics":["Monthly contributions","Payment requests and bank orders","C12 import and reconciliation"]},"pitSettings":{"title":"Income tax settings","description":"Manage tax parameters and registration details by effective period.","topics":["Family deductions and tax brackets","Taxable and exempt income","Tax identification and registration"]},"pitDependents":{"title":"Dependents","description":"Organize dependent registration and deduction periods.","topics":["Dependent list and registration files","Approval tracking","Deduction periods"]},"pitWithholding":{"title":"Tax withholding","description":"Track taxable income and withholding obligations for each period.","topics":["Taxable income","Monthly and quarterly withholding","Payroll reconciliation"]},"pitSettlement":{"title":"Annual tax settlement","description":"Organize annual settlement records and certificates.","topics":["Authorization and annual settlement","Declarations and appendices","Electronic withholding certificates"]}}};
+export const scheduleManual = {"open":"Assign shifts manually","title":"Weekly shift assignment","intro":"Choose shifts for each employee across seven days. Employees may work at most six days; day seven is automatically set to DO000 (day off). Existing assignments are loaded for direct editing.","department":"Department","chooseDepartment":"Choose a department to load the schedule","previousWeek":"Previous week","nextWeek":"Next week","week":"Date within the week","search":"Find an employee","searchPlaceholder":"Employee code or name…","employees":"{count} employees","changes":"{count} changed cells","retry":"Retry","loading":"Loading employees, shifts and existing assignments…","gridLabel":"Weekly employee shift calendar","employee":"Employee","emptyCell":"— Choose a shift —","dayOff":"DO000 · Day off","nextDay":"(+1 day)","editTime":"Change start time","changed":"Changed","readonly":"Read only","existing":"Assigned","unassigned":"Unassigned","undo":"Undo","noEmployees":"No matching employees in this department.","note":"Only changed cells are saved. Employees may work at most six days per week; after six work days, an empty cell is automatically set to DO000 (day off). Past dates, leave, locked cells and multiple assignments are read only.","saveSummary":"{created} new · {updated} updated","close":"Close","review":"Review and save","flexTitle":"Flexible shift hours","start":"Start time","end":"End time","eightHours":"The end time is calculated as 8 hours after the start.","cancel":"Cancel","apply":"Apply","confirmTitle":"Confirm shift assignments","confirmBody":"You will save {count} changed assignments for this week.","back":"Back to editing","confirmSave":"Save assignments","discardTitle":"Unsaved changes","discardBody":"Unsaved changes will be discarded. Do you want to continue?","continueEditing":"Keep editing","discard":"Discard changes","saved":"Saved {total} assignments: {created} new, {updated} updated.","errors":{"batch":"Choose between 1 and 10,000 changed cells to save.","id":"Invalid assignment ID. Reload the schedule.","duplicate":"Duplicate employee and date. Review the assignments.","time":"Invalid shift hours. Check the shift configuration.","save":"Unable to save shift assignments.","past":"The assignment date is in the past. Reload the schedule.","maxDays":"An employee may be assigned to work at most six days per week.","dayOffUnavailable":"Unable to automatically add a DO000 day off. Check the shift catalog and remaining days."},"apiErrors":{"XEPCA_MANUAL_SCHEDULE_NOT_FOUND":"The assignment was removed or changed. Reload the schedule.","XEPCA_MANUAL_AMBIGUOUS_ID":"The assignment ID is ambiguous. Contact an administrator.","XEPCA_MANUAL_EMPLOYEE_MISMATCH":"The employee on this assignment has changed. Reload the schedule.","XEPCA_MANUAL_SCHEDULE_NOT_EDITABLE":"This assignment can no longer be edited. Reload the schedule.","XEPCA_MANUAL_INVALID_REFERENCE":"The employee, department, position or shift is no longer valid. Reload the schedule.","XEPCA_MANUAL_TIME_OVERLAP":"Shifts overlap. Check overnight shifts on adjacent days as well.","XEPCA_MANUAL_SAVE_FAILED":"Not all assignments could be saved. Review the schedule before retrying."}};
+export const emailSettings = {"breadcrumb":"Settings","settings":"System settings","homeDescription":"Manage system operations and notification settings.","system":"System","email":"Email","cardDescription":"Configure email delivery and manage notification templates.","open":"Open settings","emailTitle":"Email settings","emailDescription":"Manage email delivery configuration and email notification templates.","navigation":"Email settings","config":"Email configuration","configNavDescription":"Sender, server and delivery policies.","templates":"Notification templates","templatesNavDescription":"Template content and versions.","configDescription":"Set the sender address and how the system processes email.","configScope":"SMTP server details and credentials are managed by the server.","globalDisabled":"System-wide email delivery is currently disabled.","enabled":"Enabled","disabled":"Disabled","addConfig":"Add configuration","editConfig":"Edit email configuration","senderSection":"Sender details","server":"SMTP server","serverManaged":"Managed by server","serverFieldsNote":"The server, port, TLS and credentials are managed securely on the server.","delivery":"Delivery policy","enabledHint":"Allow the system to send email with this configuration.","recordInfo":"Record information","notExposed":"This information is not available from the API.","noConfig":"No email configuration","noConfigDescription":"Add a delivery configuration to start using email notifications.","unsavedConfig":"Configuration has unsaved changes","noChanges":"No unsaved changes","deleteUnavailable":"The API does not currently support deleting this item.","configCrudNote":"Configurations are loaded for the EMAIL channel; edits retrieve the latest row version.","loadingConfig":"Loading the latest configuration…","confirmDeleteConfig":"Are you sure you want to delete email configuration {email}?","configDeleted":"Email configuration deleted.","undo":"Undo","applyChanges":"Apply changes","configCreated":"Email configuration created.","configUpdated":"Email configuration updated.","batchValue":"Up to {count} emails per batch","retryValue":"Retry {count} times · {delay} ms delay","operations":{"insert":"Create","update":"Update"},"fields":{"channel":"Channel","provider":"Provider","senderEmail":"Sender email","senderName":"Sender name","smtpHost":"Host","smtpPort":"Port","useStartTls":"Use STARTTLS","secretReference":"Credentials","batchSize":"Emails per batch","maxRetry":"Maximum retries","delayBetweenMessagesMs":"Delay between messages (ms)","isEnabled":"Enable email delivery","displayName":"Display name","timestamps":"Created/updated","templateName":"Template name","subject":"Subject","version":"Version","templateCode":"Template code","html":"HTML content"},"validation":{"email":"Enter a valid email address (maximum 256 characters).","senderName":"Sender name must be at most 200 characters and cannot contain line breaks.","batchSize":"Emails per batch must be an integer from 1 to 1,000.","maxRetry":"Retries must be an integer from 0 to 20.","delayBetweenMessagesMs":"Delay must be an integer from 0 to 60,000 ms.","code":"Template code may contain letters, numbers, underscores or hyphens (up to 80 characters).","templateName":"Template name is required and must be at most 200 characters.","subject":"Subject is required, must be at most 300 characters and cannot contain line breaks.","html":"HTML content is required, cannot be empty and must be at most 100,000 characters."},"errors":{"INVALID_RESPONSE":"The server returned an invalid response.","VALIDATION_ERROR":"The submitted data is invalid. Check the fields and try again.","CONFLICT":"The configuration changed elsewhere. Reload it before saving.","FORBIDDEN":"You are not allowed to perform this action.","RATE_LIMIT":"Too many requests. Please try again later.","REQUEST_FAILED":"Unable to complete the email settings request."},"templatesDescription":"Manage email content and create new template versions.","addTemplate":"Add template","searchPage":"Search this page","pageCount":"{count} templates on this page","versionNotice":"Each save creates a new template version.","active":"Active","inactive":"Inactive","noMatches":"No matching templates","noTemplates":"No notification templates","templateEmptyDescription":"Try another search or create a notification template.","previousPage":"Previous page","nextPage":"Next page","page":"Page {page}","editTemplate":"Create a new template version","loadingTemplate":"Loading template…","formatNotice":"Some color or inline styling may be rejected by the server.","formatRejected":"The server rejected color or inline styling. Your content is preserved for editing.","editVersion":"Saving creates a new version from version {version}.","newVersion":"Saving creates the first version of this template.","templateSaved":"Saved template {code}, version {version}.","placeholderHint":"Keep the template variables supplied by the system unchanged.","editorMode":"Content editing mode","editor":{"visual":"Visual","source":"HTML source","preview":"Preview"},"toolbar":{"heading":"Heading style","normal":"Normal text","bold":"Bold","italic":"Italic","underline":"Underline","color":"Text color","background":"Background color","ordered":"Numbered list","bullet":"Bulleted list","align":"Text alignment","link":"Insert link","clean":"Clear formatting"},"discard":"You have unsaved changes. Do you want to discard them?"};
+export default {
+  brand,
+  dashboard,
+  workspace,
+  people,
+  operations,
+  finance,
+  search,
+  all,
+  create,
+  "export": "Export CSV",
+  refresh,
+  more,
+  save,
+  cancel,
+  close,
+  edit,
+  "delete": "Delete",
+  view,
+  renew,
+  terminate,
+  print,
+  approve,
+  reject,
+  code,
+  employeeId,
+  name,
+  department,
+  workSchedule,
+  administrativeSchedule,
+  rotatingSchedule,
+  position,
+  type,
+  signingDate,
+  startDate,
+  endDate,
+  salary,
+  income,
+  status,
+  actions,
+  phone,
+  email,
+  hod,
+  count,
+  date,
+  hours,
+  amount,
+  note,
+  shift,
+  days,
+  period,
+  rate,
+  active,
+  pending,
+  expired,
+  terminated,
+  approved,
+  rejected,
+  draft,
+  fixed,
+  permanent,
+  probation,
+  total,
+  activeCount,
+  expiring30,
+  expiring7,
+  expiredCount,
+  subtitle,
+  empty,
+  emptyHint,
+  reset,
+  retry,
+  error,
+  confirm,
+  confirmMessage,
+  success,
+  required,
+  invalidDate,
+  nonNegative,
+  login,
+  logout,
+  welcome,
+  loginHint,
+  role,
+  demo,
+  sessionWarning,
+  "continue": "Continue session",
+  sessionExpired,
+  forbidden,
+  information,
+  compensation,
+  allowances,
+  history,
+  documents,
+  personal,
+  employment,
+  upload,
+  documentHint,
+  back,
+  notifications,
+  noNotifications,
+  columns,
+  expiration,
+  allTime,
+  days7,
+  days30,
+  simulate,
+  normal,
+  distribution,
+  recent,
+  noHistory,
+  newContract,
+  download,
+  fileTooLarge,
+  modules,
+  errors,
+  gender,
+  birthDate,
+  identityNumber,
+  address,
+  emergencyContact,
+  education,
+  bank,
+  bankAccount,
+  taxNumber,
+  insuranceNumber,
+  serviceCharge,
+  coefficient,
+  overtimePay,
+  allowance,
+  gross,
+  insurance,
+  tax,
+  deductions,
+  attendanceDetailTitle,
+  checkIn,
+  checkOut,
+  lateMinutes,
+  terminatedCount,
+  employeeTotal,
+  employeeActive,
+  employeeProbation,
+  employeeInactive,
+  employeeCreate,
+  locked,
+  hotel,
+  subDepartment,
+  grade,
+  manager,
+  shiftPattern,
+  probationSalary,
+  serviceChargeRate,
+  healthInsuranceNumber,
+  healthcareProvider,
+  invalidEmail,
+  COMMON_REQUIRED,
+  COMMON_INVALID_DATA,
+  COMMON_UNAUTHORIZED,
+  COMMON_FORBIDDEN,
+  COMMON_NOT_FOUND,
+  COMMON_INTERNAL_ERROR,
+  COMMON_NETWORK_ERROR,
+  COMMON_UNKNOWN_ERROR,
+  attendanceStatus,
+  statutory,
+  scheduleManual,
+  emailSettings,
+};

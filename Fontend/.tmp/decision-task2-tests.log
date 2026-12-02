@@ -1,0 +1,17 @@
+
+ RUN  v3.2.7 D:/Projects/Hospital/HrmsFontEnd/frontend
+
+ ✓ src/modules/employee-decisions/decision-types.test.ts (9 tests) 32ms
+ ✓ src/modules/employee-decisions/decision-service.test.ts (8 tests) 634ms
+   ✓ saves only to isolated prototype storage and protects baseline snapshots  445ms
+ ✓ src/modules/employee-decisions/decision-domain.test.ts (8 tests) 45ms
+ ✓ src/modules/employee-decisions/decision-directory.test.ts (8 tests) 28ms
+ ✓ src/services/modules/decision-directory.service.test.ts (7 tests) 1076ms
+   ✓ validates the three directory operations against the generated backend schema  874ms
+ ✓ src/modules/employee-decisions/decision-screens.test.ts (22 tests) 825ms
+
+ Test Files  6 passed (6)
+      Tests  62 passed (62)
+   Start at  15:00:16
+   Duration  11.55s (transform 4.93s, setup 0ms, collect 15.99s, tests 2.64s, environment 5ms, prepare 2.92s)
+

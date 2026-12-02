@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lịch sử Thay đổi Nhân sự — Grand Horizon HRMS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#107C10',
+        'on-success': '#FFFFFF',
+        'success-container': '#DFF6DD',
+        'on-success-container': '#0B530B',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF4CE',
+        'on-warning-container': '#5C3600',
+        'light-primary': '#005396',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6CBD',
+        'light-on-primary-container': '#E3ECFF',
+        'light-secondary': '#486080',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C1D9FF',
+        'light-on-secondary-container': '#18314F',
+        'light-tertiary': '#834000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE7DA',
+        'light-on-tertiary-container': '#502400',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F3F4F8',
+        'light-on-background': '#191C21',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D8DAE1',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FB',
+        'light-surface-container': '#ECEDF5',
+        'light-surface-container-high': '#E6E8EF',
+        'light-surface-container-highest': '#E0E2E9',
+        'light-on-surface': '#191C21',
+        'light-surface-variant': '#DDE3F0',
+        'light-on-surface-variant': '#414751',
+        'light-outline': '#717783',
+        'light-outline-variant': '#C1C7D3',
+        'light-inverse-surface': '#2D3036',
+        'light-inverse-on-surface': '#EFF0F8',
+        'light-inverse-primary': '#A3C9FF',
+        'dark-primary': '#A3C9FF',
+        'dark-on-primary': '#00315C',
+        'dark-primary-container': '#0F6CBD',
+        'dark-on-primary-container': '#E3ECFF',
+        'dark-secondary': '#B0C8ED',
+        'dark-on-secondary': '#18314F',
+        'dark-secondary-container': '#334A6A',
+        'dark-on-secondary-container': '#EBF1FF',
+        'dark-tertiary': '#FFB786',
+        'dark-on-tertiary': '#502400',
+        'dark-tertiary-container': '#A85300',
+        'dark-on-tertiary-container': '#FFE7DA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101419',
+        'dark-on-background': '#E0E2E9',
+        'dark-surface': '#101419',
+        'dark-surface-dim': '#101419',
+        'dark-surface-bright': '#36393F',
+        'dark-surface-container-lowest': '#0B0E13',
+        'dark-surface-container-low': '#191C21',
+        'dark-surface-container': '#1D2025',
+        'dark-surface-container-high': '#272A30',
+        'dark-surface-container-highest': '#32353B',
+        'dark-on-surface': '#E0E2E9',
+        'dark-surface-variant': '#414751',
+        'dark-on-surface-variant': '#C1C7D3',
+        'dark-outline': '#8B919D',
+        'dark-outline-variant': '#414751',
+        'dark-inverse-surface': '#E0E2E9',
+        'dark-inverse-on-surface': '#2D3036',
+        'dark-inverse-primary': '#0060AB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex w-full" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <aside class="w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-14 px-4 flex items-center gap-3 border-b border-light-outline-variant">
+          <div class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">domain</span></div>
+          <div><p class="font-label text-label-lg text-light-on-surface leading-tight">Grand Horizon</p><p class="font-body text-body-sm text-light-on-surface-variant leading-tight">Hotel HRMS • Win11</p></div>
+        </div>
+        <nav class="p-3 flex flex-col gap-5">
+          <div>
+            <p class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider px-3 mb-1.5">Quản lý nhân sự</p>
+            <ul class="flex flex-col gap-0.5">
+              <li><a href="../employee-history/EmployeeHistory.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">badge</span><span class="font-body text-body-md">Hồ sơ nhân viên</span></a></li>
+              <li><a href="../decision-list/DecisionList.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">contract</span><span class="font-body text-body-md">Hợp đồng lao động</span></a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider px-3 mb-1.5">Điều chuyển &amp; quyết định</p>
+            <ul class="flex flex-col gap-0.5">
+              <li><a href="../decision-dashboard/DecisionDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">dashboard</span><span class="font-body text-body-md">Tổng quan quyết định</span></a></li>
+              <li><a href="../decision-list/DecisionList.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">list_alt</span><span class="font-body text-body-md">Danh sách quyết định</span></a></li>
+              <li><a href="../decision-create/DecisionCreate.html" class="flex items-center gap-2.5 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="material-symbols-outlined text-[18px]">note_add</span><span class="font-body text-body-md">Tạo quyết định</span></a></li>
+              <li><a href="../approval-inbox/ApprovalInbox.html" class="flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px]">fact_check</span><span class="font-body text-body-md">Chờ phê duyệt</span></span><span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">3</span></a></li>
+              <li><a href="../decision-issue/DecisionIssue.html" class="flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low"><span class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px]">verified</span><span class="font-body text-body-md">Ban hành quyết định</span></span><span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">1</span></a></li>
+              <li><a href="../employee-history/EmployeeHistory.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded-md bg-light-surface-variant text-light-primary font-semibold"><span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">history</span><span class="font-label text-label-lg">Lịch sử thay đổi nhân sự</span></a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="p-4 border-t border-light-outline-variant bg-light-surface-container-low">
+        <p class="font-label text-label-sm text-light-on-surface">Phiên bản HRMS v1.0</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Vue 3 • GraphQL • SQL Server</p>
+      </div>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="h-14 bg-light-surface-container-lowest border-b border-light-outline-variant px-6 flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[18px]">home</span><span class="font-body text-body-sm">HRMS</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+          <span class="font-label text-label-md text-light-on-surface">Lịch sử Thay đổi Nhân sự</span>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md">MT</div>
+          <div><p class="font-label text-label-md text-light-on-surface leading-tight">Nguyễn Minh Tú</p><p class="font-body text-body-sm text-light-on-surface-variant leading-tight">HR Manager</p></div>
+        </div>
+      </header>
+
+      <main class="p-6 flex flex-col gap-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Tra cứu Lịch sử Thay đổi Nhân sự</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">Theo dõi toàn bộ quá trình điều chuyển, bổ nhiệm, điều chỉnh lương và BHXH theo từng nhân viên.</p>
+          </div>
+          <select class="rounded-md border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md py-2 px-3">
+            <option selected>070001 — Nguyễn Văn An (Lễ tân)</option>
+            <option>070002 — Trần Thị Bình (Nhân sự)</option>
+            <option>070003 — Lê Văn Cường (Nhà hàng)</option>
+            <option>070004 — Phạm Thị Dung (Kế toán)</option>
+          </select>
+        </div>
+
+        <section class="grid grid-cols-12 gap-6 items-start">
+          <!-- Timeline -->
+          <div class="col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 shadow-sm">
+            <h2 class="font-title text-title-md text-light-on-surface mb-4">Dòng thời gian biến động — 070001</h2>
+            <ol class="border-l-2 border-light-outline-variant pl-5 flex flex-col gap-4">
+              <li>
+                <button type="button" onclick="selectMilestone(0)" class="ms-btn w-full text-left p-3 rounded-md border-2 border-light-primary bg-light-surface-container-low">
+                  <span class="font-mono text-mono-md text-light-primary font-semibold">01/07/2026</span>
+                  <p class="font-label text-label-lg text-light-on-surface mt-0.5">Điều chuyển sang bộ phận Kinh doanh</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Số QĐ: QĐ-2026-014 • Điều chuyển công tác</p>
+                </button>
+              </li>
+              <li>
+                <button type="button" onclick="selectMilestone(1)" class="ms-btn w-full text-left p-3 rounded-md border border-light-outline-variant hover:bg-light-surface-container-low">
+                  <span class="font-mono text-mono-md text-light-on-surface-variant">01/01/2026</span>
+                  <p class="font-label text-label-lg text-light-on-surface mt-0.5">Điều chỉnh lương định kỳ 2026</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Số QĐ: QĐ-2026-002 • Điều chỉnh lương</p>
+                </button>
+              </li>
+              <li>
+                <button type="button" onclick="selectMilestone(2)" class="ms-btn w-full text-left p-3 rounded-md border border-light-outline-variant hover:bg-light-surface-container-low">
+                  <span class="font-mono text-mono-md text-light-on-surface-variant">01/06/2025</span>
+                  <p class="font-label text-label-lg text-light-on-surface mt-0.5">Bổ nhiệm Giám sát Lễ tân</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Số QĐ: QĐ-2025-041 • Bổ nhiệm chức vụ</p>
+                </button>
+              </li>
+              <li>
+                <button type="button" onclick="selectMilestone(3)" class="ms-btn w-full text-left p-3 rounded-md border border-light-outline-variant hover:bg-light-surface-container-low">
+                  <span class="font-mono text-mono-md text-light-on-surface-variant">01/01/2025</span>
+                  <p class="font-label text-label-lg text-light-on-surface mt-0.5">Nhân viên — Bộ phận Lễ tân</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Hợp đồng lao động chính thức</p>
+                </button>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Before / After Detail Panel -->
+          <div class="col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm">
+            <div class="flex items-center justify-between pb-4 border-b border-light-outline-variant mb-4">
+              <div>
+                <span id="msDate" class="font-mono text-mono-md text-light-primary font-semibold">01/07/2026 • QĐ-2026-014</span>
+                <h2 id="msTitle" class="font-headline text-headline-md text-light-on-surface mt-1">Điều chuyển sang bộ phận Kinh doanh</h2>
+              </div>
+              <a href="../decision-detail/DecisionDetail.html" class="px-3 py-1.5 rounded-md border border-light-outline-variant font-label text-label-md text-light-primary hover:bg-light-surface-container-low">Xem quyết định gốc</a>
+            </div>
+            <table class="w-full text-left border border-light-outline-variant rounded-md overflow-hidden">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr><th class="px-4 py-2.5 font-label text-label-md">Thông tin</th><th class="px-4 py-2.5 font-label text-label-md">Trước thay đổi</th><th class="px-4 py-2.5 font-label text-label-md">Sau thay đổi</th></tr>
+              </thead>
+              <tbody id="msTableBody" class="divide-y divide-light-outline-variant">
+                <tr><td class="px-4 py-3 font-label text-label-md">Bộ phận</td><td class="px-4 py-3">Lễ tân</td><td class="px-4 py-3 font-semibold text-light-primary">Kinh doanh</td></tr>
+                <tr><td class="px-4 py-3 font-label text-label-md">Chức vụ</td><td class="px-4 py-3">Giám sát Lễ tân</td><td class="px-4 py-3 font-semibold text-light-primary">Chuyên viên Kinh doanh</td></tr>
+                <tr><td class="px-4 py-3 font-label text-label-md">Lương cơ bản</td><td class="px-4 py-3 font-mono tabular-nums">13.500.000 ₫</td><td class="px-4 py-3 font-mono text-success font-semibold tabular-nums">15.500.000 ₫</td></tr>
+                <tr><td class="px-4 py-3 font-label text-label-md">Phụ cấp chức vụ</td><td class="px-4 py-3 font-mono tabular-nums">2.500.000 ₫</td><td class="px-4 py-3 font-mono tabular-nums">1.000.000 ₫</td></tr>
+                <tr><td class="px-4 py-3 font-label text-label-md">Mức đóng BHXH</td><td class="px-4 py-3 font-mono tabular-nums">16.000.000 ₫</td><td class="px-4 py-3 font-mono text-light-primary font-semibold tabular-nums">16.500.000 ₫</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>
+    const milestones = [
+      { date: '01/07/2026 • QĐ-2026-014', title: 'Điều chuyển sang bộ phận Kinh doanh', rows: [['Bộ phận','Lễ tân','Kinh doanh'],['Chức vụ','Giám sát Lễ tân','Chuyên viên Kinh doanh'],['Lương cơ bản','13.500.000 ₫','15.500.000 ₫'],['Phụ cấp chức vụ','2.500.000 ₫','1.000.000 ₫'],['Mức đóng BHXH','16.000.000 ₫','16.500.000 ₫']] },
+      { date: '01/01/2026 • QĐ-2026-002', title: 'Điều chỉnh lương định kỳ 2026', rows: [['Bộ phận','Lễ tân','Lễ tân'],['Chức vụ','Giám sát Lễ tân','Giám sát Lễ tân'],['Lương cơ bản','11.500.000 ₫','13.500.000 ₫'],['Phụ cấp chức vụ','2.500.000 ₫','2.500.000 ₫'],['Mức đóng BHXH','14.000.000 ₫','16.000.000 ₫']] },
+      { date: '01/06/2025 • QĐ-2025-041', title: 'Bổ nhiệm Giám sát Lễ tân', rows: [['Bộ phận','Lễ tân','Lễ tân'],['Chức vụ','Nhân viên','Giám sát Lễ tân'],['Lương cơ bản','10.500.000 ₫','11.500.000 ₫'],['Phụ cấp chức vụ','0 ₫','2.500.000 ₫'],['Mức đóng BHXH','10.500.000 ₫','14.000.000 ₫']] },
+      { date: '01/01/2025 • HĐLĐ-070001', title: 'Nhân viên — Bộ phận Lễ tân', rows: [['Bộ phận','—','Lễ tân'],['Chức vụ','—','Nhân viên'],['Lương cơ bản','—','10.500.000 ₫'],['Phụ cấp chức vụ','—','0 ₫'],['Mức đóng BHXH','—','10.500.000 ₫']] }
+    ];
+    function selectMilestone(idx) {
+      const m = milestones[idx];
+      document.getElementById('msDate').textContent = m.date;
+      document.getElementById('msTitle').textContent = m.title;
+      document.getElementById('msTableBody').innerHTML = m.rows.map(r => `<tr><td class="px-4 py-3 font-label text-label-md">${r[0]}</td><td class="px-4 py-3 font-mono tabular-nums">${r[1]}</td><td class="px-4 py-3 font-mono text-light-primary font-semibold tabular-nums">${r[2]}</td></tr>`).join('');
+      document.querySelectorAll('.ms-btn').forEach((b, i) => {
+        b.className = i === idx ? 'ms-btn w-full text-left p-3 rounded-md border-2 border-light-primary bg-light-surface-container-low' : 'ms-btn w-full text-left p-3 rounded-md border border-light-outline-variant hover:bg-light-surface-container-low';
+      });
+    }
+  </script>
+
+
+</body></html>

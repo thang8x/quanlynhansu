@@ -1,0 +1,1 @@
+import{s}from"./index-DUlBI7KC.js";import{d as e,o as r,x as o,h as t,ao as p,ap as n,s as c,W as i}from"./index-BgmExFDV.js";const l=e({__name:"AppInput",setup(m){return(a,u)=>(r(),o(t(s),p(n(a.$attrs)),{default:c(()=>[i(a.$slots,"default")]),_:3},16))}});export{l as _};

@@ -1,0 +1,45 @@
+@HrmsApi_HostAddress = http://localhost:5091
+@token = replace-with-jwt
+
+GET {{HrmsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+### Get employee relationships
+POST {{HrmsApi_HostAddress}}/graphql
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "query": "query { danhSachNhanVienQuanHe(maNhanVien: \"000001\") { isResults message data { id loaiQuanHe hoTen sinhNam tuoi nguoiPhuThuoc daMat } } }"
+}
+
+### Get employee education history
+POST {{HrmsApi_HostAddress}}/graphql
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "query": "query { danhSachNhanVienQuaTrinhDaoTao(maNhanVien: \"000001\") { isResults message data { id mucDaoTao truongDaoTao noiDungDaoTao chungChi thangNamHoanThanh } } }"
+}
+
+### Get employee work experience
+POST {{HrmsApi_HostAddress}}/graphql
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "query": "query { danhSachNhanVienKinhNghiem(maNhanVien: \"000001\") { isResults message data { id loaiHinhLamViec tenCongTy chucVu boPhan tinhThanhPho thangNamBatDau thangNamKetThuc } } }"
+}
+
+### Create an employee with related collections
+POST {{HrmsApi_HostAddress}}/graphql
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "query": "mutation { themNhanVien(input: { maNhanVien: \"999998\", ho: \"Nguyen\", tenDem: \"Thi\", ten: \"Test\", gioiTinh: \"F\", ngaySinh: \"1995-01-01T00:00:00Z\", danToc: \"01001\", tonGiao: \"02000\", noiSinh: \"03079\", diaChiThuongTru: \"Test address\", trinhDoHocVan: \"04004\", trinhDoChuyenMon: \"05005\", cccd: \"TEST-999998\", ngayCap: \"2020-01-01T00:00:00Z\", noiCap: \"03079\", ngayTuyenDung: \"2026-01-01T00:00:00Z\", quanHe: [{ loaiQuanHe: \"M\", hoTen: \"Nguyen Thi A\", sinhNam: 1970, nguoiPhuThuoc: false, daMat: false }], quaTrinhDaoTao: [{ mucDaoTao: \"D\", truongDaoTao: \"Truong A\", noiDungDaoTao: \"Quan tri\", thangNamHoanThanh: \"06/2018\" }], kinhNghiem: [{ loaiHinhLamViec: \"P\", tenCongTy: \"Cong ty A\", chucVu: \"Nhan vien\", boPhan: \"Van hanh\", thangNamBatDau: \"01/2020\", thangNamKetThuc: \"05/2024\" }] }) { isResults message data { maNhanVien } } }"
+}
+
+###
