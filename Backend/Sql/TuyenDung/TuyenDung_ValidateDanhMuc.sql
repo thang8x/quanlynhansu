@@ -1,3 +1,0 @@
-SELECT
-    (CASE WHEN EXISTS (SELECT 1 FROM BoPhan WHERE MaBoPhan = @MaBoPhanDuKien) THEN 0 ELSE 1 END) +
-    (CASE WHEN EXISTS (SELECT 1 FROM ChucVu WHERE MaChucVu = @MaChucVuDuKien AND MaBoPhan = @MaBoPhanDuKien) THEN 0 ELSE 1 END);

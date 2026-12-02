@@ -1,0 +1,14 @@
+# HRMS build output and local working data
+/apps/hrms/backend/**/bin/
+/apps/hrms/backend/**/obj/
+/apps/hrms/backend/.tmp/
+/apps/hrms/backend/App_Data/
+/apps/hrms/backend/Properties/PublishProfiles/
+/apps/hrms/backend/appsettings*.json
+!/apps/hrms/backend/appsettings.example.json
+/apps/hrms/backend/attendance-import.json
+/apps/hrms/frontend/node_modules/
+/apps/hrms/frontend/dist/
+/apps/hrms/frontend/.tmp/
+/apps/hrms/frontend/.env*
+!/apps/hrms/frontend/.env.example

@@ -73,3 +73,11 @@ git diff --cached --check
 git commit -m "Document HRMS workspace conventions"
 git push <remote-da-xac-minh> <branch-da-xac-minh>
 ```
+
+## Audit bổ sung — 02/12/2026
+
+Git hiện nhận diện một repository tại `D:/Projects/Hospital/HrmsHotel`, branch `develop`, HEAD `04d9e0b7679d90d879d22cf79af09b92551e8c8e`, remote `https://github.com/thang8x/quanlynhansu.git`. Cả hai lệnh `git -C Backend rev-parse --show-toplevel` và `git -C Fontend rev-parse --show-toplevel` đều trả về thư mục cha. HEAD theo dõi `Backend/` và `Fontend/` dưới dạng cây thư mục thông thường. Hai thư mục `.git` bên trong vẫn trống.
+
+Working tree của repository cha sạch trước lần cập nhật này. `git diff --stat`, `git diff --check` và `git diff --cached --check` không có đầu ra. Bổ sung này chỉ sửa báo cáo. Kết quả build/test ở phần D thuộc lần kiểm tra trước.
+
+Phase C vẫn chờ xác nhận bố cục Git đích. Nếu cần hai repository độc lập, cần xác định hai checkout gốc có lịch sử riêng. Nếu repository cha là bố cục mong muốn, cần cập nhật phạm vi trong hướng dẫn trước khi tái cấu trúc theo mô hình đó.

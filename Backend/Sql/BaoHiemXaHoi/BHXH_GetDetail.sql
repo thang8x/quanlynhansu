@@ -1,1 +1,0 @@
-SELECT MaCauHinh,TuNgay,DenNgay,TyLeDNBHXH,TyLeDNBHYT,TyLeDNBHTN,TyLeNLDBHXH,TyLeNLDBHYT,TyLeNLDBHTN,GhiChu,ApDung,CreatedBy,CreatedAt,UpdatedBy,UpdatedAt FROM dbo.BHXHCauHinhTyLe WHERE MaCauHinh=@Id;

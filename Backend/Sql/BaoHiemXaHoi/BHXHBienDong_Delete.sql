@@ -1,6 +1,0 @@
-SET NOCOUNT ON;
-
-DELETE FROM dbo.BHXHBienDong
-WHERE MaBienDong = @MaBienDong;
-
-SELECT @@ROWCOUNT;

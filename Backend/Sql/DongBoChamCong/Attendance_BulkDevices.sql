@@ -1,1 +1,0 @@
-SELECT DISTINCT d.MaThietBi,d.IsActive FROM OPENJSON(@Rows) WITH (RowNumber int,DeviceId int,DeviceUserId varchar(6),Timestamp datetime2(0),EventCode char(1),DeduplicationKey char(64)) r JOIN dbo.ThietBiChamCong d ON d.MaThietBi=r.DeviceId;

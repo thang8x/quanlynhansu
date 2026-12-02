@@ -1,23 +1,26 @@
 # HRMS Workspace
 
-Mở thư mục `HrmsHotel` bằng **File → Open Folder** trong VS Code. Mã nguồn ASP.NET Core nằm trong `Backend/`. Mã nguồn Vue nằm trong `Fontend/`, theo tên thư mục hiện tại.
+Mở thư mục `HrmsHotel` bằng **File → Open Folder** trong VS Code. Mã nguồn ASP.NET Core nằm trong `apps/hrms/backend/`. Mã nguồn Vue nằm trong `apps/hrms/frontend/`. SQL runtime đi cùng Backend trong `apps/hrms/backend/Sql/`.
 
 ## Build
 
 Backend nhắm `.NET 8`. Dùng SDK hỗ trợ solution `.slnx` để chạy từ thư mục workspace.
 
 ```powershell
-dotnet restore Backend/HrmsApi.slnx
-dotnet build Backend/HrmsApi.slnx --no-restore
+dotnet restore apps/hrms/backend/HrmsApi.slnx
+dotnet build apps/hrms/backend/HrmsApi.slnx --no-restore
 ```
 
-Frontend dùng npm với `Fontend/package-lock.json`. Với bản checkout đã được xác minh và cần cài dependencies, chạy `npm ci` trong `Fontend/`. Sau khi có dependencies, chạy từ thư mục workspace.
+Frontend dùng npm và lockfile trong `apps/hrms/frontend/`. Chạy từ thư mục workspace.
 
 ```powershell
-npm --prefix Fontend run build
-npm --prefix Fontend test
+npm --prefix apps/hrms/frontend ci
+npm --prefix apps/hrms/frontend run build
+npm --prefix apps/hrms/frontend test
 ```
 
-## Git
+## Cấu hình khi chạy
 
-Workspace hiện là bản chép mã nguồn. Cần xác minh hai checkout gốc trước khi tạo backup branch hoặc thay đổi bố cục dự án. Xem [báo cáo tái cấu trúc](AGENT_RESTRUCTURE_REPORT.md) để biết kết quả kiểm tra và các bước tiếp theo.
+Git root nằm tại `HrmsHotel/`. Cấu hình local, dữ liệu runtime và artifacts hiện có được giữ tại `Backend/` và `Fontend/`. Trước khi chạy ứng dụng từ đường dẫn mới, cung cấp cấu hình môi trường qua cơ chế cấp cấu hình của ứng dụng. Frontend nhận `VITE_API_URL` tại thời điểm build. Backend nhận cấu hình ASP.NET Core qua biến môi trường hoặc tệp local được quản lý riêng. Xác minh đường dẫn lưu trữ runtime trước khi khởi động.
+
+Mỗi Dockerfile dùng thư mục app tương ứng làm build context. Workflow Azure vẫn nằm dưới Frontend và chưa được kích hoạt từ Git root. Xem [kế hoạch migration](Docs/Refactor/03_MIGRATION_PLAN.md) để biết phạm vi đã duyệt.

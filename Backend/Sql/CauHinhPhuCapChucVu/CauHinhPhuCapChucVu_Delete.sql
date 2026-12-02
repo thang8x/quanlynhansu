@@ -1,3 +1,0 @@
-DELETE FROM dbo.CauHinhPhuCapChucVu
-WHERE Id = @Id;
-SELECT @@ROWCOUNT;
