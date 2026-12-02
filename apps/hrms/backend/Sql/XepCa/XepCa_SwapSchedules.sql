@@ -1,0 +1,2 @@
+﻿-- Immediate swap is now orchestrated by XepCaSwapServices.cs.
+-- See GetSwapSchedules, GetSwapEmployeeSchedules, UpdateSwapSchedule and InsertCompletedSwap.

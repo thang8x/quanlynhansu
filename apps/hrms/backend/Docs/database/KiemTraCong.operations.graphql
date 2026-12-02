@@ -1,0 +1,103 @@
+# Gửi từng operation qua POST /graphql và truyền variables theo mẫu trong KiemTraCong.md.
+mutation KiemTraCongTheoKy($kyChamCongId: Long!) {
+  kiemTraCongTheoKy(kyChamCongId: $kyChamCongId) {
+    isResults
+    message
+    data {
+      result
+      msg
+    }
+  }
+}
+
+query KetQuaKiemTraCong($kyChamCongId: Long!, $input: DoiSoatPageInput) {
+  ketQuaKiemTraCong(kyChamCongId: $kyChamCongId, input: $input) {
+    isResults
+    message
+    data {
+      tongHop {
+        kiemTraKyCongId
+        kyChamCongId
+        nguonKetQua
+        kiemTraLanThu
+        ngayKiemTraMotNhat
+        ngayChotKyChamCong
+        sanSangChotCong
+        tongSoNhanVien
+        tongSoCongHanhChinh
+        tongSoCongXoayCa
+        soCongDat
+        soCongKhongDat
+        soCongCanBoSung
+        soCongCanBoSungTangCa
+        soCongCanLogPhep
+        createdAt
+        createdBy
+        updatedAt
+        updatedBy
+      }
+      chiTiet {
+        pageIndex
+        pageSize
+        totalRecords
+        totalPages
+        items {
+          kiemTraKyCongDetailId
+          kiemTraKyCongId
+          bangChamCongNgayId
+          ngayChamCong
+          ngayKiemTra
+          maNhanVien
+          hoTen
+          maBoPhan
+          tenBoPhan
+          maCa
+          loaiHinhLamViec
+          congDat
+          maLoi
+          maCanhBao
+          noiDungQuyTac
+          chanChotCong
+          boSungCong
+          boSungCa
+          boSungTangCa
+          boSungNghiPhepRefId
+          tangCaRefId
+          soPhutTre
+          soPhutVeSom
+          coBiTruLuong
+        }
+      }
+    }
+  }
+}
+
+query KiemTraChotCong($kyChamCongId: Long!) {
+  kiemTraChotCong(kyChamCongId: $kyChamCongId) {
+    isResults
+    message
+    data {
+      kyChamCongId
+      trangThaiKy
+      sanSangChotCong
+      soPhanCaThieuCong
+      soDongBiChan
+      maLyDo
+      lyDo
+      danhSachMaChan
+    }
+  }
+}
+
+mutation ChotCong($id: Long!) {
+  chotCong(id: $id) {
+    isResults
+    message
+    data {
+      id
+      trangThai
+      ngayChot
+      nguoiChot
+    }
+  }
+}

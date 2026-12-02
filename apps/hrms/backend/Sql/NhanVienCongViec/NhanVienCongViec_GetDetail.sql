@@ -1,0 +1,1 @@
+SELECT Id, RTRIM(MaNhanVien) AS MaNhanVien, RTRIM(MaBoPhan) AS MaBoPhan, RTRIM(MaChucVu) AS MaChucVu, NgayBoNhiem, NgayKetThuc, RTRIM(MaNhanVienQuanLy) AS MaNhanVienQuanLy, IsActive, CreatedAt, CreatedBy, UpdatedAt, UpdatedBy FROM dbo.NhanVienCongViec WHERE Id = @Id;

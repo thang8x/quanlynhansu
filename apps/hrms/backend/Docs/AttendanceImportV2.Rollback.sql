@@ -1,0 +1,7 @@
+-- Disable AttendanceImportV2:WorkerEnabled before rolling back the application.
+-- Keep the supplied ChamCongImportJob and ChamCongImportStaging tables and their rows.
+-- Keep metadata for ownership/audit/recovery; do not drop base tables as part of rollback.
+-- Metadata and additional indexes can be archived/removed only after an operator has
+-- reviewed retained jobs, stopped every worker and backed up the data.
+-- An old ChamCongImportStagingV2 from the previous incorrect script is not used by
+-- this version. Do not auto-copy/drop it: ownership and job ID mapping need review.

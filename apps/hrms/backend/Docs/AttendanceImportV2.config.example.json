@@ -1,0 +1,20 @@
+{
+  "AttendanceImportV2": {
+    "WorkerEnabled": true,
+    "StorageRoot": "App_Data/attendance-imports",
+    "MaxFileBytes": 536870912,
+    "MaxLineChars": 2000,
+    "BatchSize": 10000,
+    "MaxPageSize": 100,
+    "PollSeconds": 5,
+    "CommandTimeoutSeconds": 120,
+    "MaxAttempts": 5,
+    "RetentionDays": 30,
+    "RawSchemaVerified": false,
+    "Source": "",
+    "SourceEvent": "",
+    "StatusTimeoutSeconds": 5,
+    "StatusLockTimeoutMilliseconds": 1000,
+    "StatusPollIntervalSeconds": 3
+  }
+}

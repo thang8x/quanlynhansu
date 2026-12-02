@@ -1,0 +1,75 @@
+fragment ServiceChargeFields on ServiceChargeDto {
+  id
+  kyLuong
+  thang
+  nam
+  quyScThangTruoc
+  quyScThang
+  trangThai
+  createdBy
+  createdAt
+  updatedBy
+  updatedAt
+}
+
+query ThongTinServiceCharge($kyLuong: Long!) {
+  thongTinServiceCharge(kyLuong: $kyLuong) {
+    isResults
+    message
+    data { ...ServiceChargeFields }
+  }
+}
+
+query ThongTinKyServiceCharge($nam: Int, $thang: Int) {
+  thongTinKyServiceCharge(nam: $nam, thang: $thang) {
+    isResults
+    message
+    data { ...ServiceChargeFields }
+  }
+}
+
+mutation PhanBoServiceCharge($serviceChargeId: Long!, $kyChamCongId: Long!, $trangThaiSCDuocTinh: String!) {
+  phanBoServiceCharge(serviceChargeId: $serviceChargeId, kyChamCongId: $kyChamCongId, trangThaiSCDuocTinh: $trangThaiSCDuocTinh) {
+    isResults
+    message
+    data { result msg }
+  }
+}
+
+query DanhSachServiceChargeNhanVien($serviceChargeId: Long!, $page: Int! = 1, $pageSize: Int! = 20) {
+  danhSachServiceChargeNhanVien(serviceChargeId: $serviceChargeId, page: $page, pageSize: $pageSize) {
+    isResults
+    message
+    data {
+      totalCount tongTienSC page pageSize
+      items {
+        id serviceChargeId maNhanVien ho tenDem ten ngaySinh gender
+        maBoPhan tenBoPhan maChucVu tenChucVu heSoSC soTienSC
+      }
+    }
+  }
+}
+
+mutation CreateServiceCharge($input: ServiceChargeInput!) {
+  createServiceCharge(input: $input) {
+    isResults
+    message
+    data { ...ServiceChargeFields }
+  }
+}
+
+mutation UpdateServiceCharge($id: Long!, $input: ServiceChargeInput!) {
+  updateServiceCharge(id: $id, input: $input) {
+    isResults
+    message
+    data { ...ServiceChargeFields }
+  }
+}
+
+mutation UpdateTrangThaiServiceCharge($id: Long!, $trangThai: String!) {
+  updateTrangThaiServiceCharge(id: $id, trangThai: $trangThai) {
+    isResults
+    message
+    data { ...ServiceChargeFields }
+  }
+}

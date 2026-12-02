@@ -1,0 +1,102 @@
+root = true
+
+[*.cs]
+
+# ==============================
+# Indentation
+# ==============================
+
+indent_style = space
+indent_size = 4
+tab_width = 4
+
+# ==============================
+# New lines
+# ==============================
+
+end_of_line = crlf
+insert_final_newline = true
+
+# ==============================
+# Code style
+# ==============================
+
+dotnet_sort_system_directives_first = true
+dotnet_separate_import_directive_groups = false
+
+dotnet_style_qualification_for_field = false:suggestion
+dotnet_style_qualification_for_property = false:suggestion
+dotnet_style_qualification_for_method = false:suggestion
+dotnet_style_qualification_for_event = false:suggestion
+
+dotnet_style_require_accessibility_modifiers = always:warning
+
+# ==============================
+# var
+# ==============================
+
+csharp_style_var_for_built_in_types = false:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+csharp_style_var_elsewhere = false:suggestion
+
+# ==============================
+# Expression body
+# ==============================
+
+csharp_style_expression_bodied_methods = false:suggestion
+csharp_style_expression_bodied_constructors = false:suggestion
+csharp_style_expression_bodied_properties = true:suggestion
+csharp_style_expression_bodied_accessors = true:suggestion
+
+# ==============================
+# Braces
+# ==============================
+
+csharp_prefer_braces = true:warning
+
+# ==============================
+# Namespace
+# ==============================
+
+csharp_style_namespace_declarations = file_scoped:suggestion
+
+# ==============================
+# Usings
+# ==============================
+
+csharp_using_directive_placement = outside_namespace:error
+
+# ==============================
+# Naming
+# ==============================
+
+dotnet_naming_rule.interface_should_be_pascal_case.severity = warning
+dotnet_naming_rule.interface_should_be_pascal_case.symbols = interface
+dotnet_naming_rule.interface_should_be_pascal_case.style = interface_prefix
+
+dotnet_naming_symbols.interface.applicable_kinds = interface
+dotnet_naming_symbols.interface.applicable_accessibilities = public, internal, private, protected
+
+dotnet_naming_style.interface_prefix.required_prefix = I
+dotnet_naming_style.interface_prefix.capitalization = pascal_case
+
+# Private fields
+dotnet_naming_rule.private_fields_should_be_camel_case.severity = warning
+dotnet_naming_rule.private_fields_should_be_camel_case.symbols = private_fields
+dotnet_naming_rule.private_fields_should_be_camel_case.style = private_field_style
+
+dotnet_naming_symbols.private_fields.applicable_kinds = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities = private
+
+dotnet_naming_style.private_field_style.required_prefix = _
+dotnet_naming_style.private_field_style.capitalization = camel_case
+
+# Classes
+dotnet_naming_rule.classes_should_be_pascal_case.severity = warning
+dotnet_naming_rule.classes_should_be_pascal_case.symbols = classes
+dotnet_naming_rule.classes_should_be_pascal_case.style = pascal_case
+
+dotnet_naming_symbols.classes.applicable_kinds = class
+dotnet_naming_symbols.classes.applicable_accessibilities = *
+
+dotnet_naming_style.pascal_case.capitalization = pascal_case

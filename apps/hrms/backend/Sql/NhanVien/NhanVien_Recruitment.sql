@@ -1,0 +1,1 @@
+SELECT * FROM dbo.TiepNhanNhanSu WITH (UPDLOCK, HOLDLOCK) WHERE Id = @Id;

@@ -1,0 +1,28 @@
+﻿query BaoCaoCaLamViecThang($nam: Int!, $thang: Int!, $maBoPhan: String, $maNhanVien: String) {
+  baoCaoCaLamViecThang(nam: $nam, thang: $thang, maBoPhan: $maBoPhan, maNhanVien: $maNhanVien) {
+    isResults
+    message
+    data {
+      nam
+      thang
+      soNgayTrongThang
+      cotNgay { ngayTrongThang ngay }
+      nhanVien {
+        tt
+        maNhanVien
+        hoVaTen
+        boPhan
+        chucVu
+        cacNgay { ngayTrongThang giaTri }
+        al
+        do
+        ph
+        ul
+        congHuongLuong
+      }
+    }
+  }
+}
+
+# Variables: { "nam": 2026, "thang": 10, "maBoPhan": null, "maNhanVien": null }
+# Header: Authorization: Bearer <access_token>
